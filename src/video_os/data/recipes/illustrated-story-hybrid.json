@@ -1,0 +1,62 @@
+{
+ "schema_version": "1.0",
+ "recipe_id": "illustrated-story-hybrid",
+ "name": "Illustrated Story Hybrid",
+ "video_type": "narrated_illustrated_story",
+ "description": "Story engine produces hand-drawn illustrated scenes, an animation engine contributes cartoon character layers in parallel, HyperFrames handles camera moves and scene composition, the central audio service uses user narration first and optional TTS second, and the media encoder muxes the final MP4.",
+ "stages": [
+  {
+   "stage_id": "visual_creation",
+   "description": "Hand-drawn illustrated story scenes from the script",
+   "mode": "sequential",
+   "engine_id": "story-to-handdrawn-video",
+   "inputs": ["script"],
+   "outputs": ["mp4"]
+  },
+  {
+   "stage_id": "character_animation",
+   "description": "Cartoon character layer clips generated alongside the scene visuals",
+   "mode": "parallel",
+   "engine_id": "cartoon-shorts-kit",
+   "inputs": ["script"],
+   "outputs": ["mp4"]
+  },
+  {
+   "stage_id": "audio_composition",
+   "description": "Central audio service: user narration first, optional TTS, no silent provider fallback",
+   "mode": "sequential",
+   "service_id": "central-audio-service",
+   "inputs": ["script", "audio"],
+   "external_inputs": ["audio"],
+   "outputs": ["wav"]
+  },
+  {
+   "stage_id": "camera_and_composition",
+   "description": "Story-aware camera moves, scene assembly and transitions",
+   "mode": "sequential",
+   "engine_id": "hyperframes",
+   "inputs": ["video", "audio"],
+   "outputs": ["mp4"]
+  },
+  {
+   "stage_id": "final_encoding",
+   "description": "Final mux and encode to delivery format",
+   "mode": "sequential",
+   "service_id": "media-encoder",
+   "inputs": ["video", "audio"],
+   "outputs": ["mp4"]
+  }
+ ],
+ "tts": {"mode": "optional", "provider": "central_default", "fallback_allowed": false},
+ "narration": {"external_narration_priority": true},
+ "captions_available": true,
+ "captions_default": false,
+ "approval_required": true,
+ "estimated_cost": null,
+ "estimated_duration_seconds": null,
+ "resource_requirements": {"render_target": "local_cpu", "cpu_cores_min": 4, "ram_gb_min": 8, "gpu_required": false, "vram_gb_min": 0, "storage_gb_min": 10},
+ "failure_policy": {"on_failure": "retry_stage", "max_retries": 1},
+ "output_validation": {"required_outputs": ["mp4"], "required_qa_checks": ["file_exists", "video_probe", "duration_match", "audio_sync"], "require_non_empty": true},
+ "notes": ["Estimated cost and duration stay null until measured on real engines."],
+ "tags": ["story", "hybrid", "narration"]
+}

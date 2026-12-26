@@ -1,0 +1,12 @@
+{
+  "output": "/workspace/chats/6f1756c58f17d520a708e69e/examples/out/sample_hybrid.mp4",
+  "duration_seconds": 4.5,
+  "size_bytes": 922827,
+  "video_codec": "h264",
+  "width": 1280,
+  "height": 720,
+  "audio_codec": "aac",
+  "has_audio": true,
+  "renderer": "preview_render (local ffmpeg, Scene IR)",
+  "note": "Local preview render from Scene IR using placeholder images and a synthetic tone as narration. No real catalogue engine was executed and no TTS was used."
+}

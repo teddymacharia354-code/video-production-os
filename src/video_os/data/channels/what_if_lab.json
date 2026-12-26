@@ -1,0 +1,37 @@
+{
+  "channel_id": "what_if_lab",
+  "name": "What If Lab",
+  "niche": "Speculative 'what if' explainers about science, money and everyday life",
+  "target_audience": "Curious 18-34 viewers who like playful thought experiments",
+  "language": "en",
+  "tone": "playful, curious, a little absurd, then clear and factual",
+  "visual_identity": "Tactile miniature paper worlds, expressive cartoon characters, clean infographic inserts and rare cinematic 3D establishing shots",
+  "preferred_styles": ["paper_craft", "expressive_cartoon", "clean_infographic", "cinematic"],
+  "disallowed_styles": ["photoreal_ai"],
+  "style_mix_policy": {
+    "allowed_family_pairs": [
+      ["paper_craft", "flat_2d"],
+      ["paper_craft", "diagram"],
+      ["flat_2d", "diagram"],
+      ["paper_craft", "glossy_3d"],
+      ["diagram", "glossy_3d"]
+    ],
+    "allow_unlisted_mixes": false
+  },
+  "character_references": [],
+  "environment_references": [],
+  "narration_voice_profile": {"provider": "mock_local", "voice_id": "what_if_narrator", "language": "en", "speed": 1.05, "pitch": 0.0, "style": "playful"},
+  "pronunciation_rules": {},
+  "content_restrictions": ["no medical or financial advice claims", "no real-person likeness without permission"],
+  "preferred_engines": ["mock_paper_vinyl", "mock_what_if_animation", "mock_html_explainer", "mock_blender_cinematic"],
+  "disallowed_engines": ["mock_wan_video"],
+  "approved_engines": ["mock_paper_vinyl", "mock_what_if_animation", "mock_html_explainer", "mock_blender_cinematic"],
+  "default_output": {"resolution": "1280x720", "aspect_ratio": "16:9", "fps": 24, "format": "mp4", "video_codec": "libx264", "audio_codec": "aac", "audio_bitrate": "128k"},
+  "video_duration_target": {"min_seconds": 20, "target_seconds": 36, "max_seconds": 75},
+  "budget_per_video_usd": 4.0,
+  "monthly_budget_usd": 80.0,
+  "auto_approve_within_budget": false,
+  "qa_requirements": {"min_duration_seconds": 5, "min_resolution": "1280x720", "aspect_ratio": "16:9", "expected_fps": 24, "require_audio": true, "audio_sync_tolerance_seconds": 0.6, "allow_black_frames": false, "black_frame_ratio_limit": 0.02, "require_project_files": true, "require_contact_sheet": true},
+  "publishing": {"captions_default": false, "title_template": "What If {title}", "description_template": "", "tags": ["whatif", "explainer"], "visibility": "private", "auto_publish": false},
+  "is_template": true
+}

@@ -1,0 +1,35 @@
+{
+  "channel_id": "story_illustrated",
+  "name": "Quiet Frames",
+  "niche": "Illustrated short stories with atmosphere and gentle pacing",
+  "target_audience": "Viewers 25-45 who enjoy calm illustrated storytelling",
+  "language": "en",
+  "tone": "warm, reflective, unhurried",
+  "visual_identity": "Watercolor storybook scenes with paper-craft environments; no glossy 3D characters",
+  "preferred_styles": ["watercolor", "paper_craft", "storybook"],
+  "disallowed_styles": ["glossy_3d", "expressive_cartoon"],
+  "style_mix_policy": {
+    "allowed_family_pairs": [
+      ["painterly", "paper_craft"],
+      ["painterly", "diagram"],
+      ["paper_craft", "diagram"]
+    ],
+    "allow_unlisted_mixes": false
+  },
+  "character_references": [],
+  "environment_references": [],
+  "narration_voice_profile": {"provider": "mock_local", "voice_id": "story_soft", "language": "en", "speed": 0.92, "pitch": -0.01, "style": "soft"},
+  "pronunciation_rules": {},
+  "content_restrictions": ["no horror or graphic violence"],
+  "preferred_engines": ["mock_painterly", "mock_paper_vinyl"],
+  "disallowed_engines": ["mock_blender_cinematic", "mock_what_if_animation", "mock_wan_video"],
+  "approved_engines": ["mock_painterly", "mock_paper_vinyl", "mock_html_explainer"],
+  "default_output": {"resolution": "1280x720", "aspect_ratio": "16:9", "fps": 24, "format": "mp4", "video_codec": "libx264", "audio_codec": "aac", "audio_bitrate": "128k"},
+  "video_duration_target": {"min_seconds": 20, "target_seconds": 40, "max_seconds": 90},
+  "budget_per_video_usd": 2.0,
+  "monthly_budget_usd": 40.0,
+  "auto_approve_within_budget": false,
+  "qa_requirements": {"min_duration_seconds": 5, "min_resolution": "1280x720", "aspect_ratio": "16:9", "expected_fps": 24, "require_audio": true, "audio_sync_tolerance_seconds": 0.8, "allow_black_frames": false, "black_frame_ratio_limit": 0.02, "require_project_files": true, "require_contact_sheet": true},
+  "publishing": {"captions_default": false, "title_template": "{title}", "description_template": "", "tags": ["story", "illustrated"], "visibility": "private", "auto_publish": false},
+  "is_template": true
+}

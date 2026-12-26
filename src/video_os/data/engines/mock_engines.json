@@ -1,0 +1,1258 @@
+[
+ {
+  "schema_version": "1.0",
+  "engine_id": "mock_what_if_animation",
+  "name": "What If Animation (mock adapter)",
+  "description": "Built-in mock of a character-driven comedic animation engine. Generates synthetic still/clip assets locally for tests and dry runs; not a real creative renderer.",
+  "repository": {
+   "url": null,
+   "default_branch": null,
+   "commit": null,
+   "last_checked": null,
+   "exists": null,
+   "archived": null,
+   "fork": null,
+   "upstream_url": null,
+   "last_push_at": null,
+   "stars": null,
+   "documentation_url": null
+  },
+  "classification": {
+   "primary_type": "animation_engine",
+   "secondary_types": [
+    "character_animation"
+   ]
+  },
+  "lifecycle_status": "integrated",
+  "evidence": {
+   "repository_verified": true,
+   "documentation_reviewed": true,
+   "licence_verified": true,
+   "implementation_tested": true,
+   "integration_tested": true,
+   "benchmarked": false,
+   "evidence_level": "integration_tested",
+   "sources": [
+    {
+     "type": "test_run",
+     "url": "tests/",
+     "checked_at": "2026-12-25T23:00:00Z",
+     "note": "Built-in mock adapter in this repository, exercised by the automated test suite. Not an external project."
+    }
+   ]
+  },
+  "capabilities": [
+   "2d_character_animation",
+   "character_acting",
+   "character_expression",
+   "encoding",
+   "image_animation",
+   "mp4_output",
+   "png_output",
+   "reference_image_input",
+   "rendering",
+   "scene_composition",
+   "script_input"
+  ],
+  "inputs": [
+   "script",
+   "reference_image"
+  ],
+  "outputs": [
+   "png",
+   "mp4"
+  ],
+  "dependencies": [
+   "ffmpeg",
+   "pillow"
+  ],
+  "hardware": {
+   "cpu": "2 vCPU (mock)",
+   "ram_gb_min": 4,
+   "gpu_required": false,
+   "gpu_vram_gb_min": 0,
+   "storage_gb_estimate": 5,
+   "notes": [
+    "Declared requirements for mock execution; they exist to exercise scheduling rules."
+   ]
+  },
+  "audio": {
+   "native_tts": false,
+   "tts_bypassable": true,
+   "external_audio_supported": true,
+   "audio_export": [
+    "mp4"
+   ],
+   "notes": [
+    "Mock engine; native TTS must be bypassed when present."
+   ]
+  },
+  "licensing": {
+   "repository_license": "MIT",
+   "commercial_use": "allowed",
+   "licence_source": "src/video_os/core/engines_mock.py (built-in mock adapter, part of this repository)",
+   "licence_verified_at": "2026-12-25T23:00:00Z",
+   "asset_licences_reviewed": true,
+   "notes": [
+    "Built-in mock adapter written for this repository; not a third-party project."
+   ]
+  },
+  "integration": {
+   "adapter_status": "installed",
+   "adapter_id": "mock:what_if_animation",
+   "limitations": [
+    "Synthetic mock output for local tests and dry runs; not a real creative engine."
+   ],
+   "notes": [
+    "Adapter is implemented in this repository and covered by the automated tests."
+   ]
+  },
+  "benchmarks": [],
+  "notes": [
+   "Built-in mock engine. Its evidence flags refer to this repository's own tests, not to any external project."
+  ],
+  "installed": true,
+  "available_for_selection": true,
+  "production_approved": true,
+  "aliases": [],
+  "tags": [
+   "mock",
+   "built-in"
+  ],
+  "aspect_ratios": [
+   "16:9",
+   "9:16"
+  ],
+  "frame_rates": [
+   24
+  ],
+  "alpha_support": true,
+  "editable_output": false,
+  "visual_family": "flat_2d",
+  "supported_styles": [
+   "cartoon",
+   "expressive",
+   "comedy"
+  ],
+  "estimated_cost_usd_per_minute": 0.15,
+  "estimated_runtime_minutes": 2.0,
+  "explicit_compatibility": {},
+  "incompatible_with": [],
+  "adapter": "mock:what_if_animation",
+  "spec_path": null,
+  "resources_path": null
+ },
+ {
+  "schema_version": "1.0",
+  "engine_id": "mock_stickman",
+  "name": "Stickman Video Director (mock adapter)",
+  "description": "Built-in mock of stickman character animation for human-interaction and psychology scenes.",
+  "repository": {
+   "url": null,
+   "default_branch": null,
+   "commit": null,
+   "last_checked": null,
+   "exists": null,
+   "archived": null,
+   "fork": null,
+   "upstream_url": null,
+   "last_push_at": null,
+   "stars": null,
+   "documentation_url": null
+  },
+  "classification": {
+   "primary_type": "animation_engine",
+   "secondary_types": [
+    "character_animation",
+    "explainer_engine"
+   ]
+  },
+  "lifecycle_status": "integrated",
+  "evidence": {
+   "repository_verified": true,
+   "documentation_reviewed": true,
+   "licence_verified": true,
+   "implementation_tested": true,
+   "integration_tested": true,
+   "benchmarked": false,
+   "evidence_level": "integration_tested",
+   "sources": [
+    {
+     "type": "test_run",
+     "url": "tests/",
+     "checked_at": "2026-12-25T23:00:00Z",
+     "note": "Built-in mock adapter in this repository, exercised by the automated test suite. Not an external project."
+    }
+   ]
+  },
+  "capabilities": [
+   "2d_character_animation",
+   "character_acting",
+   "encoding",
+   "mp4_output",
+   "png_output",
+   "rendering",
+   "scene_composition",
+   "script_input",
+   "stickman_animation",
+   "storyboard_input"
+  ],
+  "inputs": [
+   "script",
+   "storyboard"
+  ],
+  "outputs": [
+   "png",
+   "mp4"
+  ],
+  "dependencies": [
+   "ffmpeg",
+   "pillow"
+  ],
+  "hardware": {
+   "cpu": "2 vCPU (mock)",
+   "ram_gb_min": 3,
+   "gpu_required": false,
+   "gpu_vram_gb_min": 0,
+   "storage_gb_estimate": 4,
+   "notes": [
+    "Declared requirements for mock execution; they exist to exercise scheduling rules."
+   ]
+  },
+  "audio": {
+   "native_tts": false,
+   "tts_bypassable": true,
+   "external_audio_supported": true,
+   "audio_export": [
+    "mp4"
+   ],
+   "notes": [
+    "Mock engine; native TTS must be bypassed when present."
+   ]
+  },
+  "licensing": {
+   "repository_license": "MIT",
+   "commercial_use": "allowed",
+   "licence_source": "src/video_os/core/engines_mock.py (built-in mock adapter, part of this repository)",
+   "licence_verified_at": "2026-12-25T23:00:00Z",
+   "asset_licences_reviewed": true,
+   "notes": [
+    "Built-in mock adapter written for this repository; not a third-party project."
+   ]
+  },
+  "integration": {
+   "adapter_status": "installed",
+   "adapter_id": "mock:stickman",
+   "limitations": [
+    "Synthetic mock output for local tests and dry runs; not a real creative engine."
+   ],
+   "notes": [
+    "Adapter is implemented in this repository and covered by the automated tests."
+   ]
+  },
+  "benchmarks": [],
+  "notes": [
+   "Built-in mock engine. Its evidence flags refer to this repository's own tests, not to any external project."
+  ],
+  "installed": true,
+  "available_for_selection": true,
+  "production_approved": true,
+  "aliases": [],
+  "tags": [
+   "mock",
+   "built-in"
+  ],
+  "aspect_ratios": [
+   "16:9",
+   "9:16"
+  ],
+  "frame_rates": [
+   24
+  ],
+  "alpha_support": true,
+  "editable_output": false,
+  "visual_family": "flat_2d",
+  "supported_styles": [
+   "minimalist",
+   "stickman"
+  ],
+  "estimated_cost_usd_per_minute": 0.1,
+  "estimated_runtime_minutes": 1.5,
+  "explicit_compatibility": {},
+  "incompatible_with": [],
+  "adapter": "mock:stickman",
+  "spec_path": null,
+  "resources_path": null
+ },
+ {
+  "schema_version": "1.0",
+  "engine_id": "mock_paper_vinyl",
+  "name": "Paper Vinyl (mock adapter)",
+  "description": "Built-in mock of miniature paper-craft environments for establishing and world-building scenes.",
+  "repository": {
+   "url": null,
+   "default_branch": null,
+   "commit": null,
+   "last_checked": null,
+   "exists": null,
+   "archived": null,
+   "fork": null,
+   "upstream_url": null,
+   "last_push_at": null,
+   "stars": null,
+   "documentation_url": null
+  },
+  "classification": {
+   "primary_type": "animation_engine",
+   "secondary_types": [
+    "image_story_engine"
+   ]
+  },
+  "lifecycle_status": "integrated",
+  "evidence": {
+   "repository_verified": true,
+   "documentation_reviewed": true,
+   "licence_verified": true,
+   "implementation_tested": true,
+   "integration_tested": true,
+   "benchmarked": false,
+   "evidence_level": "integration_tested",
+   "sources": [
+    {
+     "type": "test_run",
+     "url": "tests/",
+     "checked_at": "2026-12-25T23:00:00Z",
+     "note": "Built-in mock adapter in this repository, exercised by the automated test suite. Not an external project."
+    }
+   ]
+  },
+  "capabilities": [
+   "2d_environment_generation",
+   "encoding",
+   "mp4_output",
+   "paper_cut_visuals",
+   "png_output",
+   "reference_image_input",
+   "rendering",
+   "scene_composition",
+   "script_input"
+  ],
+  "inputs": [
+   "script",
+   "reference_image"
+  ],
+  "outputs": [
+   "png",
+   "mp4"
+  ],
+  "dependencies": [
+   "ffmpeg",
+   "pillow"
+  ],
+  "hardware": {
+   "cpu": "2 vCPU (mock)",
+   "ram_gb_min": 4,
+   "gpu_required": false,
+   "gpu_vram_gb_min": 0,
+   "storage_gb_estimate": 5,
+   "notes": [
+    "Declared requirements for mock execution; they exist to exercise scheduling rules."
+   ]
+  },
+  "audio": {
+   "native_tts": false,
+   "tts_bypassable": true,
+   "external_audio_supported": true,
+   "audio_export": [
+    "mp4"
+   ],
+   "notes": [
+    "Mock engine; native TTS must be bypassed when present."
+   ]
+  },
+  "licensing": {
+   "repository_license": "MIT",
+   "commercial_use": "allowed",
+   "licence_source": "src/video_os/core/engines_mock.py (built-in mock adapter, part of this repository)",
+   "licence_verified_at": "2026-12-25T23:00:00Z",
+   "asset_licences_reviewed": true,
+   "notes": [
+    "Built-in mock adapter written for this repository; not a third-party project."
+   ]
+  },
+  "integration": {
+   "adapter_status": "installed",
+   "adapter_id": "mock:paper_vinyl",
+   "limitations": [
+    "Synthetic mock output for local tests and dry runs; not a real creative engine."
+   ],
+   "notes": [
+    "Adapter is implemented in this repository and covered by the automated tests."
+   ]
+  },
+  "benchmarks": [],
+  "notes": [
+   "Built-in mock engine. Its evidence flags refer to this repository's own tests, not to any external project."
+  ],
+  "installed": true,
+  "available_for_selection": true,
+  "production_approved": true,
+  "aliases": [],
+  "tags": [
+   "mock",
+   "built-in"
+  ],
+  "aspect_ratios": [
+   "16:9",
+   "9:16"
+  ],
+  "frame_rates": [
+   24
+  ],
+  "alpha_support": true,
+  "editable_output": false,
+  "visual_family": "paper_craft",
+  "supported_styles": [
+   "paper_craft",
+   "miniature",
+   "tactile"
+  ],
+  "estimated_cost_usd_per_minute": 0.12,
+  "estimated_runtime_minutes": 2.0,
+  "explicit_compatibility": {},
+  "incompatible_with": [],
+  "adapter": "mock:paper_vinyl",
+  "spec_path": null,
+  "resources_path": null
+ },
+ {
+  "schema_version": "1.0",
+  "engine_id": "mock_html_explainer",
+  "name": "HTML Explainer Renderer (mock adapter)",
+  "description": "Built-in mock of an HTML/SVG diagram explainer renderer. Produces diagram stills plus SVG/HTML sidecars.",
+  "repository": {
+   "url": null,
+   "default_branch": null,
+   "commit": null,
+   "last_checked": null,
+   "exists": null,
+   "archived": null,
+   "fork": null,
+   "upstream_url": null,
+   "last_push_at": null,
+   "stars": null,
+   "documentation_url": null
+  },
+  "classification": {
+   "primary_type": "explainer_engine",
+   "secondary_types": [
+    "rendering_framework"
+   ]
+  },
+  "lifecycle_status": "integrated",
+  "evidence": {
+   "repository_verified": true,
+   "documentation_reviewed": true,
+   "licence_verified": true,
+   "implementation_tested": true,
+   "integration_tested": true,
+   "benchmarked": false,
+   "evidence_level": "integration_tested",
+   "sources": [
+    {
+     "type": "test_run",
+     "url": "tests/",
+     "checked_at": "2026-12-25T23:00:00Z",
+     "note": "Built-in mock adapter in this repository, exercised by the automated test suite. Not an external project."
+    }
+   ]
+  },
+  "capabilities": [
+   "data_visualization",
+   "html_output",
+   "infographic_generation",
+   "kinetic_typography",
+   "mp4_output",
+   "png_output",
+   "rendering",
+   "scene_composition",
+   "script_input",
+   "svg_output"
+  ],
+  "inputs": [
+   "script"
+  ],
+  "outputs": [
+   "png",
+   "svg",
+   "html",
+   "mp4"
+  ],
+  "dependencies": [
+   "ffmpeg",
+   "pillow"
+  ],
+  "hardware": {
+   "cpu": "2 vCPU (mock)",
+   "ram_gb_min": 2,
+   "gpu_required": false,
+   "gpu_vram_gb_min": 0,
+   "storage_gb_estimate": 2,
+   "notes": [
+    "Declared requirements for mock execution; they exist to exercise scheduling rules."
+   ]
+  },
+  "audio": {
+   "native_tts": false,
+   "tts_bypassable": true,
+   "external_audio_supported": true,
+   "audio_export": [
+    "mp4"
+   ],
+   "notes": [
+    "Mock engine; native TTS must be bypassed when present."
+   ]
+  },
+  "licensing": {
+   "repository_license": "MIT",
+   "commercial_use": "allowed",
+   "licence_source": "src/video_os/core/engines_mock.py (built-in mock adapter, part of this repository)",
+   "licence_verified_at": "2026-12-25T23:00:00Z",
+   "asset_licences_reviewed": true,
+   "notes": [
+    "Built-in mock adapter written for this repository; not a third-party project."
+   ]
+  },
+  "integration": {
+   "adapter_status": "installed",
+   "adapter_id": "mock:html_explainer",
+   "limitations": [
+    "Synthetic mock output for local tests and dry runs; not a real creative engine."
+   ],
+   "notes": [
+    "Adapter is implemented in this repository and covered by the automated tests."
+   ]
+  },
+  "benchmarks": [],
+  "notes": [
+   "Built-in mock engine. Its evidence flags refer to this repository's own tests, not to any external project."
+  ],
+  "installed": true,
+  "available_for_selection": true,
+  "production_approved": true,
+  "aliases": [],
+  "tags": [
+   "mock",
+   "built-in"
+  ],
+  "aspect_ratios": [
+   "16:9",
+   "9:16"
+  ],
+  "frame_rates": [
+   24
+  ],
+  "alpha_support": true,
+  "editable_output": false,
+  "visual_family": "diagram",
+  "supported_styles": [
+   "clean_infographic",
+   "flat_design",
+   "technical"
+  ],
+  "estimated_cost_usd_per_minute": 0.03,
+  "estimated_runtime_minutes": 0.5,
+  "explicit_compatibility": {},
+  "incompatible_with": [],
+  "adapter": "mock:html_explainer",
+  "spec_path": null,
+  "resources_path": null
+ },
+ {
+  "schema_version": "1.0",
+  "engine_id": "mock_manim",
+  "name": "Manim (mock adapter)",
+  "description": "Built-in mock of Manim-style mathematical and geometric animation.",
+  "repository": {
+   "url": null,
+   "default_branch": null,
+   "commit": null,
+   "last_checked": null,
+   "exists": null,
+   "archived": null,
+   "fork": null,
+   "upstream_url": null,
+   "last_push_at": null,
+   "stars": null,
+   "documentation_url": null
+  },
+  "classification": {
+   "primary_type": "explainer_engine",
+   "secondary_types": [
+    "rendering_framework"
+   ]
+  },
+  "lifecycle_status": "integrated",
+  "evidence": {
+   "repository_verified": true,
+   "documentation_reviewed": true,
+   "licence_verified": true,
+   "implementation_tested": true,
+   "integration_tested": true,
+   "benchmarked": false,
+   "evidence_level": "integration_tested",
+   "sources": [
+    {
+     "type": "test_run",
+     "url": "tests/",
+     "checked_at": "2026-12-25T23:00:00Z",
+     "note": "Built-in mock adapter in this repository, exercised by the automated test suite. Not an external project."
+    }
+   ]
+  },
+  "capabilities": [
+   "data_visualization",
+   "kinetic_typography",
+   "mp4_output",
+   "png_output",
+   "rendering",
+   "scene_composition",
+   "scientific_visualization",
+   "script_input"
+  ],
+  "inputs": [
+   "script"
+  ],
+  "outputs": [
+   "png",
+   "mp4"
+  ],
+  "dependencies": [
+   "ffmpeg",
+   "pillow"
+  ],
+  "hardware": {
+   "cpu": "2 vCPU (mock)",
+   "ram_gb_min": 4,
+   "gpu_required": false,
+   "gpu_vram_gb_min": 0,
+   "storage_gb_estimate": 4,
+   "notes": [
+    "Declared requirements for mock execution; they exist to exercise scheduling rules."
+   ]
+  },
+  "audio": {
+   "native_tts": false,
+   "tts_bypassable": true,
+   "external_audio_supported": false,
+   "audio_export": [],
+   "notes": [
+    "Mock engine; native TTS must be bypassed when present."
+   ]
+  },
+  "licensing": {
+   "repository_license": "MIT",
+   "commercial_use": "allowed",
+   "licence_source": "src/video_os/core/engines_mock.py (built-in mock adapter, part of this repository)",
+   "licence_verified_at": "2026-12-25T23:00:00Z",
+   "asset_licences_reviewed": true,
+   "notes": [
+    "Built-in mock adapter written for this repository; not a third-party project."
+   ]
+  },
+  "integration": {
+   "adapter_status": "installed",
+   "adapter_id": "mock:manim",
+   "limitations": [
+    "Synthetic mock output for local tests and dry runs; not a real creative engine."
+   ],
+   "notes": [
+    "Adapter is implemented in this repository and covered by the automated tests."
+   ]
+  },
+  "benchmarks": [],
+  "notes": [
+   "Built-in mock engine. Its evidence flags refer to this repository's own tests, not to any external project."
+  ],
+  "installed": true,
+  "available_for_selection": true,
+  "production_approved": true,
+  "aliases": [],
+  "tags": [
+   "mock",
+   "built-in"
+  ],
+  "aspect_ratios": [
+   "16:9",
+   "9:16"
+  ],
+  "frame_rates": [
+   24
+  ],
+  "alpha_support": true,
+  "editable_output": false,
+  "visual_family": "diagram",
+  "supported_styles": [
+   "mathematical",
+   "clean",
+   "technical"
+  ],
+  "estimated_cost_usd_per_minute": 0.05,
+  "estimated_runtime_minutes": 1.5,
+  "explicit_compatibility": {},
+  "incompatible_with": [],
+  "adapter": "mock:manim",
+  "spec_path": null,
+  "resources_path": null
+ },
+ {
+  "schema_version": "1.0",
+  "engine_id": "mock_painterly",
+  "name": "Painterly Scene Engine (mock adapter)",
+  "description": "Built-in mock of painterly illustrated scenes for emotional storytelling and narrated stories.",
+  "repository": {
+   "url": null,
+   "default_branch": null,
+   "commit": null,
+   "last_checked": null,
+   "exists": null,
+   "archived": null,
+   "fork": null,
+   "upstream_url": null,
+   "last_push_at": null,
+   "stars": null,
+   "documentation_url": null
+  },
+  "classification": {
+   "primary_type": "animation_engine",
+   "secondary_types": [
+    "image_story_engine"
+   ]
+  },
+  "lifecycle_status": "integrated",
+  "evidence": {
+   "repository_verified": true,
+   "documentation_reviewed": true,
+   "licence_verified": true,
+   "implementation_tested": true,
+   "integration_tested": true,
+   "benchmarked": false,
+   "evidence_level": "integration_tested",
+   "sources": [
+    {
+     "type": "test_run",
+     "url": "tests/",
+     "checked_at": "2026-12-25T23:00:00Z",
+     "note": "Built-in mock adapter in this repository, exercised by the automated test suite. Not an external project."
+    }
+   ]
+  },
+  "capabilities": [
+   "hand_drawn_visuals",
+   "image_animation",
+   "painterly_visuals",
+   "png_output",
+   "reference_image_input",
+   "rendering",
+   "scene_composition",
+   "script_input"
+  ],
+  "inputs": [
+   "script",
+   "reference_image"
+  ],
+  "outputs": [
+   "png"
+  ],
+  "dependencies": [
+   "ffmpeg",
+   "pillow"
+  ],
+  "hardware": {
+   "cpu": "2 vCPU (mock)",
+   "ram_gb_min": 4,
+   "gpu_required": false,
+   "gpu_vram_gb_min": 0,
+   "storage_gb_estimate": 4,
+   "notes": [
+    "Declared requirements for mock execution; they exist to exercise scheduling rules."
+   ]
+  },
+  "audio": {
+   "native_tts": false,
+   "tts_bypassable": true,
+   "external_audio_supported": true,
+   "audio_export": [],
+   "notes": [
+    "Mock engine; native TTS must be bypassed when present."
+   ]
+  },
+  "licensing": {
+   "repository_license": "MIT",
+   "commercial_use": "allowed",
+   "licence_source": "src/video_os/core/engines_mock.py (built-in mock adapter, part of this repository)",
+   "licence_verified_at": "2026-12-25T23:00:00Z",
+   "asset_licences_reviewed": true,
+   "notes": [
+    "Built-in mock adapter written for this repository; not a third-party project."
+   ]
+  },
+  "integration": {
+   "adapter_status": "installed",
+   "adapter_id": "mock:painterly",
+   "limitations": [
+    "Synthetic mock output for local tests and dry runs; not a real creative engine."
+   ],
+   "notes": [
+    "Adapter is implemented in this repository and covered by the automated tests."
+   ]
+  },
+  "benchmarks": [],
+  "notes": [
+   "Built-in mock engine. Its evidence flags refer to this repository's own tests, not to any external project."
+  ],
+  "installed": true,
+  "available_for_selection": true,
+  "production_approved": true,
+  "aliases": [],
+  "tags": [
+   "mock",
+   "built-in"
+  ],
+  "aspect_ratios": [
+   "16:9",
+   "9:16"
+  ],
+  "frame_rates": [
+   24
+  ],
+  "alpha_support": true,
+  "editable_output": false,
+  "visual_family": "painterly",
+  "supported_styles": [
+   "watercolor",
+   "painterly",
+   "storybook"
+  ],
+  "estimated_cost_usd_per_minute": 0.18,
+  "estimated_runtime_minutes": 2.5,
+  "explicit_compatibility": {},
+  "incompatible_with": [],
+  "adapter": "mock:painterly",
+  "spec_path": null,
+  "resources_path": null
+ },
+ {
+  "schema_version": "1.0",
+  "engine_id": "mock_blender_cinematic",
+  "name": "Blender Cinematic Renderer (mock adapter)",
+  "description": "Built-in mock of a Blender-based cinematic 3D renderer. Declares a GPU requirement so the scheduler must choose a GPU target.",
+  "repository": {
+   "url": null,
+   "default_branch": null,
+   "commit": null,
+   "last_checked": null,
+   "exists": null,
+   "archived": null,
+   "fork": null,
+   "upstream_url": null,
+   "last_push_at": null,
+   "stars": null,
+   "documentation_url": null
+  },
+  "classification": {
+   "primary_type": "animation_engine",
+   "secondary_types": [
+    "3d_scene_engine",
+    "rendering_framework"
+   ]
+  },
+  "lifecycle_status": "integrated",
+  "evidence": {
+   "repository_verified": true,
+   "documentation_reviewed": true,
+   "licence_verified": true,
+   "implementation_tested": true,
+   "integration_tested": true,
+   "benchmarked": false,
+   "evidence_level": "integration_tested",
+   "sources": [
+    {
+     "type": "test_run",
+     "url": "tests/",
+     "checked_at": "2026-12-25T23:00:00Z",
+     "note": "Built-in mock adapter in this repository, exercised by the automated test suite. Not an external project."
+    }
+   ]
+  },
+  "capabilities": [
+   "3d_character_animation",
+   "3d_environment_generation",
+   "blender_project_output",
+   "encoding",
+   "keyframe_animation",
+   "mp4_output",
+   "png_output",
+   "reference_image_input",
+   "rendering",
+   "scene_composition",
+   "script_input",
+   "storyboard_input"
+  ],
+  "inputs": [
+   "script",
+   "storyboard",
+   "reference_image"
+  ],
+  "outputs": [
+   "mp4",
+   "png",
+   "blender_project"
+  ],
+  "dependencies": [
+   "ffmpeg",
+   "pillow"
+  ],
+  "hardware": {
+   "cpu": "4 vCPU (mock)",
+   "ram_gb_min": 16,
+   "gpu_required": true,
+   "gpu_vram_gb_min": 12,
+   "storage_gb_estimate": 30,
+   "notes": [
+    "Declared requirements for mock execution; they exist to exercise scheduling rules."
+   ]
+  },
+  "audio": {
+   "native_tts": false,
+   "tts_bypassable": true,
+   "external_audio_supported": true,
+   "audio_export": [
+    "mp4"
+   ],
+   "notes": [
+    "Mock engine; native TTS must be bypassed when present."
+   ]
+  },
+  "licensing": {
+   "repository_license": "MIT",
+   "commercial_use": "allowed",
+   "licence_source": "src/video_os/core/engines_mock.py (built-in mock adapter, part of this repository)",
+   "licence_verified_at": "2026-12-25T23:00:00Z",
+   "asset_licences_reviewed": true,
+   "notes": [
+    "Built-in mock adapter written for this repository; not a third-party project."
+   ]
+  },
+  "integration": {
+   "adapter_status": "installed",
+   "adapter_id": "mock:blender_cinematic",
+   "limitations": [
+    "Synthetic mock output for local tests and dry runs; not a real creative engine."
+   ],
+   "notes": [
+    "Adapter is implemented in this repository and covered by the automated tests."
+   ]
+  },
+  "benchmarks": [],
+  "notes": [
+   "Built-in mock engine. Its evidence flags refer to this repository's own tests, not to any external project."
+  ],
+  "installed": true,
+  "available_for_selection": true,
+  "production_approved": true,
+  "aliases": [],
+  "tags": [
+   "mock",
+   "built-in"
+  ],
+  "aspect_ratios": [
+   "16:9",
+   "9:16"
+  ],
+  "frame_rates": [
+   24
+  ],
+  "alpha_support": true,
+  "editable_output": false,
+  "visual_family": "glossy_3d",
+  "supported_styles": [
+   "glossy_3d",
+   "cinematic"
+  ],
+  "estimated_cost_usd_per_minute": 0.8,
+  "estimated_runtime_minutes": 6.0,
+  "explicit_compatibility": {},
+  "incompatible_with": [],
+  "adapter": "mock:blender_cinematic",
+  "spec_path": null,
+  "resources_path": null
+ },
+ {
+  "schema_version": "1.0",
+  "engine_id": "mock_wan_video",
+  "name": "Wan Image-to-Video (mock adapter)",
+  "description": "Built-in mock of GPU-heavy image-to-video inference. Requires a GPU target.",
+  "repository": {
+   "url": null,
+   "default_branch": null,
+   "commit": null,
+   "last_checked": null,
+   "exists": null,
+   "archived": null,
+   "fork": null,
+   "upstream_url": null,
+   "last_push_at": null,
+   "stars": null,
+   "documentation_url": null
+  },
+  "classification": {
+   "primary_type": "production_engine",
+   "secondary_types": []
+  },
+  "lifecycle_status": "integrated",
+  "evidence": {
+   "repository_verified": true,
+   "documentation_reviewed": true,
+   "licence_verified": true,
+   "implementation_tested": true,
+   "integration_tested": true,
+   "benchmarked": false,
+   "evidence_level": "integration_tested",
+   "sources": [
+    {
+     "type": "test_run",
+     "url": "tests/",
+     "checked_at": "2026-12-25T23:00:00Z",
+     "note": "Built-in mock adapter in this repository, exercised by the automated test suite. Not an external project."
+    }
+   ]
+  },
+  "capabilities": [
+   "image_animation",
+   "image_input",
+   "mp4_output",
+   "rendering",
+   "video_generation"
+  ],
+  "inputs": [
+   "image",
+   "reference_image",
+   "script"
+  ],
+  "outputs": [
+   "mp4"
+  ],
+  "dependencies": [
+   "ffmpeg",
+   "pillow"
+  ],
+  "hardware": {
+   "cpu": "8 vCPU (mock)",
+   "ram_gb_min": 32,
+   "gpu_required": true,
+   "gpu_vram_gb_min": 16,
+   "storage_gb_estimate": 60,
+   "notes": [
+    "Declared requirements for mock execution; they exist to exercise scheduling rules."
+   ]
+  },
+  "audio": {
+   "native_tts": false,
+   "tts_bypassable": true,
+   "external_audio_supported": false,
+   "audio_export": [],
+   "notes": [
+    "Mock engine; native TTS must be bypassed when present."
+   ]
+  },
+  "licensing": {
+   "repository_license": "MIT",
+   "commercial_use": "allowed",
+   "licence_source": "src/video_os/core/engines_mock.py (built-in mock adapter, part of this repository)",
+   "licence_verified_at": "2026-12-25T23:00:00Z",
+   "asset_licences_reviewed": true,
+   "notes": [
+    "Built-in mock adapter written for this repository; not a third-party project."
+   ]
+  },
+  "integration": {
+   "adapter_status": "installed",
+   "adapter_id": "mock:wan_video",
+   "limitations": [
+    "Synthetic mock output for local tests and dry runs; not a real creative engine."
+   ],
+   "notes": [
+    "Adapter is implemented in this repository and covered by the automated tests."
+   ]
+  },
+  "benchmarks": [],
+  "notes": [
+   "Built-in mock engine. Its evidence flags refer to this repository's own tests, not to any external project."
+  ],
+  "installed": true,
+  "available_for_selection": true,
+  "production_approved": true,
+  "aliases": [],
+  "tags": [
+   "mock",
+   "built-in"
+  ],
+  "aspect_ratios": [
+   "16:9",
+   "9:16"
+  ],
+  "frame_rates": [
+   24
+  ],
+  "alpha_support": true,
+  "editable_output": false,
+  "visual_family": "photoreal_ai",
+  "supported_styles": [
+   "photoreal",
+   "ai_cinematic"
+  ],
+  "estimated_cost_usd_per_minute": 1.6,
+  "estimated_runtime_minutes": 12.0,
+  "explicit_compatibility": {},
+  "incompatible_with": [],
+  "adapter": "mock:wan_video",
+  "spec_path": null,
+  "resources_path": null
+ },
+ {
+  "schema_version": "1.0",
+  "engine_id": "mock_faceless_shorts",
+  "name": "Faceless Shorts Creator (mock adapter)",
+  "description": "Built-in mock of a faceless shorts creator. Declares native TTS so the platform must bypass it and use the central TTS service.",
+  "repository": {
+   "url": null,
+   "default_branch": null,
+   "commit": null,
+   "last_checked": null,
+   "exists": null,
+   "archived": null,
+   "fork": null,
+   "upstream_url": null,
+   "last_push_at": null,
+   "stars": null,
+   "documentation_url": null
+  },
+  "classification": {
+   "primary_type": "animation_engine",
+   "secondary_types": []
+  },
+  "lifecycle_status": "integrated",
+  "evidence": {
+   "repository_verified": true,
+   "documentation_reviewed": true,
+   "licence_verified": true,
+   "implementation_tested": true,
+   "integration_tested": true,
+   "benchmarked": false,
+   "evidence_level": "integration_tested",
+   "sources": [
+    {
+     "type": "test_run",
+     "url": "tests/",
+     "checked_at": "2026-12-25T23:00:00Z",
+     "note": "Built-in mock adapter in this repository, exercised by the automated test suite. Not an external project."
+    }
+   ]
+  },
+  "capabilities": [
+   "kinetic_typography",
+   "mp4_output",
+   "png_output",
+   "rendering",
+   "scene_composition",
+   "script_input",
+   "subtitles"
+  ],
+  "inputs": [
+   "script"
+  ],
+  "outputs": [
+   "png",
+   "mp4"
+  ],
+  "dependencies": [
+   "ffmpeg",
+   "pillow"
+  ],
+  "hardware": {
+   "cpu": "2 vCPU (mock)",
+   "ram_gb_min": 2,
+   "gpu_required": false,
+   "gpu_vram_gb_min": 0,
+   "storage_gb_estimate": 2,
+   "notes": [
+    "Declared requirements for mock execution; they exist to exercise scheduling rules."
+   ]
+  },
+  "audio": {
+   "native_tts": true,
+   "tts_bypassable": true,
+   "external_audio_supported": true,
+   "audio_export": [
+    "mp4"
+   ],
+   "notes": [
+    "Mock engine; native TTS must be bypassed when present."
+   ]
+  },
+  "licensing": {
+   "repository_license": "MIT",
+   "commercial_use": "allowed",
+   "licence_source": "src/video_os/core/engines_mock.py (built-in mock adapter, part of this repository)",
+   "licence_verified_at": "2026-12-25T23:00:00Z",
+   "asset_licences_reviewed": true,
+   "notes": [
+    "Built-in mock adapter written for this repository; not a third-party project."
+   ]
+  },
+  "integration": {
+   "adapter_status": "installed",
+   "adapter_id": "mock:faceless_shorts",
+   "limitations": [
+    "Synthetic mock output for local tests and dry runs; not a real creative engine."
+   ],
+   "notes": [
+    "Adapter is implemented in this repository and covered by the automated tests."
+   ]
+  },
+  "benchmarks": [],
+  "notes": [
+   "Built-in mock engine. Its evidence flags refer to this repository's own tests, not to any external project."
+  ],
+  "installed": true,
+  "available_for_selection": true,
+  "production_approved": true,
+  "aliases": [],
+  "tags": [
+   "mock",
+   "built-in"
+  ],
+  "aspect_ratios": [
+   "16:9",
+   "9:16"
+  ],
+  "frame_rates": [
+   24
+  ],
+  "alpha_support": true,
+  "editable_output": false,
+  "visual_family": "diagram",
+  "supported_styles": [
+   "stock",
+   "minimal"
+  ],
+  "estimated_cost_usd_per_minute": 0.06,
+  "estimated_runtime_minutes": 1.0,
+  "explicit_compatibility": {},
+  "incompatible_with": [],
+  "adapter": "mock:faceless_shorts",
+  "spec_path": null,
+  "resources_path": null
+ }
+]

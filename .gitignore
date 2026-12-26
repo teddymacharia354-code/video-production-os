@@ -1,0 +1,7 @@
+.venv/
+var/
+__pycache__/
+*.pyc
+.pytest_cache/
+examples/out/_segments/
+.env

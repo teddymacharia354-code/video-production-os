@@ -1,0 +1,63 @@
+{
+ "schema_version": "1.0",
+ "recipe_id": "explainer-data-hybrid",
+ "name": "Explainer Data Hybrid",
+ "video_type": "explainer",
+ "description": "Manim renders mathematical/data segments, Explainer Video renders diagram segments in parallel, HyperFrames sequences them with camera moves, and the media encoder produces the final MP4. TTS is disabled: narration must be supplied externally or the video stays silent.",
+ "stages": [
+  {
+   "stage_id": "data_visualisation",
+   "description": "Mathematical and data-driven animation segments",
+   "mode": "sequential",
+   "engine_id": "manim-skill",
+   "inputs": ["script"],
+   "outputs": ["mp4"]
+  },
+  {
+   "stage_id": "diagram_scenes",
+   "description": "Diagram and infographic segments generated in parallel",
+   "mode": "parallel",
+   "engine_id": "explainer-video",
+   "inputs": ["script"],
+   "outputs": ["mp4"]
+  },
+  {
+   "stage_id": "narration",
+   "description": "Central audio service with TTS disabled; user narration is optional",
+   "mode": "sequential",
+   "service_id": "central-audio-service",
+   "inputs": ["script", "audio"],
+   "external_inputs": ["audio"],
+   "outputs": ["wav"],
+   "optional": true
+  },
+  {
+   "stage_id": "composition",
+   "description": "Scene assembly and transitions",
+   "mode": "sequential",
+   "engine_id": "hyperframes",
+   "inputs": ["video", "audio"],
+   "outputs": ["mp4"]
+  },
+  {
+   "stage_id": "final_encoding",
+   "description": "Final mux and encode",
+   "mode": "sequential",
+   "service_id": "media-encoder",
+   "inputs": ["video", "audio"],
+   "outputs": ["mp4"]
+  }
+ ],
+ "tts": {"mode": "disabled", "provider": null, "fallback_allowed": false},
+ "narration": {"external_narration_priority": true},
+ "captions_available": true,
+ "captions_default": false,
+ "approval_required": true,
+ "estimated_cost": null,
+ "estimated_duration_seconds": null,
+ "resource_requirements": {"render_target": "local_cpu", "cpu_cores_min": 4, "ram_gb_min": 8, "gpu_required": false, "vram_gb_min": 0, "storage_gb_min": 10},
+ "failure_policy": {"on_failure": "abort", "max_retries": 1},
+ "output_validation": {"required_outputs": ["mp4"], "required_qa_checks": ["file_exists", "video_probe", "duration_match"], "require_non_empty": true},
+ "notes": ["TTS is disabled; supply narration externally or accept a silent video."],
+ "tags": ["explainer", "data", "no-tts", "hybrid"]
+}

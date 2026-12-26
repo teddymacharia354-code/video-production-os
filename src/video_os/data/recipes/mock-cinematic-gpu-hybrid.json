@@ -1,0 +1,54 @@
+{
+ "schema_version": "1.0",
+ "recipe_id": "mock-cinematic-gpu-hybrid",
+ "name": "Mock Cinematic GPU Hybrid",
+ "video_type": "cinematic_short",
+ "description": "Local demonstration recipe: a GPU-required cinematic renderer (mock) plus a CPU character animation mock, central audio service and media encoder. Shows a recipe that must run on a GPU render target.",
+ "stages": [
+  {
+   "stage_id": "cinematic_scene",
+   "description": "GPU-required cinematic establishing clip (mock renderer)",
+   "mode": "sequential",
+   "engine_id": "mock_blender_cinematic",
+   "inputs": ["script"],
+   "outputs": ["mp4"]
+  },
+  {
+   "stage_id": "character_layer",
+   "description": "Expressive character beat rendered on CPU in parallel",
+   "mode": "parallel",
+   "engine_id": "mock_what_if_animation",
+   "inputs": ["script"],
+   "outputs": ["mp4"]
+  },
+  {
+   "stage_id": "narration",
+   "description": "Central audio service (external narration first, optional TTS)",
+   "mode": "sequential",
+   "service_id": "central-audio-service",
+   "inputs": ["script", "audio"],
+   "external_inputs": ["audio"],
+   "outputs": ["wav"]
+  },
+  {
+   "stage_id": "final_assembly",
+   "description": "Mock final assembly and encoding",
+   "mode": "sequential",
+   "service_id": "media-encoder",
+   "inputs": ["video", "audio"],
+   "outputs": ["mp4"]
+  }
+ ],
+ "tts": {"mode": "optional", "provider": "central_default", "fallback_allowed": false},
+ "narration": {"external_narration_priority": true},
+ "captions_available": true,
+ "captions_default": false,
+ "approval_required": true,
+ "estimated_cost": null,
+ "estimated_duration_seconds": null,
+ "resource_requirements": {"render_target": "ec2_gpu", "cpu_cores_min": 4, "ram_gb_min": 16, "gpu_required": true, "vram_gb_min": 12, "storage_gb_min": 30},
+ "failure_policy": {"on_failure": "retry_stage", "max_retries": 1},
+ "output_validation": {"required_outputs": ["mp4"], "required_qa_checks": ["file_exists", "video_probe", "duration_match"], "require_non_empty": true},
+ "notes": ["Uses built-in mock engines only; no external repository or paid service is required."],
+ "tags": ["mock", "gpu", "hybrid", "demo"]
+}

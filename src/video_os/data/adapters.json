@@ -1,0 +1,72 @@
+[
+  {
+    "adapter_id": "mock-media-encoder",
+    "name": "Mock media encoder",
+    "description": "Local mock encoder used by tests and dry runs. Accepts images, image sequences, SVG/HTML/canvas scenes, audio and text, and reports that it can produce video, image, image_sequence, audio, script, storyboard or text outputs. It does not produce real media files.",
+    "kind": "conversion",
+    "from_formats": ["png", "jpeg", "webp", "image_sequence", "svg", "html", "canvas", "wav", "mp3", "script", "storyboard", "text"],
+    "accepts_as": ["video", "image", "image_sequence", "audio", "script", "storyboard", "text"],
+    "status": "available",
+    "evidence": "Built-in test double. Exercised by tests/test_compatibility.py and tests/test_e2e_hybrid.py. Not a real encoder."
+  },
+  {
+    "adapter_id": "ffmpeg-media-encoder",
+    "name": "FFmpeg media encoder adapter",
+    "description": "Converts stills, image sequences and audio into video/audio streams with FFmpeg. Planned: the adapter code is not implemented in this stage.",
+    "kind": "conversion",
+    "from_formats": ["png", "jpeg", "webp", "image_sequence", "wav", "mp3"],
+    "accepts_as": ["video", "image_sequence", "audio"],
+    "status": "planned",
+    "evidence": "Planned adapter. Compatibility results that depend on it are reported as custom_integration_required until it is implemented and tested."
+  },
+  {
+    "adapter_id": "ffmpeg-frame-extractor",
+    "name": "FFmpeg frame and audio extractor",
+    "description": "Extracts frames or audio tracks from video files with FFmpeg. Planned, not implemented in this stage.",
+    "kind": "conversion",
+    "from_formats": ["mp4", "webm", "transparent_video"],
+    "accepts_as": ["image_sequence", "image", "audio"],
+    "status": "planned",
+    "evidence": "Planned adapter. Not available for compatibility claims until implemented and tested."
+  },
+  {
+    "adapter_id": "svg-rasteriser",
+    "name": "SVG rasteriser",
+    "description": "Rasterises SVG scenes or layers into PNG/image-sequence assets. Planned, not implemented in this stage.",
+    "kind": "conversion",
+    "from_formats": ["svg"],
+    "accepts_as": ["image", "image_sequence"],
+    "status": "planned",
+    "evidence": "Planned adapter. Not available for compatibility claims until implemented and tested."
+  },
+  {
+    "adapter_id": "html-frame-renderer",
+    "name": "HTML frame renderer",
+    "description": "Renders HTML scenes or layers to frames using a headless browser. Planned, not implemented in this stage.",
+    "kind": "conversion",
+    "from_formats": ["html"],
+    "accepts_as": ["image", "image_sequence", "video"],
+    "status": "planned",
+    "evidence": "Planned adapter. Not available for compatibility claims until implemented and tested."
+  },
+  {
+    "adapter_id": "canvas-frame-renderer",
+    "name": "Canvas frame renderer",
+    "description": "Renders Canvas 2D scenes to frames. Planned, not implemented in this stage.",
+    "kind": "conversion",
+    "from_formats": ["canvas"],
+    "accepts_as": ["image", "image_sequence", "video"],
+    "status": "planned",
+    "evidence": "Planned adapter. Not available for compatibility claims until implemented and tested."
+  },
+  {
+    "adapter_id": "scene-ir-bridge",
+    "name": "Scene IR bridge",
+    "description": "Bridge that turns web/3D engine artefacts (SVG, HTML, Canvas, WebGL, Three.js, Blender projects) into scene-IR layers for the central compositor. Planned, not implemented in this stage.",
+    "kind": "bridge",
+    "from_formats": ["svg", "html", "canvas", "webgl", "threejs", "blender_project", "transparent_video"],
+    "accepts_as": ["video", "image", "image_sequence", "transparent_video", "image"],
+    "status": "planned",
+    "evidence": "Planned bridge. Not available for compatibility claims until implemented and tested."
+  }
+]

@@ -1,0 +1,3964 @@
+[
+ {
+  "schema_version": "1.0",
+  "engine_id": "cartoon-shorts-kit",
+  "name": "Cartoon Shorts Kit",
+  "description": "Free Claude Code skill for vertical animated shorts: flat 2D characters in a painted 3D world, built with three.js + Remotion. Example scene, character kit and PASS/FAIL checkers.",
+  "repository": {
+   "url": "https://github.com/WinkLore/cartoon-shorts-kit",
+   "default_branch": "main",
+   "commit": null,
+   "last_checked": "2026-12-25T23:00:00Z",
+   "exists": true,
+   "archived": false,
+   "fork": false,
+   "upstream_url": null,
+   "last_push_at": "2026-12-13T09:46:34Z",
+   "stars": 212,
+   "documentation_url": "https://github.com/WinkLore/cartoon-shorts-kit#readme"
+  },
+  "classification": {
+   "primary_type": "animation_engine",
+   "secondary_types": [
+    "character_animation",
+    "3d_scene_engine",
+    "production_skill"
+   ]
+  },
+  "lifecycle_status": "evidence_verified",
+  "evidence": {
+   "repository_verified": true,
+   "documentation_reviewed": true,
+   "licence_verified": true,
+   "implementation_tested": false,
+   "integration_tested": false,
+   "benchmarked": false,
+   "evidence_level": "licence_confirmed",
+   "sources": [
+    {
+     "type": "github_repo_api",
+     "url": "https://api.github.com/repos/WinkLore/cartoon-shorts-kit",
+     "checked_at": "2026-12-25T23:00:00Z",
+     "note": "Repository metadata checked: existence, archived, default branch, last push, stars, licence detection."
+    },
+    {
+     "type": "readme",
+     "url": "https://github.com/WinkLore/cartoon-shorts-kit#readme",
+     "checked_at": "2026-12-25T23:00:00Z",
+     "note": "README excerpt reviewed to confirm project identity and documented functionality."
+    }
+   ]
+  },
+  "capabilities": [
+   "2d_character_animation",
+   "3d_environment_generation",
+   "character_acting",
+   "encoding",
+   "image_sequence_output",
+   "mp4_output",
+   "png_output",
+   "reference_image_input",
+   "rendering",
+   "scene_composition",
+   "script_input",
+   "storyboard_input"
+  ],
+  "inputs": [
+   "script",
+   "storyboard",
+   "reference_image"
+  ],
+  "outputs": [
+   "mp4"
+  ],
+  "dependencies": [
+   "node>=18",
+   "remotion",
+   "three.js",
+   "ffmpeg",
+   "python>=3.10 (audio/checker)"
+  ],
+  "hardware": {
+   "cpu": "unknown",
+   "ram_gb_min": null,
+   "gpu_required": null,
+   "gpu_vram_gb_min": null,
+   "storage_gb_estimate": 1.0,
+   "notes": [
+    "README: about 1 GB free disk, Node.js 18+; tested on Windows 11, macOS/Linux expected but not tested.",
+    "Remotion renders frames in a headless browser."
+   ]
+  },
+  "audio": {
+   "native_tts": false,
+   "tts_bypassable": null,
+   "external_audio_supported": true,
+   "audio_export": [],
+   "notes": [
+    "README: kit has no voices, music or sound effects; the user records or supplies voice."
+   ]
+  },
+  "licensing": {
+   "repository_license": "MIT",
+   "commercial_use": "allowed",
+   "licence_source": "https://api.github.com/repos/WinkLore/cartoon-shorts-kit",
+   "licence_verified_at": "2026-12-25T23:00:00Z",
+   "asset_licences_reviewed": false,
+   "notes": [
+    "Licence status reflects repository-level licence detection/inspection only; third-party assets, downloaded models and external API terms were not reviewed."
+   ]
+  },
+  "integration": {
+   "adapter_status": "not_started",
+   "adapter_id": null,
+   "limitations": [
+    "No built-in voice or music.",
+    "Full pipeline was not installed or run."
+   ],
+   "notes": [
+    "No adapter implemented; repository not cloned. Compatibility results are based on declared I/O only."
+   ]
+  },
+  "benchmarks": [],
+  "notes": [
+   "Metadata verified via GitHub API and README excerpt review on 2026-12-25. Full documentation, source code and third-party assets were not audited. Repository was not cloned, installed or executed.",
+   "Capabilities, inputs and outputs were inferred conservatively from the repository description and README excerpt. Confirm against the source before marking this engine integration-tested."
+  ],
+  "installed": false,
+  "available_for_selection": false,
+  "production_approved": false,
+  "aliases": [
+   "Muse Animated Shorts / Cartoon Shorts Kit"
+  ],
+  "tags": [
+   "animation",
+   "vertical",
+   "remotion",
+   "threejs"
+  ],
+  "aspect_ratios": [
+   "9:16"
+  ],
+  "frame_rates": [],
+  "alpha_support": null,
+  "editable_output": false,
+  "visual_family": null,
+  "supported_styles": [],
+  "estimated_cost_usd_per_minute": null,
+  "estimated_runtime_minutes": null,
+  "explicit_compatibility": {},
+  "incompatible_with": [],
+  "adapter": null,
+  "spec_path": null,
+  "resources_path": null
+ },
+ {
+  "schema_version": "1.0",
+  "engine_id": "claude-animation-base",
+  "name": "Claude Animation Base",
+  "description": "A starter kit for animating hand-painted cartoons with Claude: p5.js + p5.brush, the Clawd character, 31 acted emotions and a guide for the model",
+  "repository": {
+   "url": "https://github.com/JohnHeibel/ClaudeAnimationBase",
+   "default_branch": "main",
+   "commit": null,
+   "last_checked": "2026-12-25T23:00:00Z",
+   "exists": true,
+   "archived": false,
+   "fork": false,
+   "upstream_url": null,
+   "last_push_at": "2026-09-24T07:41:21Z",
+   "stars": 3811,
+   "documentation_url": "https://github.com/JohnHeibel/ClaudeAnimationBase#readme"
+  },
+  "classification": {
+   "primary_type": "animation_engine",
+   "secondary_types": [
+    "character_animation",
+    "rendering_framework",
+    "production_skill"
+   ]
+  },
+  "lifecycle_status": "evidence_verified",
+  "evidence": {
+   "repository_verified": true,
+   "documentation_reviewed": true,
+   "licence_verified": true,
+   "implementation_tested": false,
+   "integration_tested": false,
+   "benchmarked": false,
+   "evidence_level": "licence_confirmed",
+   "sources": [
+    {
+     "type": "github_repo_api",
+     "url": "https://api.github.com/repos/JohnHeibel/ClaudeAnimationBase",
+     "checked_at": "2026-12-25T23:00:00Z",
+     "note": "Repository metadata checked: existence, archived, default branch, last push, stars, licence detection."
+    },
+    {
+     "type": "readme",
+     "url": "https://github.com/JohnHeibel/ClaudeAnimationBase#readme",
+     "checked_at": "2026-12-25T23:00:00Z",
+     "note": "README excerpt reviewed to confirm project identity and documented functionality."
+    }
+   ]
+  },
+  "capabilities": [
+   "2d_character_animation",
+   "character_acting",
+   "character_expression",
+   "hand_drawn_visuals",
+   "image_animation",
+   "mp4_output",
+   "png_output",
+   "rendering",
+   "script_input",
+   "storyboard_input"
+  ],
+  "inputs": [
+   "script",
+   "storyboard"
+  ],
+  "outputs": [
+   "mp4",
+   "png"
+  ],
+  "dependencies": [
+   "node",
+   "google-chrome",
+   "p5.js",
+   "p5.brush",
+   "ffmpeg"
+  ],
+  "hardware": {
+   "cpu": "unknown",
+   "ram_gb_min": null,
+   "gpu_required": false,
+   "gpu_vram_gb_min": null,
+   "storage_gb_estimate": null,
+   "notes": [
+    "README: without a dedicated GPU p5.brush watercolour fills render slowly (seconds per frame)."
+   ]
+  },
+  "audio": {
+   "native_tts": null,
+   "tts_bypassable": null,
+   "external_audio_supported": null,
+   "audio_export": [],
+   "notes": [
+    "README excerpt does not document audio handling."
+   ]
+  },
+  "licensing": {
+   "repository_license": "MIT",
+   "commercial_use": "allowed",
+   "licence_source": "https://api.github.com/repos/JohnHeibel/ClaudeAnimationBase",
+   "licence_verified_at": "2026-12-25T23:00:00Z",
+   "asset_licences_reviewed": false,
+   "notes": [
+    "Licence status reflects repository-level licence detection/inspection only; third-party assets, downloaded models and external API terms were not reviewed."
+   ]
+  },
+  "integration": {
+   "adapter_status": "not_started",
+   "adapter_id": null,
+   "limitations": [
+    "CPU rendering is slow for watercolour fills.",
+    "Chrome and ffmpeg are required."
+   ],
+   "notes": [
+    "No adapter implemented; repository not cloned. Compatibility results are based on declared I/O only."
+   ]
+  },
+  "benchmarks": [],
+  "notes": [
+   "Metadata verified via GitHub API and README excerpt review on 2026-12-25. Full documentation, source code and third-party assets were not audited. Repository was not cloned, installed or executed.",
+   "Capabilities, inputs and outputs were inferred conservatively from the repository description and README excerpt. Confirm against the source before marking this engine integration-tested."
+  ],
+  "installed": false,
+  "available_for_selection": false,
+  "production_approved": false,
+  "aliases": [],
+  "tags": [
+   "animation",
+   "hand-drawn",
+   "p5js"
+  ],
+  "aspect_ratios": [],
+  "frame_rates": [],
+  "alpha_support": null,
+  "editable_output": true,
+  "visual_family": null,
+  "supported_styles": [],
+  "estimated_cost_usd_per_minute": null,
+  "estimated_runtime_minutes": null,
+  "explicit_compatibility": {},
+  "incompatible_with": [],
+  "adapter": null,
+  "spec_path": null,
+  "resources_path": null
+ },
+ {
+  "schema_version": "1.0",
+  "engine_id": "story-to-handdrawn-video",
+  "name": "Story to Handdrawn Video",
+  "description": "Agent skill: convert Chinese story copy or ordered images into a hand-drawn diary-comic animation (silent MP4 picture track).",
+  "repository": {
+   "url": "https://github.com/gnipbao/story-to-handdrawn-video",
+   "default_branch": "main",
+   "commit": null,
+   "last_checked": "2026-12-25T23:00:00Z",
+   "exists": true,
+   "archived": false,
+   "fork": false,
+   "upstream_url": null,
+   "last_push_at": "2026-09-22T10:13:34Z",
+   "stars": 2645,
+   "documentation_url": "https://github.com/gnipbao/story-to-handdrawn-video#readme"
+  },
+  "classification": {
+   "primary_type": "image_story_engine",
+   "secondary_types": [
+    "production_skill",
+    "rendering_framework",
+    "animation_engine"
+   ]
+  },
+  "lifecycle_status": "evidence_verified",
+  "evidence": {
+   "repository_verified": true,
+   "documentation_reviewed": true,
+   "licence_verified": true,
+   "implementation_tested": false,
+   "integration_tested": false,
+   "benchmarked": false,
+   "evidence_level": "licence_confirmed",
+   "sources": [
+    {
+     "type": "github_repo_api",
+     "url": "https://api.github.com/repos/gnipbao/story-to-handdrawn-video",
+     "checked_at": "2026-12-25T23:00:00Z",
+     "note": "Repository metadata checked: existence, archived, default branch, last push, stars, licence detection."
+    },
+    {
+     "type": "readme",
+     "url": "https://github.com/gnipbao/story-to-handdrawn-video#readme",
+     "checked_at": "2026-12-25T23:00:00Z",
+     "note": "README excerpt reviewed to confirm project identity and documented functionality."
+    }
+   ]
+  },
+  "capabilities": [
+   "encoding",
+   "hand_drawn_visuals",
+   "image_animation",
+   "image_input",
+   "image_sequence_generation",
+   "image_sequence_output",
+   "mp4_output",
+   "png_output",
+   "reference_image_input",
+   "rendering",
+   "scene_composition",
+   "script_input"
+  ],
+  "inputs": [
+   "script",
+   "image",
+   "reference_image"
+  ],
+  "outputs": [
+   "mp4",
+   "png",
+   "image_sequence"
+  ],
+  "dependencies": [
+   "node>=20",
+   "python>=3.10",
+   "ffmpeg",
+   "remotion",
+   "headless browser"
+  ],
+  "hardware": {
+   "cpu": "unknown",
+   "ram_gb_min": null,
+   "gpu_required": null,
+   "gpu_vram_gb_min": null,
+   "storage_gb_estimate": null,
+   "notes": [
+    "Image generation is done by an agent image tool, not locally by the repo."
+   ]
+  },
+  "audio": {
+   "native_tts": false,
+   "tts_bypassable": true,
+   "external_audio_supported": true,
+   "audio_export": [],
+   "notes": [
+    "README: outputs a silent MP4 picture track for later narration/BGM."
+   ]
+  },
+  "licensing": {
+   "repository_license": "MIT",
+   "commercial_use": "allowed",
+   "licence_source": "https://api.github.com/repos/gnipbao/story-to-handdrawn-video",
+   "licence_verified_at": "2026-12-25T23:00:00Z",
+   "asset_licences_reviewed": false,
+   "notes": [
+    "Licence status reflects repository-level licence detection/inspection only; third-party assets, downloaded models and external API terms were not reviewed."
+   ]
+  },
+  "integration": {
+   "adapter_status": "not_started",
+   "adapter_id": null,
+   "limitations": [
+    "README is in Chinese.",
+    "Outputs a silent picture track; narration/music must be added later.",
+    "New image generation needs an agent image tool."
+   ],
+   "notes": [
+    "No adapter implemented; repository not cloned. Compatibility results are based on declared I/O only."
+   ]
+  },
+  "benchmarks": [],
+  "notes": [
+   "Metadata verified via GitHub API and README excerpt review on 2026-12-25. Full documentation, source code and third-party assets were not audited. Repository was not cloned, installed or executed.",
+   "Capabilities, inputs and outputs were inferred conservatively from the repository description and README excerpt. Confirm against the source before marking this engine integration-tested."
+  ],
+  "installed": false,
+  "available_for_selection": false,
+  "production_approved": false,
+  "aliases": [],
+  "tags": [
+   "hand-drawn",
+   "story",
+   "remotion"
+  ],
+  "aspect_ratios": [
+   "3:4"
+  ],
+  "frame_rates": [],
+  "alpha_support": null,
+  "editable_output": true,
+  "visual_family": null,
+  "supported_styles": [],
+  "estimated_cost_usd_per_minute": null,
+  "estimated_runtime_minutes": null,
+  "explicit_compatibility": {},
+  "incompatible_with": [],
+  "adapter": null,
+  "spec_path": null,
+  "resources_path": null
+ },
+ {
+  "schema_version": "1.0",
+  "engine_id": "claude-3d-animated-shorts",
+  "name": "Claude 3D Animated Shorts",
+  "description": "Claude skill: vertical 3D animated story Shorts (three.js) in the RicksClips style \u2014 real 3D characters, office/home sets, no AI video",
+  "repository": {
+   "url": "https://github.com/thuann-vn/claude-3d-animated-shorts",
+   "default_branch": "main",
+   "commit": null,
+   "last_checked": "2026-12-25T23:00:00Z",
+   "exists": true,
+   "archived": false,
+   "fork": false,
+   "upstream_url": null,
+   "last_push_at": "2026-11-12T08:39:02Z",
+   "stars": 201,
+   "documentation_url": "https://github.com/thuann-vn/claude-3d-animated-shorts#readme"
+  },
+  "classification": {
+   "primary_type": "animation_engine",
+   "secondary_types": [
+    "3d_scene_engine",
+    "character_animation",
+    "production_skill"
+   ]
+  },
+  "lifecycle_status": "evidence_verified",
+  "evidence": {
+   "repository_verified": true,
+   "documentation_reviewed": true,
+   "licence_verified": true,
+   "implementation_tested": false,
+   "integration_tested": false,
+   "benchmarked": false,
+   "evidence_level": "licence_confirmed",
+   "sources": [
+    {
+     "type": "github_repo_api",
+     "url": "https://api.github.com/repos/thuann-vn/claude-3d-animated-shorts",
+     "checked_at": "2026-12-25T23:00:00Z",
+     "note": "Repository metadata checked: existence, archived, default branch, last push, stars, licence detection."
+    },
+    {
+     "type": "readme",
+     "url": "https://github.com/thuann-vn/claude-3d-animated-shorts#readme",
+     "checked_at": "2026-12-25T23:00:00Z",
+     "note": "README excerpt reviewed to confirm project identity and documented functionality."
+    },
+    {
+     "type": "license_file",
+     "url": "https://github.com/thuann-vn/claude-3d-animated-shorts/blob/main/LICENSE",
+     "checked_at": "2026-12-25T23:00:00Z",
+     "note": "LICENSE file text inspected via raw.githubusercontent.com."
+    }
+   ]
+  },
+  "capabilities": [
+   "3d_character_animation",
+   "3d_environment_generation",
+   "character_acting",
+   "mp4_output",
+   "png_output",
+   "reference_image_input",
+   "rendering",
+   "scene_composition",
+   "script_input",
+   "storyboard_input"
+  ],
+  "inputs": [
+   "script",
+   "storyboard",
+   "reference_image"
+  ],
+  "outputs": [
+   "mp4",
+   "png"
+  ],
+  "dependencies": [
+   "node",
+   "three.js",
+   "ffmpeg",
+   "ElevenLabs API (voice/timings)"
+  ],
+  "hardware": {
+   "cpu": "unknown",
+   "ram_gb_min": null,
+   "gpu_required": null,
+   "gpu_vram_gb_min": null,
+   "storage_gb_estimate": null,
+   "notes": [
+    "README: three.js frames rendered frame by frame on the local machine; no AI video model."
+   ]
+  },
+  "audio": {
+   "native_tts": true,
+   "tts_bypassable": null,
+   "external_audio_supported": null,
+   "audio_export": [],
+   "notes": [
+    "README: tools use ElevenLabs voice with word timings. Whether native TTS can be bypassed was not audited."
+   ]
+  },
+  "licensing": {
+   "repository_license": "MIT",
+   "commercial_use": "allowed",
+   "licence_source": "https://api.github.com/repos/thuann-vn/claude-3d-animated-shorts",
+   "licence_verified_at": "2026-12-25T23:00:00Z",
+   "asset_licences_reviewed": false,
+   "notes": [
+    "Licence status reflects repository-level licence detection/inspection only; third-party assets, downloaded models and external API terms were not reviewed."
+   ]
+  },
+  "integration": {
+   "adapter_status": "not_started",
+   "adapter_id": null,
+   "limitations": [
+    "Requires an ElevenLabs API key for native voice (paid dependency).",
+    "Asset fetch script downloads third-party rigs/fonts that are not redistributed; their licences were not reviewed."
+   ],
+   "notes": [
+    "No adapter implemented; repository not cloned. Compatibility results are based on declared I/O only."
+   ]
+  },
+  "benchmarks": [],
+  "notes": [
+   "Metadata verified via GitHub API and README excerpt review on 2026-12-25. Full documentation, source code and third-party assets were not audited. Repository was not cloned, installed or executed.",
+   "Capabilities, inputs and outputs were inferred conservatively from the repository description and README excerpt. Confirm against the source before marking this engine integration-tested.",
+   "GitHub API reported NOASSERTION, but LICENSE file contains MIT text (inspected 2026-12-25)."
+  ],
+  "installed": false,
+  "available_for_selection": false,
+  "production_approved": false,
+  "aliases": [
+   "Claude 3D Animated Shorts (3D)"
+  ],
+  "tags": [
+   "3d",
+   "threejs",
+   "shorts"
+  ],
+  "aspect_ratios": [
+   "9:16"
+  ],
+  "frame_rates": [],
+  "alpha_support": null,
+  "editable_output": false,
+  "visual_family": null,
+  "supported_styles": [],
+  "estimated_cost_usd_per_minute": null,
+  "estimated_runtime_minutes": null,
+  "explicit_compatibility": {},
+  "incompatible_with": [],
+  "adapter": null,
+  "spec_path": null,
+  "resources_path": null
+ },
+ {
+  "schema_version": "1.0",
+  "engine_id": "create-blender-story-video",
+  "name": "Create Blender Story Video",
+  "description": "Agent Skill for resilient Blender story-video production, monitoring, Resolve editing, and verified 4K delivery",
+  "repository": {
+   "url": "https://github.com/yoruuuchan/create-blender-story-video",
+   "default_branch": "main",
+   "commit": null,
+   "last_checked": "2026-12-25T23:00:00Z",
+   "exists": true,
+   "archived": false,
+   "fork": false,
+   "upstream_url": null,
+   "last_push_at": "2026-12-24T03:59:13Z",
+   "stars": 100,
+   "documentation_url": "https://github.com/yoruuuchan/create-blender-story-video#readme"
+  },
+  "classification": {
+   "primary_type": "production_skill",
+   "secondary_types": [
+    "3d_scene_engine",
+    "orchestration_engine",
+    "rendering_framework"
+   ]
+  },
+  "lifecycle_status": "evidence_verified",
+  "evidence": {
+   "repository_verified": true,
+   "documentation_reviewed": true,
+   "licence_verified": true,
+   "implementation_tested": false,
+   "integration_tested": false,
+   "benchmarked": false,
+   "evidence_level": "licence_confirmed",
+   "sources": [
+    {
+     "type": "github_repo_api",
+     "url": "https://api.github.com/repos/yoruuuchan/create-blender-story-video",
+     "checked_at": "2026-12-25T23:00:00Z",
+     "note": "Repository metadata checked: existence, archived, default branch, last push, stars, licence detection."
+    },
+    {
+     "type": "readme",
+     "url": "https://github.com/yoruuuchan/create-blender-story-video#readme",
+     "checked_at": "2026-12-25T23:00:00Z",
+     "note": "README excerpt reviewed to confirm project identity and documented functionality."
+    }
+   ]
+  },
+  "capabilities": [
+   "3d_character_animation",
+   "3d_environment_generation",
+   "blender_project_output",
+   "encoding",
+   "mp4_output",
+   "png_output",
+   "quality_assurance",
+   "reference_image_input",
+   "rendering",
+   "scene_composition",
+   "script_input",
+   "storyboard_input",
+   "timeline_editing"
+  ],
+  "inputs": [
+   "script",
+   "storyboard",
+   "reference_image"
+  ],
+  "outputs": [
+   "blender_project",
+   "mp4",
+   "png"
+  ],
+  "dependencies": [
+   "python",
+   "blender",
+   "davinci-resolve (editing)",
+   "ffmpeg"
+  ],
+  "hardware": {
+   "cpu": "unknown",
+   "ram_gb_min": null,
+   "gpu_required": null,
+   "gpu_vram_gb_min": null,
+   "storage_gb_estimate": null,
+   "notes": [
+    "README: Blender Cycles rendering with resumable, verified frame rendering; 4K delivery.",
+    "Cycles can run on CPU or GPU; requirement is not documented, so it stays unknown."
+   ]
+  },
+  "audio": {
+   "native_tts": false,
+   "tts_bypassable": null,
+   "external_audio_supported": null,
+   "audio_export": [],
+   "notes": [
+    "Example videos are silent."
+   ]
+  },
+  "licensing": {
+   "repository_license": "MIT",
+   "commercial_use": "allowed",
+   "licence_source": "https://api.github.com/repos/yoruuuchan/create-blender-story-video",
+   "licence_verified_at": "2026-12-25T23:00:00Z",
+   "asset_licences_reviewed": false,
+   "notes": [
+    "Licence status reflects repository-level licence detection/inspection only; third-party assets, downloaded models and external API terms were not reviewed."
+   ]
+  },
+  "integration": {
+   "adapter_status": "not_started",
+   "adapter_id": null,
+   "limitations": [
+    "Needs Blender and (for the documented edit step) DaVinci Resolve.",
+    "No audio pipeline documented."
+   ],
+   "notes": [
+    "No adapter implemented; repository not cloned. Compatibility results are based on declared I/O only."
+   ]
+  },
+  "benchmarks": [],
+  "notes": [
+   "Metadata verified via GitHub API and README excerpt review on 2026-12-25. Full documentation, source code and third-party assets were not audited. Repository was not cloned, installed or executed.",
+   "Capabilities, inputs and outputs were inferred conservatively from the repository description and README excerpt. Confirm against the source before marking this engine integration-tested."
+  ],
+  "installed": false,
+  "available_for_selection": false,
+  "production_approved": false,
+  "aliases": [],
+  "tags": [
+   "blender",
+   "3d",
+   "story"
+  ],
+  "aspect_ratios": [
+   "16:9",
+   "9:16"
+  ],
+  "frame_rates": [],
+  "alpha_support": null,
+  "editable_output": true,
+  "visual_family": null,
+  "supported_styles": [],
+  "estimated_cost_usd_per_minute": null,
+  "estimated_runtime_minutes": null,
+  "explicit_compatibility": {},
+  "incompatible_with": [],
+  "adapter": null,
+  "spec_path": null,
+  "resources_path": null
+ },
+ {
+  "schema_version": "1.0",
+  "engine_id": "what-if-animation",
+  "name": "What If Animation",
+  "description": "A free skill for Claude Code and OpenCode (runs on a free model): one topic line in, a finished 15-25 s What If animated episode out. Every frame drawn in code (SVG + Remotion); voice and sound from ElevenLabs.",
+  "repository": {
+   "url": "https://github.com/kelano86/what-if-animation",
+   "default_branch": "main",
+   "commit": null,
+   "last_checked": "2026-12-25T23:00:00Z",
+   "exists": true,
+   "archived": false,
+   "fork": false,
+   "upstream_url": null,
+   "last_push_at": "2026-10-30T04:55:33Z",
+   "stars": 485,
+   "documentation_url": "https://github.com/kelano86/what-if-animation#readme"
+  },
+  "classification": {
+   "primary_type": "animation_engine",
+   "secondary_types": [
+    "character_animation",
+    "explainer_engine",
+    "production_skill",
+    "motion_graphics"
+   ]
+  },
+  "lifecycle_status": "evidence_verified",
+  "evidence": {
+   "repository_verified": true,
+   "documentation_reviewed": true,
+   "licence_verified": true,
+   "implementation_tested": false,
+   "integration_tested": false,
+   "benchmarked": false,
+   "evidence_level": "licence_confirmed",
+   "sources": [
+    {
+     "type": "github_repo_api",
+     "url": "https://api.github.com/repos/kelano86/what-if-animation",
+     "checked_at": "2026-12-25T23:00:00Z",
+     "note": "Repository metadata checked: existence, archived, default branch, last push, stars, licence detection."
+    },
+    {
+     "type": "readme",
+     "url": "https://github.com/kelano86/what-if-animation#readme",
+     "checked_at": "2026-12-25T23:00:00Z",
+     "note": "README excerpt reviewed to confirm project identity and documented functionality."
+    }
+   ]
+  },
+  "capabilities": [
+   "2d_character_animation",
+   "character_acting",
+   "character_expression",
+   "kinetic_typography",
+   "mp4_output",
+   "rendering",
+   "scene_composition",
+   "script_input",
+   "svg_output"
+  ],
+  "inputs": [
+   "script"
+  ],
+  "outputs": [
+   "mp4",
+   "svg"
+  ],
+  "dependencies": [
+   "node>=18",
+   "ffmpeg",
+   "python>=3.9",
+   "numpy",
+   "pillow",
+   "remotion",
+   "ElevenLabs API"
+  ],
+  "hardware": {
+   "cpu": "unknown",
+   "ram_gb_min": null,
+   "gpu_required": null,
+   "gpu_vram_gb_min": null,
+   "storage_gb_estimate": null,
+   "notes": [
+    "Frames drawn as SVG and rendered by Remotion; no image/video model."
+   ]
+  },
+  "audio": {
+   "native_tts": true,
+   "tts_bypassable": null,
+   "external_audio_supported": null,
+   "audio_export": [],
+   "notes": [
+    "README: voice and sound effects come from ElevenLabs with word timings; paid API key required."
+   ]
+  },
+  "licensing": {
+   "repository_license": "MIT",
+   "commercial_use": "allowed",
+   "licence_source": "https://api.github.com/repos/kelano86/what-if-animation",
+   "licence_verified_at": "2026-12-25T23:00:00Z",
+   "asset_licences_reviewed": false,
+   "notes": [
+    "Licence status reflects repository-level licence detection/inspection only; third-party assets, downloaded models and external API terms were not reviewed."
+   ]
+  },
+  "integration": {
+   "adapter_status": "not_started",
+   "adapter_id": null,
+   "limitations": [
+    "Requires an ElevenLabs API key (paid credits) for the documented voice/SFX path.",
+    "Native TTS bypass has not been audited."
+   ],
+   "notes": [
+    "No adapter implemented; repository not cloned. Compatibility results are based on declared I/O only."
+   ]
+  },
+  "benchmarks": [],
+  "notes": [
+   "Metadata verified via GitHub API and README excerpt review on 2026-12-25. Full documentation, source code and third-party assets were not audited. Repository was not cloned, installed or executed.",
+   "Capabilities, inputs and outputs were inferred conservatively from the repository description and README excerpt. Confirm against the source before marking this engine integration-tested."
+  ],
+  "installed": false,
+  "available_for_selection": false,
+  "production_approved": false,
+  "aliases": [],
+  "tags": [
+   "what-if",
+   "svg",
+   "remotion",
+   "comedy"
+  ],
+  "aspect_ratios": [
+   "9:16"
+  ],
+  "frame_rates": [],
+  "alpha_support": null,
+  "editable_output": false,
+  "visual_family": null,
+  "supported_styles": [],
+  "estimated_cost_usd_per_minute": null,
+  "estimated_runtime_minutes": null,
+  "explicit_compatibility": {},
+  "incompatible_with": [],
+  "adapter": null,
+  "spec_path": null,
+  "resources_path": null
+ },
+ {
+  "schema_version": "1.0",
+  "engine_id": "stickman-video-director",
+  "name": "Stickman Video Director",
+  "description": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).",
+  "repository": {
+   "url": "https://github.com/doorlessai/stickman-video-director",
+   "default_branch": "main",
+   "commit": null,
+   "last_checked": "2026-12-25T23:00:00Z",
+   "exists": true,
+   "archived": false,
+   "fork": false,
+   "upstream_url": null,
+   "last_push_at": "2026-12-24T03:15:29Z",
+   "stars": 14026,
+   "documentation_url": "https://github.com/doorlessai/stickman-video-director#readme"
+  },
+  "classification": {
+   "primary_type": "animation_engine",
+   "secondary_types": [
+    "character_animation",
+    "explainer_engine",
+    "production_skill",
+    "image_story_engine"
+   ]
+  },
+  "lifecycle_status": "evidence_verified",
+  "evidence": {
+   "repository_verified": true,
+   "documentation_reviewed": true,
+   "licence_verified": true,
+   "implementation_tested": false,
+   "integration_tested": false,
+   "benchmarked": false,
+   "evidence_level": "licence_confirmed",
+   "sources": [
+    {
+     "type": "github_repo_api",
+     "url": "https://api.github.com/repos/doorlessai/stickman-video-director",
+     "checked_at": "2026-12-25T23:00:00Z",
+     "note": "Repository metadata checked: existence, archived, default branch, last push, stars, licence detection."
+    },
+    {
+     "type": "readme",
+     "url": "https://github.com/doorlessai/stickman-video-director#readme",
+     "checked_at": "2026-12-25T23:00:00Z",
+     "note": "README excerpt reviewed to confirm project identity and documented functionality."
+    }
+   ]
+  },
+  "capabilities": [
+   "2d_character_animation",
+   "character_acting",
+   "mp4_output",
+   "rendering",
+   "scene_composition",
+   "script_input",
+   "stickman_animation",
+   "subtitles"
+  ],
+  "inputs": [
+   "script"
+  ],
+  "outputs": [
+   "mp4"
+  ],
+  "dependencies": [
+   "python",
+   "node",
+   "remotion",
+   "ffmpeg",
+   "TTS provider (voiceover)",
+   "manim (optional, per README)"
+  ],
+  "hardware": {
+   "cpu": "unknown",
+   "ram_gb_min": null,
+   "gpu_required": null,
+   "gpu_vram_gb_min": null,
+   "storage_gb_estimate": null,
+   "notes": [
+    "README is large (68k chars); hardware requirements were not fully extracted."
+   ]
+  },
+  "audio": {
+   "native_tts": true,
+   "tts_bypassable": null,
+   "external_audio_supported": null,
+   "audio_export": [],
+   "notes": [
+    "README: voiceover, captions and SFX built in; bypass of native TTS not yet audited."
+   ]
+  },
+  "licensing": {
+   "repository_license": "MIT",
+   "commercial_use": "allowed",
+   "licence_source": "https://api.github.com/repos/doorlessai/stickman-video-director",
+   "licence_verified_at": "2026-12-25T23:00:00Z",
+   "asset_licences_reviewed": false,
+   "notes": [
+    "Licence status reflects repository-level licence detection/inspection only; third-party assets, downloaded models and external API terms were not reviewed."
+   ]
+  },
+  "integration": {
+   "adapter_status": "not_started",
+   "adapter_id": null,
+   "limitations": [
+    "Built-in voiceover/captions/SFX must be reviewed and bypassed to use the central TTS service.",
+    "Full README not audited."
+   ],
+   "notes": [
+    "No adapter implemented; repository not cloned. Compatibility results are based on declared I/O only."
+   ]
+  },
+  "benchmarks": [],
+  "notes": [
+   "Metadata verified via GitHub API and README excerpt review on 2026-12-25. Full documentation, source code and third-party assets were not audited. Repository was not cloned, installed or executed.",
+   "Capabilities, inputs and outputs were inferred conservatively from the repository description and README excerpt. Confirm against the source before marking this engine integration-tested."
+  ],
+  "installed": false,
+  "available_for_selection": false,
+  "production_approved": false,
+  "aliases": [],
+  "tags": [
+   "stickman",
+   "psychology",
+   "remotion",
+   "tts"
+  ],
+  "aspect_ratios": [],
+  "frame_rates": [],
+  "alpha_support": null,
+  "editable_output": false,
+  "visual_family": null,
+  "supported_styles": [],
+  "estimated_cost_usd_per_minute": null,
+  "estimated_runtime_minutes": null,
+  "explicit_compatibility": {},
+  "incompatible_with": [],
+  "adapter": null,
+  "spec_path": null,
+  "resources_path": null
+ },
+ {
+  "schema_version": "1.0",
+  "engine_id": "huashu-art-motion",
+  "name": "Huashu Art Motion",
+  "description": "\u827a\u672f\u52a8\u753bskill\uff1a35\u79cd\u827a\u672f\u98ce\u683c\u30019\u79cd\u89e3\u8bf4\u8bed\u6cd5\uff0c\u7528\u4ee3\u7801\u8ba9\u753b\u52a8\u8d77\u6765\u3002",
+  "repository": {
+   "url": "https://github.com/alchaincyf/huashu-art-motion",
+   "default_branch": "main",
+   "commit": null,
+   "last_checked": "2026-12-25T23:00:00Z",
+   "exists": true,
+   "archived": false,
+   "fork": false,
+   "upstream_url": null,
+   "last_push_at": "2026-12-22T09:36:14Z",
+   "stars": 9108,
+   "documentation_url": "https://github.com/alchaincyf/huashu-art-motion#readme"
+  },
+  "classification": {
+   "primary_type": "animation_engine",
+   "secondary_types": [
+    "motion_graphics",
+    "explainer_engine",
+    "production_skill"
+   ]
+  },
+  "lifecycle_status": "evidence_verified",
+  "evidence": {
+   "repository_verified": true,
+   "documentation_reviewed": true,
+   "licence_verified": true,
+   "implementation_tested": false,
+   "integration_tested": false,
+   "benchmarked": false,
+   "evidence_level": "licence_confirmed",
+   "sources": [
+    {
+     "type": "github_repo_api",
+     "url": "https://api.github.com/repos/alchaincyf/huashu-art-motion",
+     "checked_at": "2026-12-25T23:00:00Z",
+     "note": "Repository metadata checked: existence, archived, default branch, last push, stars, licence detection."
+    },
+    {
+     "type": "readme",
+     "url": "https://github.com/alchaincyf/huashu-art-motion#readme",
+     "checked_at": "2026-12-25T23:00:00Z",
+     "note": "README excerpt reviewed to confirm project identity and documented functionality."
+    }
+   ]
+  },
+  "capabilities": [
+   "hand_drawn_visuals",
+   "image_animation",
+   "kinetic_typography",
+   "mp4_output",
+   "painterly_visuals",
+   "rendering",
+   "scene_composition",
+   "script_input"
+  ],
+  "inputs": [
+   "script"
+  ],
+  "outputs": [
+   "mp4"
+  ],
+  "dependencies": [
+   "node",
+   "browser (headless)",
+   "ffmpeg"
+  ],
+  "hardware": {
+   "cpu": "unknown",
+   "ram_gb_min": null,
+   "gpu_required": null,
+   "gpu_vram_gb_min": null,
+   "storage_gb_estimate": null,
+   "notes": []
+  },
+  "audio": {
+   "native_tts": null,
+   "tts_bypassable": null,
+   "external_audio_supported": null,
+   "audio_export": [],
+   "notes": [
+    "Audio handling not documented in the reviewed excerpt."
+   ]
+  },
+  "licensing": {
+   "repository_license": "MIT",
+   "commercial_use": "allowed",
+   "licence_source": "https://api.github.com/repos/alchaincyf/huashu-art-motion",
+   "licence_verified_at": "2026-12-25T23:00:00Z",
+   "asset_licences_reviewed": false,
+   "notes": [
+    "Licence status reflects repository-level licence detection/inspection only; third-party assets, downloaded models and external API terms were not reviewed."
+   ]
+  },
+  "integration": {
+   "adapter_status": "not_started",
+   "adapter_id": null,
+   "limitations": [
+    "Skill instructions and much of the documentation are in Chinese."
+   ],
+   "notes": [
+    "No adapter implemented; repository not cloned. Compatibility results are based on declared I/O only."
+   ]
+  },
+  "benchmarks": [],
+  "notes": [
+   "Metadata verified via GitHub API and README excerpt review on 2026-12-25. Full documentation, source code and third-party assets were not audited. Repository was not cloned, installed or executed.",
+   "Capabilities, inputs and outputs were inferred conservatively from the repository description and README excerpt. Confirm against the source before marking this engine integration-tested.",
+   "README: 35 art styles and 9 explainer animation grammars."
+  ],
+  "installed": false,
+  "available_for_selection": false,
+  "production_approved": false,
+  "aliases": [],
+  "tags": [
+   "art",
+   "motion",
+   "explainer"
+  ],
+  "aspect_ratios": [],
+  "frame_rates": [],
+  "alpha_support": null,
+  "editable_output": false,
+  "visual_family": null,
+  "supported_styles": [],
+  "estimated_cost_usd_per_minute": null,
+  "estimated_runtime_minutes": null,
+  "explicit_compatibility": {},
+  "incompatible_with": [],
+  "adapter": null,
+  "spec_path": null,
+  "resources_path": null
+ },
+ {
+  "schema_version": "1.0",
+  "engine_id": "explainer-video",
+  "name": "Explainer Video",
+  "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code \u2014 $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
+  "repository": {
+   "url": "https://github.com/doorlessai/explainer-video",
+   "default_branch": "main",
+   "commit": null,
+   "last_checked": "2026-12-25T23:00:00Z",
+   "exists": true,
+   "archived": false,
+   "fork": false,
+   "upstream_url": null,
+   "last_push_at": "2026-12-25T09:02:10Z",
+   "stars": 6453,
+   "documentation_url": "https://github.com/doorlessai/explainer-video#readme"
+  },
+  "classification": {
+   "primary_type": "explainer_engine",
+   "secondary_types": [
+    "animation_engine",
+    "motion_graphics",
+    "rendering_framework",
+    "production_skill"
+   ]
+  },
+  "lifecycle_status": "evidence_verified",
+  "evidence": {
+   "repository_verified": true,
+   "documentation_reviewed": true,
+   "licence_verified": true,
+   "implementation_tested": false,
+   "integration_tested": false,
+   "benchmarked": false,
+   "evidence_level": "licence_confirmed",
+   "sources": [
+    {
+     "type": "github_repo_api",
+     "url": "https://api.github.com/repos/doorlessai/explainer-video",
+     "checked_at": "2026-12-25T23:00:00Z",
+     "note": "Repository metadata checked: existence, archived, default branch, last push, stars, licence detection."
+    },
+    {
+     "type": "readme",
+     "url": "https://github.com/doorlessai/explainer-video#readme",
+     "checked_at": "2026-12-25T23:00:00Z",
+     "note": "README excerpt reviewed to confirm project identity and documented functionality."
+    }
+   ]
+  },
+  "capabilities": [
+   "3d_environment_generation",
+   "canvas_output",
+   "data_visualization",
+   "encoding",
+   "html_output",
+   "infographic_generation",
+   "kinetic_typography",
+   "mp4_output",
+   "rendering",
+   "scene_composition",
+   "scientific_visualization",
+   "script_input",
+   "subtitles",
+   "webgl_output"
+  ],
+  "inputs": [
+   "script"
+  ],
+  "outputs": [
+   "mp4"
+  ],
+  "dependencies": [
+   "node",
+   "three.js",
+   "canvas",
+   "ffmpeg",
+   "optional TTS backends (edge-tts, ElevenLabs)"
+  ],
+  "hardware": {
+   "cpu": "unknown",
+   "ram_gb_min": null,
+   "gpu_required": null,
+   "gpu_vram_gb_min": null,
+   "storage_gb_estimate": null,
+   "notes": [
+    "README: 132 deterministic Three.js/WebGL/Canvas templates; 1080p MP4 output."
+   ]
+  },
+  "audio": {
+   "native_tts": true,
+   "tts_bypassable": null,
+   "external_audio_supported": null,
+   "audio_export": [],
+   "notes": [
+    "README: finished MP4 includes voice, captions and sound; TTS providers include edge-tts and ElevenLabs."
+   ]
+  },
+  "licensing": {
+   "repository_license": "MIT",
+   "commercial_use": "allowed",
+   "licence_source": "https://api.github.com/repos/doorlessai/explainer-video",
+   "licence_verified_at": "2026-12-25T23:00:00Z",
+   "asset_licences_reviewed": false,
+   "notes": [
+    "Licence status reflects repository-level licence detection/inspection only; third-party assets, downloaded models and external API terms were not reviewed."
+   ]
+  },
+  "integration": {
+   "adapter_status": "not_started",
+   "adapter_id": null,
+   "limitations": [
+    "Native TTS and caption steps must be bypassed for the central audio service.",
+    "Full README (95k chars) not audited."
+   ],
+   "notes": [
+    "No adapter implemented; repository not cloned. Compatibility results are based on declared I/O only."
+   ]
+  },
+  "benchmarks": [],
+  "notes": [
+   "Metadata verified via GitHub API and README excerpt review on 2026-12-25. Full documentation, source code and third-party assets were not audited. Repository was not cloned, installed or executed.",
+   "Capabilities, inputs and outputs were inferred conservatively from the repository description and README excerpt. Confirm against the source before marking this engine integration-tested."
+  ],
+  "installed": false,
+  "available_for_selection": false,
+  "production_approved": false,
+  "aliases": [],
+  "tags": [
+   "explainer",
+   "threejs",
+   "canvas",
+   "motion"
+  ],
+  "aspect_ratios": [
+   "16:9"
+  ],
+  "frame_rates": [],
+  "alpha_support": null,
+  "editable_output": false,
+  "visual_family": null,
+  "supported_styles": [],
+  "estimated_cost_usd_per_minute": null,
+  "estimated_runtime_minutes": null,
+  "explicit_compatibility": {},
+  "incompatible_with": [],
+  "adapter": null,
+  "spec_path": null,
+  "resources_path": null
+ },
+ {
+  "schema_version": "1.0",
+  "engine_id": "lumreels",
+  "name": "LumReels",
+  "description": "Text to vertical video in 160+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. Edit your own footage, auto b-roll, long video to reels. MCP, CLI and REST for AI agents.",
+  "repository": {
+   "url": "https://github.com/lumtekvn/lumreels",
+   "default_branch": "main",
+   "commit": null,
+   "last_checked": "2026-12-25T23:00:00Z",
+   "exists": true,
+   "archived": false,
+   "fork": false,
+   "upstream_url": null,
+   "last_push_at": "2026-12-23T06:23:38Z",
+   "stars": 1007,
+   "documentation_url": "https://github.com/lumtekvn/lumreels#readme"
+  },
+  "classification": {
+   "primary_type": "animation_engine",
+   "secondary_types": [
+    "explainer_engine",
+    "production_skill",
+    "rendering_framework"
+   ]
+  },
+  "lifecycle_status": "evidence_verified",
+  "evidence": {
+   "repository_verified": true,
+   "documentation_reviewed": true,
+   "licence_verified": true,
+   "implementation_tested": false,
+   "integration_tested": false,
+   "benchmarked": false,
+   "evidence_level": "licence_confirmed",
+   "sources": [
+    {
+     "type": "github_repo_api",
+     "url": "https://api.github.com/repos/lumtekvn/lumreels",
+     "checked_at": "2026-12-25T23:00:00Z",
+     "note": "Repository metadata checked: existence, archived, default branch, last push, stars, licence detection."
+    },
+    {
+     "type": "readme",
+     "url": "https://github.com/lumtekvn/lumreels#readme",
+     "checked_at": "2026-12-25T23:00:00Z",
+     "note": "README excerpt reviewed to confirm project identity and documented functionality."
+    }
+   ]
+  },
+  "capabilities": [
+   "audio_input",
+   "canvas_output",
+   "encoding",
+   "html_output",
+   "image_animation",
+   "kinetic_typography",
+   "mp4_output",
+   "rendering",
+   "scene_composition",
+   "script_input",
+   "subtitles",
+   "svg_output",
+   "video_input",
+   "webgl_output"
+  ],
+  "inputs": [
+   "script",
+   "video",
+   "audio"
+  ],
+  "outputs": [
+   "mp4",
+   "html",
+   "svg",
+   "canvas",
+   "webgl"
+  ],
+  "dependencies": [
+   "node>=22",
+   "ffmpeg",
+   "kokoro (local TTS)",
+   "vieneu (local TTS)",
+   "edge-tts (optional)"
+  ],
+  "hardware": {
+   "cpu": "unknown",
+   "ram_gb_min": null,
+   "gpu_required": null,
+   "gpu_vram_gb_min": null,
+   "storage_gb_estimate": null,
+   "notes": [
+    "README: local voice generation (Kokoro, VieNeu); 160+ visual styles."
+   ]
+  },
+  "audio": {
+   "native_tts": true,
+   "tts_bypassable": null,
+   "external_audio_supported": true,
+   "audio_export": [],
+   "notes": [
+    "README: local English/Vietnamese voice-overs plus synthesized music/SFX; accepts own footage/audio."
+   ]
+  },
+  "licensing": {
+   "repository_license": "MIT",
+   "commercial_use": "allowed",
+   "licence_source": "https://api.github.com/repos/lumtekvn/lumreels",
+   "licence_verified_at": "2026-12-25T23:00:00Z",
+   "asset_licences_reviewed": false,
+   "notes": [
+    "Licence status reflects repository-level licence detection/inspection only; third-party assets, downloaded models and external API terms were not reviewed."
+   ]
+  },
+  "integration": {
+   "adapter_status": "not_started",
+   "adapter_id": null,
+   "limitations": [
+    "README highlights vertical 9:16 output primarily.",
+    "Native TTS path must be bypassed for central TTS."
+   ],
+   "notes": [
+    "No adapter implemented; repository not cloned. Compatibility results are based on declared I/O only."
+   ]
+  },
+  "benchmarks": [],
+  "notes": [
+   "Metadata verified via GitHub API and README excerpt review on 2026-12-25. Full documentation, source code and third-party assets were not audited. Repository was not cloned, installed or executed.",
+   "Capabilities, inputs and outputs were inferred conservatively from the repository description and README excerpt. Confirm against the source before marking this engine integration-tested."
+  ],
+  "installed": false,
+  "available_for_selection": false,
+  "production_approved": false,
+  "aliases": [],
+  "tags": [
+   "reels",
+   "html",
+   "svg",
+   "webgl",
+   "tts"
+  ],
+  "aspect_ratios": [
+   "9:16",
+   "16:9"
+  ],
+  "frame_rates": [],
+  "alpha_support": null,
+  "editable_output": true,
+  "visual_family": null,
+  "supported_styles": [],
+  "estimated_cost_usd_per_minute": null,
+  "estimated_runtime_minutes": null,
+  "explicit_compatibility": {},
+  "incompatible_with": [],
+  "adapter": null,
+  "spec_path": null,
+  "resources_path": null
+ },
+ {
+  "schema_version": "1.0",
+  "engine_id": "faceless-shorts-creator",
+  "name": "Faceless Shorts Creator",
+  "description": "A faceless YouTube-Shorts factory driven by Claude Code: pure-TSX Remotion visuals, ElevenLabs voice with word-exact captions, library-first sound design. 12 complete example shorts included.",
+  "repository": {
+   "url": "https://github.com/hassancs91/claude-faceless-shorts-creator",
+   "default_branch": "main",
+   "commit": null,
+   "last_checked": "2026-12-25T23:00:00Z",
+   "exists": true,
+   "archived": false,
+   "fork": false,
+   "upstream_url": null,
+   "last_push_at": "2026-08-18T10:37:31Z",
+   "stars": 468,
+   "documentation_url": "https://github.com/hassancs91/claude-faceless-shorts-creator#readme"
+  },
+  "classification": {
+   "primary_type": "animation_engine",
+   "secondary_types": [
+    "motion_graphics",
+    "production_skill",
+    "image_story_engine"
+   ]
+  },
+  "lifecycle_status": "evidence_verified",
+  "evidence": {
+   "repository_verified": true,
+   "documentation_reviewed": true,
+   "licence_verified": true,
+   "implementation_tested": false,
+   "integration_tested": false,
+   "benchmarked": false,
+   "evidence_level": "licence_confirmed",
+   "sources": [
+    {
+     "type": "github_repo_api",
+     "url": "https://api.github.com/repos/hassancs91/claude-faceless-shorts-creator",
+     "checked_at": "2026-12-25T23:00:00Z",
+     "note": "Repository metadata checked: existence, archived, default branch, last push, stars, licence detection."
+    },
+    {
+     "type": "readme",
+     "url": "https://github.com/hassancs91/claude-faceless-shorts-creator#readme",
+     "checked_at": "2026-12-25T23:00:00Z",
+     "note": "README excerpt reviewed to confirm project identity and documented functionality."
+    }
+   ]
+  },
+  "capabilities": [
+   "encoding",
+   "image_input",
+   "kinetic_typography",
+   "mp4_output",
+   "png_output",
+   "reference_image_input",
+   "rendering",
+   "scene_composition",
+   "script_input",
+   "subtitles"
+  ],
+  "inputs": [
+   "script",
+   "reference_image",
+   "image"
+  ],
+  "outputs": [
+   "mp4",
+   "png"
+  ],
+  "dependencies": [
+   "node",
+   "remotion",
+   "ffmpeg",
+   "ElevenLabs API",
+   "optional AI video models (Seedance/Kling/Veo bake-off records)"
+  ],
+  "hardware": {
+   "cpu": "unknown",
+   "ram_gb_min": null,
+   "gpu_required": null,
+   "gpu_vram_gb_min": null,
+   "storage_gb_estimate": null,
+   "notes": [
+    "README: Remotion TSX compositions; no footage or stock."
+   ]
+  },
+  "audio": {
+   "native_tts": true,
+   "tts_bypassable": null,
+   "external_audio_supported": null,
+   "audio_export": [],
+   "notes": [
+    "README: ElevenLabs voice with word-exact synced captions."
+   ]
+  },
+  "licensing": {
+   "repository_license": "MIT",
+   "commercial_use": "allowed",
+   "licence_source": "https://api.github.com/repos/hassancs91/claude-faceless-shorts-creator",
+   "licence_verified_at": "2026-12-25T23:00:00Z",
+   "asset_licences_reviewed": false,
+   "notes": [
+    "Licence status reflects repository-level licence detection/inspection only; third-party assets, downloaded models and external API terms were not reviewed."
+   ]
+  },
+  "integration": {
+   "adapter_status": "not_started",
+   "adapter_id": null,
+   "limitations": [
+    "ElevenLabs API dependency for native voice/captions.",
+    "Some tracks reference external AI video models."
+   ],
+   "notes": [
+    "No adapter implemented; repository not cloned. Compatibility results are based on declared I/O only."
+   ]
+  },
+  "benchmarks": [],
+  "notes": [
+   "Metadata verified via GitHub API and README excerpt review on 2026-12-25. Full documentation, source code and third-party assets were not audited. Repository was not cloned, installed or executed.",
+   "Capabilities, inputs and outputs were inferred conservatively from the repository description and README excerpt. Confirm against the source before marking this engine integration-tested."
+  ],
+  "installed": false,
+  "available_for_selection": false,
+  "production_approved": false,
+  "aliases": [],
+  "tags": [
+   "shorts",
+   "remotion",
+   "captions",
+   "tts"
+  ],
+  "aspect_ratios": [
+   "9:16"
+  ],
+  "frame_rates": [],
+  "alpha_support": null,
+  "editable_output": true,
+  "visual_family": null,
+  "supported_styles": [],
+  "estimated_cost_usd_per_minute": null,
+  "estimated_runtime_minutes": null,
+  "explicit_compatibility": {},
+  "incompatible_with": [],
+  "adapter": null,
+  "spec_path": null,
+  "resources_path": null
+ },
+ {
+  "schema_version": "1.0",
+  "engine_id": "manim-skill",
+  "name": "Manim Skill",
+  "description": "Manim animation skill for Claude Code - create programmatic animations for technical blogs and educational content",
+  "repository": {
+   "url": "https://github.com/awesome-skills/manim-skill",
+   "default_branch": "main",
+   "commit": null,
+   "last_checked": "2026-12-25T23:00:00Z",
+   "exists": true,
+   "archived": false,
+   "fork": false,
+   "upstream_url": null,
+   "last_push_at": "2026-10-30T15:52:23Z",
+   "stars": 32,
+   "documentation_url": "https://github.com/awesome-skills/manim-skill#readme"
+  },
+  "classification": {
+   "primary_type": "explainer_engine",
+   "secondary_types": [
+    "production_skill",
+    "rendering_framework",
+    "animation_engine"
+   ]
+  },
+  "lifecycle_status": "evidence_verified",
+  "evidence": {
+   "repository_verified": true,
+   "documentation_reviewed": true,
+   "licence_verified": true,
+   "implementation_tested": false,
+   "integration_tested": false,
+   "benchmarked": false,
+   "evidence_level": "licence_confirmed",
+   "sources": [
+    {
+     "type": "github_repo_api",
+     "url": "https://api.github.com/repos/awesome-skills/manim-skill",
+     "checked_at": "2026-12-25T23:00:00Z",
+     "note": "Repository metadata checked: existence, archived, default branch, last push, stars, licence detection."
+    },
+    {
+     "type": "readme",
+     "url": "https://github.com/awesome-skills/manim-skill#readme",
+     "checked_at": "2026-12-25T23:00:00Z",
+     "note": "README excerpt reviewed to confirm project identity and documented functionality."
+    }
+   ]
+  },
+  "capabilities": [
+   "data_visualization",
+   "kinetic_typography",
+   "mp4_output",
+   "rendering",
+   "scene_composition",
+   "scientific_visualization",
+   "script_input"
+  ],
+  "inputs": [
+   "script"
+  ],
+  "outputs": [
+   "mp4"
+  ],
+  "dependencies": [
+   "python",
+   "manim (Manim Community Edition 0.22)",
+   "ffmpeg",
+   "latex (for MathTex)"
+  ],
+  "hardware": {
+   "cpu": "unknown",
+   "ram_gb_min": null,
+   "gpu_required": null,
+   "gpu_vram_gb_min": null,
+   "storage_gb_estimate": null,
+   "notes": [
+    "README: Manim renders explanatory animations; hardware requirements not documented."
+   ]
+  },
+  "audio": {
+   "native_tts": false,
+   "tts_bypassable": true,
+   "external_audio_supported": null,
+   "audio_export": [],
+   "notes": [
+    "No TTS mentioned in the reviewed excerpt."
+   ]
+  },
+  "licensing": {
+   "repository_license": "MIT",
+   "commercial_use": "allowed",
+   "licence_source": "https://api.github.com/repos/awesome-skills/manim-skill",
+   "licence_verified_at": "2026-12-25T23:00:00Z",
+   "asset_licences_reviewed": false,
+   "notes": [
+    "Licence status reflects repository-level licence detection/inspection only; third-party assets, downloaded models and external API terms were not reviewed."
+   ]
+  },
+  "integration": {
+   "adapter_status": "not_started",
+   "adapter_id": null,
+   "limitations": [
+    "Focused on mathematical/technical explanatory animation.",
+    "No audio pipeline documented."
+   ],
+   "notes": [
+    "No adapter implemented; repository not cloned. Compatibility results are based on declared I/O only."
+   ]
+  },
+  "benchmarks": [],
+  "notes": [
+   "Metadata verified via GitHub API and README excerpt review on 2026-12-25. Full documentation, source code and third-party assets were not audited. Repository was not cloned, installed or executed.",
+   "Capabilities, inputs and outputs were inferred conservatively from the repository description and README excerpt. Confirm against the source before marking this engine integration-tested."
+  ],
+  "installed": false,
+  "available_for_selection": false,
+  "production_approved": false,
+  "aliases": [],
+  "tags": [
+   "manim",
+   "math",
+   "explainer"
+  ],
+  "aspect_ratios": [],
+  "frame_rates": [],
+  "alpha_support": null,
+  "editable_output": true,
+  "visual_family": null,
+  "supported_styles": [],
+  "estimated_cost_usd_per_minute": null,
+  "estimated_runtime_minutes": null,
+  "explicit_compatibility": {},
+  "incompatible_with": [],
+  "adapter": null,
+  "spec_path": null,
+  "resources_path": null
+ },
+ {
+  "schema_version": "1.0",
+  "engine_id": "vocaloid-style-mv-pipeline",
+  "name": "Vocaloid Style MV Pipeline",
+  "description": "Production pipeline and Claude Code skill for Vocaloid-style hand-drawn (\u624b\u66f8\u304d) lyric music videos: deterministic Canvas2D/WebGL2 animation engine, JIZURA lyric motion, AI illustration, Blender toon 3D, headless rendering to 16:9 and 9:16.",
+  "repository": {
+   "url": "https://github.com/EGSECDA/vocaloid-style-mv-pipeline",
+   "default_branch": "main",
+   "commit": null,
+   "last_checked": "2026-12-25T23:00:00Z",
+   "exists": true,
+   "archived": false,
+   "fork": false,
+   "upstream_url": null,
+   "last_push_at": "2026-11-04T08:41:28Z",
+   "stars": 367,
+   "documentation_url": "https://github.com/EGSECDA/vocaloid-style-mv-pipeline#readme"
+  },
+  "classification": {
+   "primary_type": "animation_engine",
+   "secondary_types": [
+    "production_skill",
+    "rendering_framework",
+    "orchestration_engine"
+   ]
+  },
+  "lifecycle_status": "evidence_verified",
+  "evidence": {
+   "repository_verified": true,
+   "documentation_reviewed": true,
+   "licence_verified": true,
+   "implementation_tested": false,
+   "integration_tested": false,
+   "benchmarked": false,
+   "evidence_level": "licence_confirmed",
+   "sources": [
+    {
+     "type": "github_repo_api",
+     "url": "https://api.github.com/repos/EGSECDA/vocaloid-style-mv-pipeline",
+     "checked_at": "2026-12-25T23:00:00Z",
+     "note": "Repository metadata checked: existence, archived, default branch, last push, stars, licence detection."
+    },
+    {
+     "type": "readme",
+     "url": "https://github.com/EGSECDA/vocaloid-style-mv-pipeline#readme",
+     "checked_at": "2026-12-25T23:00:00Z",
+     "note": "README excerpt reviewed to confirm project identity and documented functionality."
+    }
+   ]
+  },
+  "capabilities": [
+   "audio_input",
+   "canvas_output",
+   "encoding",
+   "hand_drawn_visuals",
+   "image_input",
+   "image_sequence_output",
+   "kinetic_typography",
+   "mp4_output",
+   "music_video_visuals",
+   "reference_image_input",
+   "rendering",
+   "scene_composition",
+   "script_input",
+   "webgl_output"
+  ],
+  "inputs": [
+   "audio",
+   "script",
+   "image",
+   "reference_image"
+  ],
+  "outputs": [
+   "mp4",
+   "image_sequence"
+  ],
+  "dependencies": [
+   "node",
+   "playwright/chromium",
+   "ffmpeg",
+   "blender (optional toon 3D shots)",
+   "AI illustration tooling"
+  ],
+  "hardware": {
+   "cpu": "unknown",
+   "ram_gb_min": null,
+   "gpu_required": null,
+   "gpu_vram_gb_min": null,
+   "storage_gb_estimate": null,
+   "notes": [
+    "README: Canvas2D/WebGL2 animation captured frame by frame in a headless browser."
+   ]
+  },
+  "audio": {
+   "native_tts": false,
+   "tts_bypassable": true,
+   "external_audio_supported": true,
+   "audio_export": [],
+   "notes": [
+    "Consumes a song and lyrics; audio is an input, not generated."
+   ]
+  },
+  "licensing": {
+   "repository_license": "MIT",
+   "commercial_use": "allowed",
+   "licence_source": "https://api.github.com/repos/EGSECDA/vocaloid-style-mv-pipeline",
+   "licence_verified_at": "2026-12-25T23:00:00Z",
+   "asset_licences_reviewed": false,
+   "notes": [
+    "Licence status reflects repository-level licence detection/inspection only; third-party assets, downloaded models and external API terms were not reviewed."
+   ]
+  },
+  "integration": {
+   "adapter_status": "not_started",
+   "adapter_id": null,
+   "limitations": [
+    "Requires a song/audio input and lyrics.",
+    "Some shots optionally use Blender toon-3D scripts."
+   ],
+   "notes": [
+    "No adapter implemented; repository not cloned. Compatibility results are based on declared I/O only."
+   ]
+  },
+  "benchmarks": [],
+  "notes": [
+   "Metadata verified via GitHub API and README excerpt review on 2026-12-25. Full documentation, source code and third-party assets were not audited. Repository was not cloned, installed or executed.",
+   "Capabilities, inputs and outputs were inferred conservatively from the repository description and README excerpt. Confirm against the source before marking this engine integration-tested."
+  ],
+  "installed": false,
+  "available_for_selection": false,
+  "production_approved": false,
+  "aliases": [],
+  "tags": [
+   "music-video",
+   "canvas",
+   "webgl",
+   "lyrics"
+  ],
+  "aspect_ratios": [
+   "16:9",
+   "9:16"
+  ],
+  "frame_rates": [],
+  "alpha_support": null,
+  "editable_output": true,
+  "visual_family": null,
+  "supported_styles": [],
+  "estimated_cost_usd_per_minute": null,
+  "estimated_runtime_minutes": null,
+  "explicit_compatibility": {},
+  "incompatible_with": [],
+  "adapter": null,
+  "spec_path": null,
+  "resources_path": null
+ },
+ {
+  "schema_version": "1.0",
+  "engine_id": "paint-mv-skills",
+  "name": "Paint MV Skills",
+  "description": "Agent skills that turn a song and its lyrics into a hand-painted watercolour music video (p5.brush + headless Chrome + ffmpeg), following PDoomVideo's pipeline",
+  "repository": {
+   "url": "https://github.com/lintsinghua/paint-mv-skills",
+   "default_branch": "main",
+   "commit": null,
+   "last_checked": "2026-12-25T23:00:00Z",
+   "exists": true,
+   "archived": false,
+   "fork": false,
+   "upstream_url": null,
+   "last_push_at": "2026-09-29T08:30:01Z",
+   "stars": 118,
+   "documentation_url": "https://github.com/lintsinghua/paint-mv-skills#readme"
+  },
+  "classification": {
+   "primary_type": "animation_engine",
+   "secondary_types": [
+    "production_skill",
+    "image_story_engine"
+   ]
+  },
+  "lifecycle_status": "evidence_verified",
+  "evidence": {
+   "repository_verified": true,
+   "documentation_reviewed": true,
+   "licence_verified": true,
+   "implementation_tested": false,
+   "integration_tested": false,
+   "benchmarked": false,
+   "evidence_level": "licence_confirmed",
+   "sources": [
+    {
+     "type": "github_repo_api",
+     "url": "https://api.github.com/repos/lintsinghua/paint-mv-skills",
+     "checked_at": "2026-12-25T23:00:00Z",
+     "note": "Repository metadata checked: existence, archived, default branch, last push, stars, licence detection."
+    },
+    {
+     "type": "readme",
+     "url": "https://github.com/lintsinghua/paint-mv-skills#readme",
+     "checked_at": "2026-12-25T23:00:00Z",
+     "note": "README excerpt reviewed to confirm project identity and documented functionality."
+    },
+    {
+     "type": "license_file",
+     "url": "https://github.com/lintsinghua/paint-mv-skills/blob/main/LICENSE",
+     "checked_at": "2026-12-25T23:00:00Z",
+     "note": "LICENSE file text inspected via raw.githubusercontent.com."
+    }
+   ]
+  },
+  "capabilities": [
+   "audio_input",
+   "encoding",
+   "hand_drawn_visuals",
+   "image_animation",
+   "mp4_output",
+   "music_video_visuals",
+   "painterly_visuals",
+   "rendering",
+   "scene_composition",
+   "script_input"
+  ],
+  "inputs": [
+   "audio",
+   "script"
+  ],
+  "outputs": [
+   "mp4"
+  ],
+  "dependencies": [
+   "node",
+   "p5.brush",
+   "headless chrome",
+   "ffmpeg",
+   "faster-whisper (optional lyric alignment)"
+  ],
+  "hardware": {
+   "cpu": "unknown",
+   "ram_gb_min": null,
+   "gpu_required": null,
+   "gpu_vram_gb_min": null,
+   "storage_gb_estimate": null,
+   "notes": []
+  },
+  "audio": {
+   "native_tts": false,
+   "tts_bypassable": true,
+   "external_audio_supported": true,
+   "audio_export": [],
+   "notes": [
+    "Takes a song and lyrics as input and mixes the final video with the song."
+   ]
+  },
+  "licensing": {
+   "repository_license": "MIT",
+   "commercial_use": "allowed",
+   "licence_source": "https://api.github.com/repos/lintsinghua/paint-mv-skills",
+   "licence_verified_at": "2026-12-25T23:00:00Z",
+   "asset_licences_reviewed": false,
+   "notes": [
+    "Licence status reflects repository-level licence detection/inspection only; third-party assets, downloaded models and external API terms were not reviewed."
+   ]
+  },
+  "integration": {
+   "adapter_status": "not_started",
+   "adapter_id": null,
+   "limitations": [
+    "Requires a song/audio file and lyrics.",
+    "README is in Chinese."
+   ],
+   "notes": [
+    "No adapter implemented; repository not cloned. Compatibility results are based on declared I/O only."
+   ]
+  },
+  "benchmarks": [],
+  "notes": [
+   "Metadata verified via GitHub API and README excerpt review on 2026-12-25. Full documentation, source code and third-party assets were not audited. Repository was not cloned, installed or executed.",
+   "Capabilities, inputs and outputs were inferred conservatively from the repository description and README excerpt. Confirm against the source before marking this engine integration-tested.",
+   "GitHub API reported NOASSERTION, but LICENSE file contains MIT text (inspected 2026-12-25)."
+  ],
+  "installed": false,
+  "available_for_selection": false,
+  "production_approved": false,
+  "aliases": [],
+  "tags": [
+   "music-video",
+   "watercolour",
+   "p5js"
+  ],
+  "aspect_ratios": [],
+  "frame_rates": [],
+  "alpha_support": null,
+  "editable_output": true,
+  "visual_family": null,
+  "supported_styles": [],
+  "estimated_cost_usd_per_minute": null,
+  "estimated_runtime_minutes": null,
+  "explicit_compatibility": {},
+  "incompatible_with": [],
+  "adapter": null,
+  "spec_path": null,
+  "resources_path": null
+ },
+ {
+  "schema_version": "1.0",
+  "engine_id": "story-video-skill",
+  "name": "Story Video Skill",
+  "description": "Skill cho AI agent: t\u1ea1o video truy\u1ec7n k\u1ec3 chuy\u1ec7n 3\u20135 ph\u00fat b\u1eb1ng \u1ea3nh AI, nh\u00e2n v\u1eadt gi\u1eef nguy\u00ean m\u1eb7t qua m\u1ecdi c\u1ea3nh.",
+  "repository": {
+   "url": "https://github.com/huynhcongdac/story-video-skill",
+   "default_branch": "main",
+   "commit": null,
+   "last_checked": "2026-12-25T23:00:00Z",
+   "exists": true,
+   "archived": false,
+   "fork": false,
+   "upstream_url": null,
+   "last_push_at": "2026-10-01T11:24:56Z",
+   "stars": 9,
+   "documentation_url": "https://github.com/huynhcongdac/story-video-skill#readme"
+  },
+  "classification": {
+   "primary_type": "image_story_engine",
+   "secondary_types": [
+    "production_skill",
+    "animation_engine"
+   ]
+  },
+  "lifecycle_status": "evidence_verified",
+  "evidence": {
+   "repository_verified": true,
+   "documentation_reviewed": true,
+   "licence_verified": true,
+   "implementation_tested": false,
+   "integration_tested": false,
+   "benchmarked": false,
+   "evidence_level": "licence_confirmed",
+   "sources": [
+    {
+     "type": "github_repo_api",
+     "url": "https://api.github.com/repos/huynhcongdac/story-video-skill",
+     "checked_at": "2026-12-25T23:00:00Z",
+     "note": "Repository metadata checked: existence, archived, default branch, last push, stars, licence detection."
+    },
+    {
+     "type": "readme",
+     "url": "https://github.com/huynhcongdac/story-video-skill#readme",
+     "checked_at": "2026-12-25T23:00:00Z",
+     "note": "README excerpt reviewed to confirm project identity and documented functionality."
+    }
+   ]
+  },
+  "capabilities": [
+   "encoding",
+   "image_animation",
+   "image_input",
+   "mp4_output",
+   "reference_image_input",
+   "rendering",
+   "scene_composition",
+   "script_input",
+   "subtitles"
+  ],
+  "inputs": [
+   "script",
+   "image",
+   "reference_image"
+  ],
+  "outputs": [
+   "mp4"
+  ],
+  "dependencies": [
+   "python>=3.10",
+   "node>=18",
+   "ffmpeg",
+   "numpy",
+   "pillow",
+   "Vbee or ElevenLabs TTS API"
+  ],
+  "hardware": {
+   "cpu": "unknown",
+   "ram_gb_min": null,
+   "gpu_required": null,
+   "gpu_vram_gb_min": null,
+   "storage_gb_estimate": null,
+   "notes": [
+    "README: AI scene images and face-consistent characters; image generation via agent tooling."
+   ]
+  },
+  "audio": {
+   "native_tts": true,
+   "tts_bypassable": null,
+   "external_audio_supported": null,
+   "audio_export": [],
+   "notes": [
+    "README: narration via Vbee or ElevenLabs (word timestamps with ElevenLabs)."
+   ]
+  },
+  "licensing": {
+   "repository_license": "MIT",
+   "commercial_use": "allowed",
+   "licence_source": "https://api.github.com/repos/huynhcongdac/story-video-skill",
+   "licence_verified_at": "2026-12-25T23:00:00Z",
+   "asset_licences_reviewed": false,
+   "notes": [
+    "Licence status reflects repository-level licence detection/inspection only; third-party assets, downloaded models and external API terms were not reviewed."
+   ]
+  },
+  "integration": {
+   "adapter_status": "not_started",
+   "adapter_id": null,
+   "limitations": [
+    "README is in Vietnamese.",
+    "Paid TTS provider (Vbee/ElevenLabs) used by the native pipeline."
+   ],
+   "notes": [
+    "No adapter implemented; repository not cloned. Compatibility results are based on declared I/O only."
+   ]
+  },
+  "benchmarks": [],
+  "notes": [
+   "Metadata verified via GitHub API and README excerpt review on 2026-12-25. Full documentation, source code and third-party assets were not audited. Repository was not cloned, installed or executed.",
+   "Capabilities, inputs and outputs were inferred conservatively from the repository description and README excerpt. Confirm against the source before marking this engine integration-tested."
+  ],
+  "installed": false,
+  "available_for_selection": false,
+  "production_approved": false,
+  "aliases": [],
+  "tags": [
+   "story",
+   "ai-images",
+   "tts"
+  ],
+  "aspect_ratios": [],
+  "frame_rates": [],
+  "alpha_support": null,
+  "editable_output": false,
+  "visual_family": null,
+  "supported_styles": [],
+  "estimated_cost_usd_per_minute": null,
+  "estimated_runtime_minutes": null,
+  "explicit_compatibility": {},
+  "incompatible_with": [],
+  "adapter": null,
+  "spec_path": null,
+  "resources_path": null
+ },
+ {
+  "schema_version": "1.0",
+  "engine_id": "stickman-skill",
+  "name": "Stickman Skill",
+  "description": "Claude skill: cinematic stickman story videos as MP4 from code, with a free built-in AI voiceover (no ElevenLabs)",
+  "repository": {
+   "url": "https://github.com/krishnagoswami52/stickman-skill",
+   "default_branch": "main",
+   "commit": null,
+   "last_checked": "2026-12-25T23:00:00Z",
+   "exists": true,
+   "archived": false,
+   "fork": false,
+   "upstream_url": null,
+   "last_push_at": "2026-11-10T07:51:31Z",
+   "stars": 170,
+   "documentation_url": "https://github.com/krishnagoswami52/stickman-skill#readme"
+  },
+  "classification": {
+   "primary_type": "animation_engine",
+   "secondary_types": [
+    "character_animation",
+    "explainer_engine",
+    "production_skill"
+   ]
+  },
+  "lifecycle_status": "evidence_verified",
+  "evidence": {
+   "repository_verified": true,
+   "documentation_reviewed": true,
+   "licence_verified": true,
+   "implementation_tested": false,
+   "integration_tested": false,
+   "benchmarked": false,
+   "evidence_level": "licence_confirmed",
+   "sources": [
+    {
+     "type": "github_repo_api",
+     "url": "https://api.github.com/repos/krishnagoswami52/stickman-skill",
+     "checked_at": "2026-12-25T23:00:00Z",
+     "note": "Repository metadata checked: existence, archived, default branch, last push, stars, licence detection."
+    },
+    {
+     "type": "readme",
+     "url": "https://github.com/krishnagoswami52/stickman-skill#readme",
+     "checked_at": "2026-12-25T23:00:00Z",
+     "note": "README excerpt reviewed to confirm project identity and documented functionality."
+    }
+   ]
+  },
+  "capabilities": [
+   "2d_character_animation",
+   "audio_input",
+   "character_acting",
+   "encoding",
+   "mp4_output",
+   "rendering",
+   "scene_composition",
+   "script_input",
+   "stickman_animation",
+   "storyboard_input"
+  ],
+  "inputs": [
+   "script",
+   "audio",
+   "storyboard"
+  ],
+  "outputs": [
+   "mp4"
+  ],
+  "dependencies": [
+   "python",
+   "node",
+   "ffmpeg",
+   "kokoro (local TTS)"
+  ],
+  "hardware": {
+   "cpu": "unknown",
+   "ram_gb_min": null,
+   "gpu_required": null,
+   "gpu_vram_gb_min": null,
+   "storage_gb_estimate": null,
+   "notes": [
+    "README: MP4 rendered entirely from code; storyboard approval step."
+   ]
+  },
+  "audio": {
+   "native_tts": true,
+   "tts_bypassable": true,
+   "external_audio_supported": true,
+   "audio_export": [],
+   "notes": [
+    "README: built-in free Kokoro voiceover; can also cut the film to a user-supplied MP3."
+   ]
+  },
+  "licensing": {
+   "repository_license": "MIT",
+   "commercial_use": "allowed",
+   "licence_source": "https://api.github.com/repos/krishnagoswami52/stickman-skill",
+   "licence_verified_at": "2026-12-25T23:00:00Z",
+   "asset_licences_reviewed": false,
+   "notes": [
+    "Licence status reflects repository-level licence detection/inspection only; third-party assets, downloaded models and external API terms were not reviewed."
+   ]
+  },
+  "integration": {
+   "adapter_status": "not_started",
+   "adapter_id": null,
+   "limitations": [
+    "Built-in Kokoro voice path must be disabled for central TTS.",
+    "Overlaps with stickman-video-director; kept separate for now."
+   ],
+   "notes": [
+    "No adapter implemented; repository not cloned. Compatibility results are based on declared I/O only."
+   ]
+  },
+  "benchmarks": [],
+  "notes": [
+   "Metadata verified via GitHub API and README excerpt review on 2026-12-25. Full documentation, source code and third-party assets were not audited. Repository was not cloned, installed or executed.",
+   "Capabilities, inputs and outputs were inferred conservatively from the repository description and README excerpt. Confirm against the source before marking this engine integration-tested."
+  ],
+  "installed": false,
+  "available_for_selection": false,
+  "production_approved": false,
+  "aliases": [],
+  "tags": [
+   "stickman",
+   "kokoro",
+   "story"
+  ],
+  "aspect_ratios": [],
+  "frame_rates": [],
+  "alpha_support": null,
+  "editable_output": false,
+  "visual_family": null,
+  "supported_styles": [],
+  "estimated_cost_usd_per_minute": null,
+  "estimated_runtime_minutes": null,
+  "explicit_compatibility": {},
+  "incompatible_with": [],
+  "adapter": null,
+  "spec_path": null,
+  "resources_path": null
+ },
+ {
+  "schema_version": "1.0",
+  "engine_id": "hyperframes",
+  "name": "HyperFrames",
+  "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
+  "repository": {
+   "url": "https://github.com/heygen-com/hyperframes",
+   "default_branch": "main",
+   "commit": null,
+   "last_checked": "2026-12-25T23:00:00Z",
+   "exists": true,
+   "archived": false,
+   "fork": false,
+   "upstream_url": null,
+   "last_push_at": "2026-12-25T23:09:13Z",
+   "stars": 113841,
+   "documentation_url": "https://github.com/heygen-com/hyperframes#readme"
+  },
+  "classification": {
+   "primary_type": "video_editor",
+   "secondary_types": [
+    "composition_engine",
+    "rendering_framework",
+    "motion_graphics"
+   ]
+  },
+  "lifecycle_status": "evidence_verified",
+  "evidence": {
+   "repository_verified": true,
+   "documentation_reviewed": true,
+   "licence_verified": true,
+   "implementation_tested": false,
+   "integration_tested": false,
+   "benchmarked": false,
+   "evidence_level": "licence_confirmed",
+   "sources": [
+    {
+     "type": "github_repo_api",
+     "url": "https://api.github.com/repos/heygen-com/hyperframes",
+     "checked_at": "2026-12-25T23:00:00Z",
+     "note": "Repository metadata checked: existence, archived, default branch, last push, stars, licence detection."
+    },
+    {
+     "type": "readme",
+     "url": "https://github.com/heygen-com/hyperframes#readme",
+     "checked_at": "2026-12-25T23:00:00Z",
+     "note": "README excerpt reviewed to confirm project identity and documented functionality."
+    }
+   ]
+  },
+  "capabilities": [
+   "audio_input",
+   "encoding",
+   "html_output",
+   "image_input",
+   "kinetic_typography",
+   "mp4_output",
+   "multi_layer_compositing",
+   "rendering",
+   "scene_composition",
+   "scene_transitions",
+   "timeline_editing",
+   "video_input"
+  ],
+  "inputs": [
+   "video",
+   "image",
+   "html",
+   "audio"
+  ],
+  "outputs": [
+   "mp4"
+  ],
+  "dependencies": [
+   "node>=22.19",
+   "npm package hyperframes"
+  ],
+  "hardware": {
+   "cpu": "unknown",
+   "ram_gb_min": null,
+   "gpu_required": null,
+   "gpu_vram_gb_min": null,
+   "storage_gb_estimate": null,
+   "notes": [
+    "README: write HTML, render MP4; open-source AI video editor by HeyGen."
+   ]
+  },
+  "audio": {
+   "native_tts": null,
+   "tts_bypassable": null,
+   "external_audio_supported": true,
+   "audio_export": [],
+   "notes": [
+    "Accepts audio input; native TTS not documented in the reviewed excerpt."
+   ]
+  },
+  "licensing": {
+   "repository_license": "Apache-2.0",
+   "commercial_use": "allowed",
+   "licence_source": "https://api.github.com/repos/heygen-com/hyperframes",
+   "licence_verified_at": "2026-12-25T23:00:00Z",
+   "asset_licences_reviewed": false,
+   "notes": [
+    "Licence status reflects repository-level licence detection/inspection only; third-party assets, downloaded models and external API terms were not reviewed."
+   ]
+  },
+  "integration": {
+   "adapter_status": "not_started",
+   "adapter_id": null,
+   "limitations": [
+    "Large repository; audio and multi-layer details need audit during integration."
+   ],
+   "notes": [
+    "No adapter implemented; repository not cloned. Compatibility results are based on declared I/O only."
+   ]
+  },
+  "benchmarks": [],
+  "notes": [
+   "Metadata verified via GitHub API and README excerpt review on 2026-12-25. Full documentation, source code and third-party assets were not audited. Repository was not cloned, installed or executed.",
+   "Capabilities, inputs and outputs were inferred conservatively from the repository description and README excerpt. Confirm against the source before marking this engine integration-tested."
+  ],
+  "installed": false,
+  "available_for_selection": false,
+  "production_approved": false,
+  "aliases": [],
+  "tags": [
+   "editor",
+   "html",
+   "renderer",
+   "apache2"
+  ],
+  "aspect_ratios": [],
+  "frame_rates": [],
+  "alpha_support": null,
+  "editable_output": true,
+  "visual_family": null,
+  "supported_styles": [],
+  "estimated_cost_usd_per_minute": null,
+  "estimated_runtime_minutes": null,
+  "explicit_compatibility": {},
+  "incompatible_with": [],
+  "adapter": null,
+  "spec_path": null,
+  "resources_path": null
+ },
+ {
+  "schema_version": "1.0",
+  "engine_id": "openchatcut",
+  "name": "OpenChatCut",
+  "description": "Local-first conversational AI video editor with a professional multi-track timeline, Agent Skills, MCP integration, and Remotion-powered rendering.",
+  "repository": {
+   "url": "https://github.com/Kimsoo0119/openchatcut",
+   "default_branch": "main",
+   "commit": null,
+   "last_checked": "2026-12-25T23:00:00Z",
+   "exists": true,
+   "archived": false,
+   "fork": true,
+   "upstream_url": "https://github.com/Avalonbtc/openchatcut",
+   "last_push_at": "2026-07-20T05:16:44Z",
+   "stars": 2,
+   "documentation_url": "https://github.com/Kimsoo0119/openchatcut#readme"
+  },
+  "classification": {
+   "primary_type": "video_editor",
+   "secondary_types": [
+    "composition_engine",
+    "orchestration_engine",
+    "motion_graphics"
+   ]
+  },
+  "lifecycle_status": "evidence_verified",
+  "evidence": {
+   "repository_verified": true,
+   "documentation_reviewed": true,
+   "licence_verified": true,
+   "implementation_tested": false,
+   "integration_tested": false,
+   "benchmarked": false,
+   "evidence_level": "licence_confirmed",
+   "sources": [
+    {
+     "type": "github_repo_api",
+     "url": "https://api.github.com/repos/Kimsoo0119/openchatcut",
+     "checked_at": "2026-12-25T23:00:00Z",
+     "note": "Repository metadata checked: existence, archived, default branch, last push, stars, licence detection."
+    },
+    {
+     "type": "readme",
+     "url": "https://github.com/Kimsoo0119/openchatcut#readme",
+     "checked_at": "2026-12-25T23:00:00Z",
+     "note": "README excerpt reviewed to confirm project identity and documented functionality."
+    }
+   ]
+  },
+  "capabilities": [
+   "audio_input",
+   "audio_mixing",
+   "encoding",
+   "image_input",
+   "mp4_output",
+   "multi_layer_compositing",
+   "project_file_output",
+   "rendering",
+   "scene_transitions",
+   "subtitles",
+   "timeline_editing",
+   "video_input",
+   "visual_effects",
+   "wav_output"
+  ],
+  "inputs": [
+   "video",
+   "audio",
+   "image"
+  ],
+  "outputs": [
+   "mp4",
+   "wav",
+   "project_file"
+  ],
+  "dependencies": [
+   "node",
+   "remotion",
+   "ffmpeg",
+   "browser"
+  ],
+  "hardware": {
+   "cpu": "unknown",
+   "ram_gb_min": null,
+   "gpu_required": null,
+   "gpu_vram_gb_min": null,
+   "storage_gb_estimate": null,
+   "notes": [
+    "README: local-first conversational editor with Remotion rendering and multi-track timeline."
+   ]
+  },
+  "audio": {
+   "native_tts": null,
+   "tts_bypassable": null,
+   "external_audio_supported": true,
+   "audio_export": [
+    "mp3",
+    "wav"
+   ],
+   "notes": [
+    "README: production exports include MP4, audio, captions, FCPXML and project data."
+   ]
+  },
+  "licensing": {
+   "repository_license": "AGPL-3.0",
+   "commercial_use": "restricted",
+   "licence_source": "https://api.github.com/repos/Kimsoo0119/openchatcut",
+   "licence_verified_at": "2026-12-25T23:00:00Z",
+   "asset_licences_reviewed": false,
+   "notes": [
+    "Licence status reflects repository-level licence detection/inspection only; third-party assets, downloaded models and external API terms were not reviewed.",
+    "AGPL-3.0: commercial use is restricted; legal review is required before production use."
+   ]
+  },
+  "integration": {
+   "adapter_status": "not_started",
+   "adapter_id": null,
+   "limitations": [
+    "AGPL-3.0: strong copyleft; commercial use permitted but distribution/network-use obligations apply; legal review required.",
+    "The supplied URL is a GitHub fork; upstream is Avalonbtc/openchatcut and source is 0xsline/OpenChatCut. Canonical source is unresolved.",
+    "Transcription and some AI features need host-supplied model providers."
+   ],
+   "notes": [
+    "No adapter implemented; repository not cloned. Compatibility results are based on declared I/O only."
+   ]
+  },
+  "benchmarks": [],
+  "notes": [
+   "Metadata verified via GitHub API and README excerpt review on 2026-12-25. Full documentation, source code and third-party assets were not audited. Repository was not cloned, installed or executed.",
+   "Capabilities, inputs and outputs were inferred conservatively from the repository description and README excerpt. Confirm against the source before marking this engine integration-tested.",
+   "Repository check 2026-12-25: Kimsoo0119/openchatcut is a fork (parent Avalonbtc/openchatcut, source 0xsline/OpenChatCut, 2 stars)."
+  ],
+  "installed": false,
+  "available_for_selection": false,
+  "production_approved": false,
+  "aliases": [],
+  "tags": [
+   "editor",
+   "timeline",
+   "agpl"
+  ],
+  "aspect_ratios": [],
+  "frame_rates": [],
+  "alpha_support": null,
+  "editable_output": true,
+  "visual_family": null,
+  "supported_styles": [],
+  "estimated_cost_usd_per_minute": null,
+  "estimated_runtime_minutes": null,
+  "explicit_compatibility": {},
+  "incompatible_with": [],
+  "adapter": null,
+  "spec_path": null,
+  "resources_path": null
+ },
+ {
+  "schema_version": "1.0",
+  "engine_id": "firered-openstoryline",
+  "name": "FireRed OpenStoryline",
+  "description": "FireRed-OpenStoryline is an AI video editing agent that transforms manual editing into intention-driven directing through natural language interaction, LLM-powered planning, and precise tool orchestration. It facilitates transparent, human-in-the-loop creation with reusable Style Skills for consistent, professional storytelling.",
+  "repository": {
+   "url": "https://github.com/FireRedTeam/FireRed-OpenStoryline",
+   "default_branch": "main",
+   "commit": null,
+   "last_checked": "2026-12-25T23:00:00Z",
+   "exists": true,
+   "archived": false,
+   "fork": false,
+   "upstream_url": null,
+   "last_push_at": "2026-07-31T03:16:31Z",
+   "stars": 3859,
+   "documentation_url": "https://github.com/FireRedTeam/FireRed-OpenStoryline#readme"
+  },
+  "classification": {
+   "primary_type": "video_editor",
+   "secondary_types": [
+    "orchestration_engine",
+    "composition_engine"
+   ]
+  },
+  "lifecycle_status": "evidence_verified",
+  "evidence": {
+   "repository_verified": true,
+   "documentation_reviewed": true,
+   "licence_verified": true,
+   "implementation_tested": false,
+   "integration_tested": false,
+   "benchmarked": false,
+   "evidence_level": "licence_confirmed",
+   "sources": [
+    {
+     "type": "github_repo_api",
+     "url": "https://api.github.com/repos/FireRedTeam/FireRed-OpenStoryline",
+     "checked_at": "2026-12-25T23:00:00Z",
+     "note": "Repository metadata checked: existence, archived, default branch, last push, stars, licence detection."
+    },
+    {
+     "type": "readme",
+     "url": "https://github.com/FireRedTeam/FireRed-OpenStoryline#readme",
+     "checked_at": "2026-12-25T23:00:00Z",
+     "note": "README excerpt reviewed to confirm project identity and documented functionality."
+    }
+   ]
+  },
+  "capabilities": [
+   "audio_input",
+   "audio_mixing",
+   "encoding",
+   "image_input",
+   "mp4_output",
+   "rendering",
+   "scene_composition",
+   "script_input",
+   "script_output",
+   "subtitles",
+   "timeline_editing",
+   "video_input"
+  ],
+  "inputs": [
+   "script",
+   "text",
+   "video",
+   "image",
+   "audio"
+  ],
+  "outputs": [
+   "mp4",
+   "script"
+  ],
+  "dependencies": [
+   "python>=3.11",
+   "node (web UI)",
+   "ffmpeg",
+   "LLM API keys (for script/media planning)"
+  ],
+  "hardware": {
+   "cpu": "unknown",
+   "ram_gb_min": null,
+   "gpu_required": null,
+   "gpu_vram_gb_min": null,
+   "storage_gb_estimate": null,
+   "notes": [
+    "README mentions online media search/download and LLM planning; GPU requirement not documented."
+   ]
+  },
+  "audio": {
+   "native_tts": null,
+   "tts_bypassable": null,
+   "external_audio_supported": true,
+   "audio_export": [],
+   "notes": [
+    "README: music, voiceover and font recommendations; TTS provider details not audited."
+   ]
+  },
+  "licensing": {
+   "repository_license": "Apache-2.0",
+   "commercial_use": "allowed",
+   "licence_source": "https://api.github.com/repos/FireRedTeam/FireRed-OpenStoryline",
+   "licence_verified_at": "2026-12-25T23:00:00Z",
+   "asset_licences_reviewed": false,
+   "notes": [
+    "Licence status reflects repository-level licence detection/inspection only; third-party assets, downloaded models and external API terms were not reviewed."
+   ]
+  },
+  "integration": {
+   "adapter_status": "not_started",
+   "adapter_id": null,
+   "limitations": [
+    "Requires LLM API keys.",
+    "Downloads online stock media; third-party asset licensing was not reviewed.",
+    "Uses its own TTS/voiceover steps that must be bypassed for the central audio service."
+   ],
+   "notes": [
+    "No adapter implemented; repository not cloned. Compatibility results are based on declared I/O only."
+   ]
+  },
+  "benchmarks": [],
+  "notes": [
+   "Metadata verified via GitHub API and README excerpt review on 2026-12-25. Full documentation, source code and third-party assets were not audited. Repository was not cloned, installed or executed.",
+   "Capabilities, inputs and outputs were inferred conservatively from the repository description and README excerpt. Confirm against the source before marking this engine integration-tested."
+  ],
+  "installed": false,
+  "available_for_selection": false,
+  "production_approved": false,
+  "aliases": [],
+  "tags": [
+   "editor",
+   "agent",
+   "llm",
+   "apache2"
+  ],
+  "aspect_ratios": [],
+  "frame_rates": [],
+  "alpha_support": null,
+  "editable_output": true,
+  "visual_family": null,
+  "supported_styles": [],
+  "estimated_cost_usd_per_minute": null,
+  "estimated_runtime_minutes": null,
+  "explicit_compatibility": {},
+  "incompatible_with": [],
+  "adapter": null,
+  "spec_path": null,
+  "resources_path": null
+ },
+ {
+  "schema_version": "1.0",
+  "engine_id": "openmontage",
+  "name": "OpenMontage",
+  "description": "Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to voiceovers, editing and final rendering.",
+  "repository": {
+   "url": "https://github.com/OpenMontageInc/OpenMontage",
+   "default_branch": "main",
+   "commit": null,
+   "last_checked": "2026-12-25T23:00:00Z",
+   "exists": true,
+   "archived": false,
+   "fork": false,
+   "upstream_url": null,
+   "last_push_at": "2026-12-24T17:43:12Z",
+   "stars": 91056,
+   "documentation_url": "https://github.com/OpenMontageInc/OpenMontage#readme"
+  },
+  "classification": {
+   "primary_type": "orchestration_engine",
+   "secondary_types": [
+    "production_engine",
+    "video_editor",
+    "composition_engine",
+    "production_skill"
+   ]
+  },
+  "lifecycle_status": "evidence_verified",
+  "evidence": {
+   "repository_verified": true,
+   "documentation_reviewed": true,
+   "licence_verified": true,
+   "implementation_tested": false,
+   "integration_tested": false,
+   "benchmarked": false,
+   "evidence_level": "licence_confirmed",
+   "sources": [
+    {
+     "type": "github_repo_api",
+     "url": "https://api.github.com/repos/OpenMontageInc/OpenMontage",
+     "checked_at": "2026-12-25T23:00:00Z",
+     "note": "Repository metadata checked: existence, archived, default branch, last push, stars, licence detection."
+    },
+    {
+     "type": "readme",
+     "url": "https://github.com/OpenMontageInc/OpenMontage#readme",
+     "checked_at": "2026-12-25T23:00:00Z",
+     "note": "README excerpt reviewed to confirm project identity and documented functionality."
+    }
+   ]
+  },
+  "capabilities": [
+   "audio_input",
+   "audio_mixing",
+   "encoding",
+   "image_input",
+   "mp4_output",
+   "rendering",
+   "scene_composition",
+   "script_input",
+   "subtitles",
+   "timeline_editing",
+   "video_input"
+  ],
+  "inputs": [
+   "script",
+   "text",
+   "video",
+   "image",
+   "audio"
+  ],
+  "outputs": [
+   "mp4"
+  ],
+  "dependencies": [
+   "python",
+   "node",
+   "remotion",
+   "manim",
+   "ffmpeg",
+   "LLM API keys",
+   "TTS providers (ElevenLabs)"
+  ],
+  "hardware": {
+   "cpu": "unknown",
+   "ram_gb_min": null,
+   "gpu_required": null,
+   "gpu_vram_gb_min": null,
+   "storage_gb_estimate": null,
+   "notes": [
+    "README signals Remotion/Manim/ffmpeg and possible GPU usage; hardware not documented."
+   ]
+  },
+  "audio": {
+   "native_tts": null,
+   "tts_bypassable": null,
+   "external_audio_supported": true,
+   "audio_export": [],
+   "notes": [
+    "README: scripting, animation, voiceovers, editing and final rendering; TTS providers configured inside."
+   ]
+  },
+  "licensing": {
+   "repository_license": "AGPL-3.0",
+   "commercial_use": "restricted",
+   "licence_source": "https://api.github.com/repos/OpenMontageInc/OpenMontage",
+   "licence_verified_at": "2026-12-25T23:00:00Z",
+   "asset_licences_reviewed": false,
+   "notes": [
+    "Licence status reflects repository-level licence detection/inspection only; third-party assets, downloaded models and external API terms were not reviewed.",
+    "AGPL-3.0: commercial use is restricted; legal review is required before production use."
+   ]
+  },
+  "integration": {
+   "adapter_status": "not_started",
+   "adapter_id": null,
+   "limitations": [
+    "AGPL-3.0: strong copyleft; legal review required before commercial use.",
+    "Large production system that overlaps with this platform's orchestration role; integrate selected parts only."
+   ],
+   "notes": [
+    "No adapter implemented; repository not cloned. Compatibility results are based on declared I/O only."
+   ]
+  },
+  "benchmarks": [],
+  "notes": [
+   "Metadata verified via GitHub API and README excerpt review on 2026-12-25. Full documentation, source code and third-party assets were not audited. Repository was not cloned, installed or executed.",
+   "Capabilities, inputs and outputs were inferred conservatively from the repository description and README excerpt. Confirm against the source before marking this engine integration-tested."
+  ],
+  "installed": false,
+  "available_for_selection": false,
+  "production_approved": false,
+  "aliases": [],
+  "tags": [
+   "orchestration",
+   "remotion",
+   "manim",
+   "agpl"
+  ],
+  "aspect_ratios": [],
+  "frame_rates": [],
+  "alpha_support": null,
+  "editable_output": true,
+  "visual_family": null,
+  "supported_styles": [],
+  "estimated_cost_usd_per_minute": null,
+  "estimated_runtime_minutes": null,
+  "explicit_compatibility": {},
+  "incompatible_with": [],
+  "adapter": null,
+  "spec_path": null,
+  "resources_path": null
+ },
+ {
+  "schema_version": "1.0",
+  "engine_id": "remotion-skills",
+  "name": "Remotion Skills",
+  "description": "Agent Skills",
+  "repository": {
+   "url": "https://github.com/remotion-dev/skills",
+   "default_branch": "main",
+   "commit": null,
+   "last_checked": "2026-12-25T23:00:00Z",
+   "exists": true,
+   "archived": false,
+   "fork": false,
+   "upstream_url": null,
+   "last_push_at": "2026-12-21T15:11:16Z",
+   "stars": 10246,
+   "documentation_url": "https://github.com/remotion-dev/skills#readme"
+  },
+  "classification": {
+   "primary_type": "production_skill",
+   "secondary_types": [
+    "rendering_framework"
+   ]
+  },
+  "lifecycle_status": "evidence_verified",
+  "evidence": {
+   "repository_verified": true,
+   "documentation_reviewed": true,
+   "licence_verified": false,
+   "implementation_tested": false,
+   "integration_tested": false,
+   "benchmarked": false,
+   "evidence_level": "documentation_confirmed",
+   "sources": [
+    {
+     "type": "github_repo_api",
+     "url": "https://api.github.com/repos/remotion-dev/skills",
+     "checked_at": "2026-12-25T23:00:00Z",
+     "note": "Repository metadata checked: existence, archived, default branch, last push, stars, licence detection."
+    },
+    {
+     "type": "readme",
+     "url": "https://github.com/remotion-dev/skills#readme",
+     "checked_at": "2026-12-25T23:00:00Z",
+     "note": "README excerpt reviewed to confirm project identity and documented functionality."
+    }
+   ]
+  },
+  "capabilities": [
+   "script_input"
+  ],
+  "inputs": [
+   "script"
+  ],
+  "outputs": [],
+  "dependencies": [
+   "remotion"
+  ],
+  "hardware": {
+   "cpu": null,
+   "ram_gb_min": null,
+   "gpu_required": null,
+   "gpu_vram_gb_min": null,
+   "storage_gb_estimate": null,
+   "notes": []
+  },
+  "audio": {
+   "native_tts": null,
+   "tts_bypassable": null,
+   "external_audio_supported": null,
+   "audio_export": [],
+   "notes": []
+  },
+  "licensing": {
+   "repository_license": "unknown",
+   "commercial_use": "unknown",
+   "licence_source": null,
+   "licence_verified_at": null,
+   "asset_licences_reviewed": false,
+   "notes": [
+    "Licence status reflects repository-level licence detection/inspection only; third-party assets, downloaded models and external API terms were not reviewed."
+   ]
+  },
+  "integration": {
+   "adapter_status": "not_started",
+   "adapter_id": null,
+   "limitations": [
+    "This repository contains agent skills/best practices for Remotion, not a renderer or engine.",
+    "No LICENSE file was found in the repository on 2026-12-25; licence and commercial-use status are unknown.",
+    "Remotion itself has separate licence terms that must be reviewed."
+   ],
+   "notes": [
+    "No adapter implemented; repository not cloned. Compatibility results are based on declared I/O only."
+   ]
+  },
+  "benchmarks": [],
+  "notes": [
+   "Metadata verified via GitHub API and README excerpt review on 2026-12-25. Full documentation, source code and third-party assets were not audited. Repository was not cloned, installed or executed.",
+   "Capabilities, inputs and outputs were inferred conservatively from the repository description and README excerpt. Confirm against the source before marking this engine integration-tested."
+  ],
+  "installed": false,
+  "available_for_selection": false,
+  "production_approved": false,
+  "aliases": [
+   "Official Remotion Agent Skills"
+  ],
+  "tags": [
+   "remotion",
+   "skills"
+  ],
+  "aspect_ratios": [],
+  "frame_rates": [],
+  "alpha_support": null,
+  "editable_output": false,
+  "visual_family": null,
+  "supported_styles": [],
+  "estimated_cost_usd_per_minute": null,
+  "estimated_runtime_minutes": null,
+  "explicit_compatibility": {},
+  "incompatible_with": [],
+  "adapter": null,
+  "spec_path": null,
+  "resources_path": null
+ },
+ {
+  "schema_version": "1.0",
+  "engine_id": "pireel",
+  "name": "Pireel",
+  "description": "Open-source AI video editor: captions, cuts, B-roll, export to Premiere and DaVinci. Drive it from any AI agent over MCP. A CapCut and ChatCut alternative.",
+  "repository": {
+   "url": "https://github.com/pireel/pireel",
+   "default_branch": "main",
+   "commit": null,
+   "last_checked": "2026-12-25T23:00:00Z",
+   "exists": true,
+   "archived": false,
+   "fork": false,
+   "upstream_url": null,
+   "last_push_at": "2026-12-18T00:02:55Z",
+   "stars": 1613,
+   "documentation_url": "https://github.com/pireel/pireel#readme"
+  },
+  "classification": {
+   "primary_type": "video_editor",
+   "secondary_types": [
+    "composition_engine",
+    "orchestration_engine"
+   ]
+  },
+  "lifecycle_status": "evidence_verified",
+  "evidence": {
+   "repository_verified": true,
+   "documentation_reviewed": true,
+   "licence_verified": true,
+   "implementation_tested": false,
+   "integration_tested": false,
+   "benchmarked": false,
+   "evidence_level": "licence_confirmed",
+   "sources": [
+    {
+     "type": "github_repo_api",
+     "url": "https://api.github.com/repos/pireel/pireel",
+     "checked_at": "2026-12-25T23:00:00Z",
+     "note": "Repository metadata checked: existence, archived, default branch, last push, stars, licence detection."
+    },
+    {
+     "type": "readme",
+     "url": "https://github.com/pireel/pireel#readme",
+     "checked_at": "2026-12-25T23:00:00Z",
+     "note": "README excerpt reviewed to confirm project identity and documented functionality."
+    }
+   ]
+  },
+  "capabilities": [
+   "audio_input",
+   "encoding",
+   "image_input",
+   "mp4_output",
+   "project_file_output",
+   "rendering",
+   "scene_composition",
+   "subtitles",
+   "timeline_editing",
+   "video_input"
+  ],
+  "inputs": [
+   "video",
+   "audio",
+   "image"
+  ],
+  "outputs": [
+   "mp4",
+   "project_file"
+  ],
+  "dependencies": [
+   "node",
+   "pnpm",
+   "ffmpeg (export)",
+   "browser"
+  ],
+  "hardware": {
+   "cpu": "unknown",
+   "ram_gb_min": null,
+   "gpu_required": null,
+   "gpu_vram_gb_min": null,
+   "storage_gb_estimate": null,
+   "notes": []
+  },
+  "audio": {
+   "native_tts": null,
+   "tts_bypassable": null,
+   "external_audio_supported": false,
+   "audio_export": [],
+   "notes": [
+    "README: local import/edit/preview/export run independently; AI model and transcription providers are supplied by the embedding host."
+   ]
+  },
+  "licensing": {
+   "repository_license": "AGPL-3.0",
+   "commercial_use": "restricted",
+   "licence_source": "https://api.github.com/repos/pireel/pireel",
+   "licence_verified_at": "2026-12-25T23:00:00Z",
+   "asset_licences_reviewed": false,
+   "notes": [
+    "Licence status reflects repository-level licence detection/inspection only; third-party assets, downloaded models and external API terms were not reviewed.",
+    "AGPL-3.0: commercial use is restricted; legal review is required before production use."
+   ]
+  },
+  "integration": {
+   "adapter_status": "not_started",
+   "adapter_id": null,
+   "limitations": [
+    "AGPL-3.0-only (separate Agent connector is Apache-2.0); legal review required.",
+    "AI caption/transcription/generation features require host-supplied providers."
+   ],
+   "notes": [
+    "No adapter implemented; repository not cloned. Compatibility results are based on declared I/O only."
+   ]
+  },
+  "benchmarks": [],
+  "notes": [
+   "Metadata verified via GitHub API and README excerpt review on 2026-12-25. Full documentation, source code and third-party assets were not audited. Repository was not cloned, installed or executed.",
+   "Capabilities, inputs and outputs were inferred conservatively from the repository description and README excerpt. Confirm against the source before marking this engine integration-tested."
+  ],
+  "installed": false,
+  "available_for_selection": false,
+  "production_approved": false,
+  "aliases": [],
+  "tags": [
+   "editor",
+   "captions",
+   "agpl"
+  ],
+  "aspect_ratios": [],
+  "frame_rates": [],
+  "alpha_support": null,
+  "editable_output": true,
+  "visual_family": null,
+  "supported_styles": [],
+  "estimated_cost_usd_per_minute": null,
+  "estimated_runtime_minutes": null,
+  "explicit_compatibility": {},
+  "incompatible_with": [],
+  "adapter": null,
+  "spec_path": null,
+  "resources_path": null
+ },
+ {
+  "schema_version": "1.0",
+  "engine_id": "vox-director",
+  "name": "Vox Director",
+  "description": "Turn one topic into a finished Vox-style paper-collage explainer/ad video \u2014 automated end to end on Atlas Cloud + ffmpeg. An agent skill.",
+  "repository": {
+   "url": "https://github.com/Alisa0808/vox-director",
+   "default_branch": "main",
+   "commit": null,
+   "last_checked": "2026-12-25T23:00:00Z",
+   "exists": true,
+   "archived": false,
+   "fork": false,
+   "upstream_url": null,
+   "last_push_at": "2026-10-05T16:15:11Z",
+   "stars": 3762,
+   "documentation_url": "https://github.com/Alisa0808/vox-director#readme"
+  },
+  "classification": {
+   "primary_type": "explainer_engine",
+   "secondary_types": [
+    "production_skill",
+    "animation_engine",
+    "image_story_engine"
+   ]
+  },
+  "lifecycle_status": "evidence_verified",
+  "evidence": {
+   "repository_verified": true,
+   "documentation_reviewed": true,
+   "licence_verified": true,
+   "implementation_tested": false,
+   "integration_tested": false,
+   "benchmarked": false,
+   "evidence_level": "licence_confirmed",
+   "sources": [
+    {
+     "type": "github_repo_api",
+     "url": "https://api.github.com/repos/Alisa0808/vox-director",
+     "checked_at": "2026-12-25T23:00:00Z",
+     "note": "Repository metadata checked: existence, archived, default branch, last push, stars, licence detection."
+    },
+    {
+     "type": "readme",
+     "url": "https://github.com/Alisa0808/vox-director#readme",
+     "checked_at": "2026-12-25T23:00:00Z",
+     "note": "README excerpt reviewed to confirm project identity and documented functionality."
+    }
+   ]
+  },
+  "capabilities": [
+   "encoding",
+   "image_input",
+   "infographic_generation",
+   "kinetic_typography",
+   "mp4_output",
+   "paper_cut_visuals",
+   "rendering",
+   "scene_composition",
+   "script_input",
+   "subtitles"
+  ],
+  "inputs": [
+   "script",
+   "text"
+  ],
+  "outputs": [
+   "mp4"
+  ],
+  "dependencies": [
+   "python",
+   "ffmpeg",
+   "Atlas Cloud API (LLM, image, TTS, music)"
+  ],
+  "hardware": {
+   "cpu": "unknown",
+   "ram_gb_min": null,
+   "gpu_required": null,
+   "gpu_vram_gb_min": null,
+   "storage_gb_estimate": null,
+   "notes": [
+    "Generation runs on Atlas Cloud APIs; local step is ffmpeg assembly."
+   ]
+  },
+  "audio": {
+   "native_tts": true,
+   "tts_bypassable": null,
+   "external_audio_supported": null,
+   "audio_export": [],
+   "notes": [
+    "README: voice-over (xai/tts) and music generated via Atlas Cloud; paid API dependency."
+   ]
+  },
+  "licensing": {
+   "repository_license": "MIT",
+   "commercial_use": "allowed",
+   "licence_source": "https://api.github.com/repos/Alisa0808/vox-director",
+   "licence_verified_at": "2026-12-25T23:00:00Z",
+   "asset_licences_reviewed": false,
+   "notes": [
+    "Licence status reflects repository-level licence detection/inspection only; third-party assets, downloaded models and external API terms were not reviewed."
+   ]
+  },
+  "integration": {
+   "adapter_status": "not_started",
+   "adapter_id": null,
+   "limitations": [
+    "Requires paid Atlas Cloud API for script, images, voice and music.",
+    "Native TTS path must be bypassed to use the central TTS service."
+   ],
+   "notes": [
+    "No adapter implemented; repository not cloned. Compatibility results are based on declared I/O only."
+   ]
+  },
+  "benchmarks": [],
+  "notes": [
+   "Metadata verified via GitHub API and README excerpt review on 2026-12-25. Full documentation, source code and third-party assets were not audited. Repository was not cloned, installed or executed.",
+   "Capabilities, inputs and outputs were inferred conservatively from the repository description and README excerpt. Confirm against the source before marking this engine integration-tested."
+  ],
+  "installed": false,
+  "available_for_selection": false,
+  "production_approved": false,
+  "aliases": [],
+  "tags": [
+   "vox",
+   "paper-collage",
+   "explainer",
+   "cloud-api"
+  ],
+  "aspect_ratios": [],
+  "frame_rates": [],
+  "alpha_support": null,
+  "editable_output": true,
+  "visual_family": null,
+  "supported_styles": [],
+  "estimated_cost_usd_per_minute": null,
+  "estimated_runtime_minutes": null,
+  "explicit_compatibility": {},
+  "incompatible_with": [],
+  "adapter": null,
+  "spec_path": null,
+  "resources_path": null
+ },
+ {
+  "schema_version": "1.0",
+  "engine_id": "style-short",
+  "name": "Style Short",
+  "description": "A free Claude Code skill: make an animated Short in any channel's style from three of its videos and your own idea, keep their rules, make the rest yours, then let Claude improve it in rounds. three.js + Remotion. MIT.",
+  "repository": {
+   "url": "https://github.com/kelano86/style-short",
+   "default_branch": "main",
+   "commit": null,
+   "last_checked": "2026-12-25T23:00:00Z",
+   "exists": true,
+   "archived": false,
+   "fork": false,
+   "upstream_url": null,
+   "last_push_at": "2026-12-01T12:01:23Z",
+   "stars": 60,
+   "documentation_url": "https://github.com/kelano86/style-short#readme"
+  },
+  "classification": {
+   "primary_type": "production_skill",
+   "secondary_types": [
+    "animation_engine",
+    "motion_graphics"
+   ]
+  },
+  "lifecycle_status": "evidence_verified",
+  "evidence": {
+   "repository_verified": true,
+   "documentation_reviewed": true,
+   "licence_verified": true,
+   "implementation_tested": false,
+   "integration_tested": false,
+   "benchmarked": false,
+   "evidence_level": "licence_confirmed",
+   "sources": [
+    {
+     "type": "github_repo_api",
+     "url": "https://api.github.com/repos/kelano86/style-short",
+     "checked_at": "2026-12-25T23:00:00Z",
+     "note": "Repository metadata checked: existence, archived, default branch, last push, stars, licence detection."
+    },
+    {
+     "type": "readme",
+     "url": "https://github.com/kelano86/style-short#readme",
+     "checked_at": "2026-12-25T23:00:00Z",
+     "note": "README excerpt reviewed to confirm project identity and documented functionality."
+    }
+   ]
+  },
+  "capabilities": [
+   "2d_character_animation",
+   "kinetic_typography",
+   "mp4_output",
+   "reference_image_input",
+   "rendering",
+   "scene_composition",
+   "script_input",
+   "video_input"
+  ],
+  "inputs": [
+   "script",
+   "video",
+   "reference_image"
+  ],
+  "outputs": [
+   "mp4"
+  ],
+  "dependencies": [
+   "node",
+   "three.js",
+   "remotion",
+   "ffmpeg"
+  ],
+  "hardware": {
+   "cpu": "unknown",
+   "ram_gb_min": null,
+   "gpu_required": null,
+   "gpu_vram_gb_min": null,
+   "storage_gb_estimate": null,
+   "notes": []
+  },
+  "audio": {
+   "native_tts": null,
+   "tts_bypassable": null,
+   "external_audio_supported": null,
+   "audio_export": [],
+   "notes": [
+    "Audio not documented in the reviewed excerpt."
+   ]
+  },
+  "licensing": {
+   "repository_license": "MIT",
+   "commercial_use": "allowed",
+   "licence_source": "https://api.github.com/repos/kelano86/style-short",
+   "licence_verified_at": "2026-12-25T23:00:00Z",
+   "asset_licences_reviewed": false,
+   "notes": [
+    "Licence status reflects repository-level licence detection/inspection only; third-party assets, downloaded models and external API terms were not reviewed."
+   ]
+  },
+  "integration": {
+   "adapter_status": "not_started",
+   "adapter_id": null,
+   "limitations": [
+    "Needs three reference videos from a target channel to extract style rules."
+   ],
+   "notes": [
+    "No adapter implemented; repository not cloned. Compatibility results are based on declared I/O only."
+   ]
+  },
+  "benchmarks": [],
+  "notes": [
+   "Metadata verified via GitHub API and README excerpt review on 2026-12-25. Full documentation, source code and third-party assets were not audited. Repository was not cloned, installed or executed.",
+   "Capabilities, inputs and outputs were inferred conservatively from the repository description and README excerpt. Confirm against the source before marking this engine integration-tested.",
+   "Located by GitHub search for the missing 'Style Short' project; name and description match."
+  ],
+  "installed": false,
+  "available_for_selection": false,
+  "production_approved": false,
+  "aliases": [],
+  "tags": [
+   "style-transfer",
+   "remotion",
+   "threejs"
+  ],
+  "aspect_ratios": [],
+  "frame_rates": [],
+  "alpha_support": null,
+  "editable_output": false,
+  "visual_family": null,
+  "supported_styles": [],
+  "estimated_cost_usd_per_minute": null,
+  "estimated_runtime_minutes": null,
+  "explicit_compatibility": {},
+  "incompatible_with": [],
+  "adapter": null,
+  "spec_path": null,
+  "resources_path": null
+ },
+ {
+  "schema_version": "1.0",
+  "engine_id": "toon-pov",
+  "name": "Toon POV",
+  "description": "Claude Code skill that makes 2D cartoon POV story videos in code. Free and local: Canvas 2D, Kokoro voice, whisper.cpp, ffmpeg. 9:16 and 16:9.",
+  "repository": {
+   "url": "https://github.com/haiderfarooq3/toon-pov",
+   "default_branch": "main",
+   "commit": null,
+   "last_checked": "2026-12-25T23:00:00Z",
+   "exists": true,
+   "archived": false,
+   "fork": false,
+   "upstream_url": null,
+   "last_push_at": "2026-12-24T20:12:01Z",
+   "stars": 7,
+   "documentation_url": "https://github.com/haiderfarooq3/toon-pov#readme"
+  },
+  "classification": {
+   "primary_type": "animation_engine",
+   "secondary_types": [
+    "character_animation",
+    "image_story_engine",
+    "production_skill"
+   ]
+  },
+  "lifecycle_status": "evidence_verified",
+  "evidence": {
+   "repository_verified": true,
+   "documentation_reviewed": true,
+   "licence_verified": true,
+   "implementation_tested": false,
+   "integration_tested": false,
+   "benchmarked": false,
+   "evidence_level": "licence_confirmed",
+   "sources": [
+    {
+     "type": "github_repo_api",
+     "url": "https://api.github.com/repos/haiderfarooq3/toon-pov",
+     "checked_at": "2026-12-25T23:00:00Z",
+     "note": "Repository metadata checked: existence, archived, default branch, last push, stars, licence detection."
+    },
+    {
+     "type": "readme",
+     "url": "https://github.com/haiderfarooq3/toon-pov#readme",
+     "checked_at": "2026-12-25T23:00:00Z",
+     "note": "README excerpt reviewed to confirm project identity and documented functionality."
+    }
+   ]
+  },
+  "capabilities": [
+   "2d_character_animation",
+   "audio_input",
+   "character_acting",
+   "character_expression",
+   "mp4_output",
+   "painterly_visuals",
+   "rendering",
+   "scene_composition",
+   "script_input",
+   "subtitles"
+  ],
+  "inputs": [
+   "script",
+   "audio"
+  ],
+  "outputs": [
+   "mp4"
+  ],
+  "dependencies": [
+   "node",
+   "canvas 2d",
+   "kokoro (local TTS)",
+   "whisper.cpp",
+   "ffmpeg"
+  ],
+  "hardware": {
+   "cpu": "unknown",
+   "ram_gb_min": null,
+   "gpu_required": null,
+   "gpu_vram_gb_min": null,
+   "storage_gb_estimate": null,
+   "notes": []
+  },
+  "audio": {
+   "native_tts": true,
+   "tts_bypassable": null,
+   "external_audio_supported": null,
+   "audio_export": [],
+   "notes": [
+    "README: free local Kokoro voice plus whisper.cpp word alignment; 9:16 and 16:9."
+   ]
+  },
+  "licensing": {
+   "repository_license": "MIT",
+   "commercial_use": "allowed",
+   "licence_source": "https://api.github.com/repos/haiderfarooq3/toon-pov",
+   "licence_verified_at": "2026-12-25T23:00:00Z",
+   "asset_licences_reviewed": false,
+   "notes": [
+    "Licence status reflects repository-level licence detection/inspection only; third-party assets, downloaded models and external API terms were not reviewed."
+   ]
+  },
+  "integration": {
+   "adapter_status": "not_started",
+   "adapter_id": null,
+   "limitations": [
+    "Built-in Kokoro voice and whisper alignment must be bypassed or disabled for central TTS/caption rules."
+   ],
+   "notes": [
+    "No adapter implemented; repository not cloned. Compatibility results are based on declared I/O only."
+   ]
+  },
+  "benchmarks": [],
+  "notes": [
+   "Metadata verified via GitHub API and README excerpt review on 2026-12-25. Full documentation, source code and third-party assets were not audited. Repository was not cloned, installed or executed.",
+   "Capabilities, inputs and outputs were inferred conservatively from the repository description and README excerpt. Confirm against the source before marking this engine integration-tested.",
+   "Located by GitHub search for the missing 'Toon POV' project; name and description match."
+  ],
+  "installed": false,
+  "available_for_selection": false,
+  "production_approved": false,
+  "aliases": [],
+  "tags": [
+   "cartoon",
+   "pov",
+   "kokoro"
+  ],
+  "aspect_ratios": [
+   "9:16",
+   "16:9"
+  ],
+  "frame_rates": [],
+  "alpha_support": null,
+  "editable_output": false,
+  "visual_family": null,
+  "supported_styles": [],
+  "estimated_cost_usd_per_minute": null,
+  "estimated_runtime_minutes": null,
+  "explicit_compatibility": {},
+  "incompatible_with": [],
+  "adapter": null,
+  "spec_path": null,
+  "resources_path": null
+ },
+ {
+  "schema_version": "1.0",
+  "engine_id": "book-video-production-skill",
+  "name": "Book Video Production Skill",
+  "description": "A Codex skill for producing fact-based vertical book videos",
+  "repository": {
+   "url": "https://github.com/yuwenbin121/book-video-production-skill",
+   "default_branch": "main",
+   "commit": null,
+   "last_checked": "2026-12-25T23:00:00Z",
+   "exists": true,
+   "archived": false,
+   "fork": false,
+   "upstream_url": null,
+   "last_push_at": "2026-07-26T14:43:51Z",
+   "stars": 17,
+   "documentation_url": "https://github.com/yuwenbin121/book-video-production-skill#readme"
+  },
+  "classification": {
+   "primary_type": "production_skill",
+   "secondary_types": [
+    "explainer_engine",
+    "image_story_engine",
+    "orchestration_engine"
+   ]
+  },
+  "lifecycle_status": "evidence_verified",
+  "evidence": {
+   "repository_verified": true,
+   "documentation_reviewed": true,
+   "licence_verified": true,
+   "implementation_tested": false,
+   "integration_tested": false,
+   "benchmarked": false,
+   "evidence_level": "licence_confirmed",
+   "sources": [
+    {
+     "type": "github_repo_api",
+     "url": "https://api.github.com/repos/yuwenbin121/book-video-production-skill",
+     "checked_at": "2026-12-25T23:00:00Z",
+     "note": "Repository metadata checked: existence, archived, default branch, last push, stars, licence detection."
+    },
+    {
+     "type": "readme",
+     "url": "https://github.com/yuwenbin121/book-video-production-skill#readme",
+     "checked_at": "2026-12-25T23:00:00Z",
+     "note": "README excerpt reviewed to confirm project identity and documented functionality."
+    }
+   ]
+  },
+  "capabilities": [
+   "encoding",
+   "image_input",
+   "mp4_output",
+   "quality_assurance",
+   "rendering",
+   "scene_composition",
+   "script_input",
+   "subtitles"
+  ],
+  "inputs": [
+   "script",
+   "text",
+   "image"
+  ],
+  "outputs": [
+   "mp4"
+  ],
+  "dependencies": [
+   "codex skill",
+   "hyperframes/remotion",
+   "python",
+   "ffmpeg",
+   "TTS (Chinese voiceover)"
+  ],
+  "hardware": {
+   "cpu": "unknown",
+   "ram_gb_min": null,
+   "gpu_required": null,
+   "gpu_vram_gb_min": null,
+   "storage_gb_estimate": null,
+   "notes": []
+  },
+  "audio": {
+   "native_tts": true,
+   "tts_bypassable": null,
+   "external_audio_supported": null,
+   "audio_export": [],
+   "notes": [
+    "README: Chinese voiceover and burned/soft captions in the native workflow."
+   ]
+  },
+  "licensing": {
+   "repository_license": "MIT",
+   "commercial_use": "allowed",
+   "licence_source": "https://api.github.com/repos/yuwenbin121/book-video-production-skill",
+   "licence_verified_at": "2026-12-25T23:00:00Z",
+   "asset_licences_reviewed": false,
+   "notes": [
+    "Licence status reflects repository-level licence detection/inspection only; third-party assets, downloaded models and external API terms were not reviewed."
+   ]
+  },
+  "integration": {
+   "adapter_status": "not_started",
+   "adapter_id": null,
+   "limitations": [
+    "README is Chinese-first; workflow targets 30-60s vertical book videos.",
+    "Native voiceover/captions must be bypassed for the central TTS/caption rules."
+   ],
+   "notes": [
+    "No adapter implemented; repository not cloned. Compatibility results are based on declared I/O only."
+   ]
+  },
+  "benchmarks": [],
+  "notes": [
+   "Metadata verified via GitHub API and README excerpt review on 2026-12-25. Full documentation, source code and third-party assets were not audited. Repository was not cloned, installed or executed.",
+   "Capabilities, inputs and outputs were inferred conservatively from the repository description and README excerpt. Confirm against the source before marking this engine integration-tested.",
+   "Located by GitHub search for the missing 'Book Video Production Skill' project; exact name match."
+  ],
+  "installed": false,
+  "available_for_selection": false,
+  "production_approved": false,
+  "aliases": [],
+  "tags": [
+   "books",
+   "vertical",
+   "hyperframes",
+   "remotion"
+  ],
+  "aspect_ratios": [
+   "9:16"
+  ],
+  "frame_rates": [],
+  "alpha_support": null,
+  "editable_output": true,
+  "visual_family": null,
+  "supported_styles": [],
+  "estimated_cost_usd_per_minute": null,
+  "estimated_runtime_minutes": null,
+  "explicit_compatibility": {},
+  "incompatible_with": [],
+  "adapter": null,
+  "spec_path": null,
+  "resources_path": null
+ },
+ {
+  "schema_version": "1.0",
+  "engine_id": "map-shorts",
+  "name": "Map Shorts",
+  "description": "AI agent skill: turn a narration into a fluid satellite-map animated vertical video (Shorts/Reels) - Python + Cairo + ffmpeg",
+  "repository": {
+   "url": "https://github.com/ozguryrr-design/map-shorts",
+   "default_branch": "main",
+   "commit": null,
+   "last_checked": "2026-12-25T23:00:00Z",
+   "exists": true,
+   "archived": false,
+   "fork": false,
+   "upstream_url": null,
+   "last_push_at": "2026-11-10T15:54:04Z",
+   "stars": 6,
+   "documentation_url": "https://github.com/ozguryrr-design/map-shorts#readme"
+  },
+  "classification": {
+   "primary_type": "animation_engine",
+   "secondary_types": [
+    "explainer_engine",
+    "production_skill"
+   ]
+  },
+  "lifecycle_status": "evidence_verified",
+  "evidence": {
+   "repository_verified": true,
+   "documentation_reviewed": true,
+   "licence_verified": true,
+   "implementation_tested": false,
+   "integration_tested": false,
+   "benchmarked": false,
+   "evidence_level": "licence_confirmed",
+   "sources": [
+    {
+     "type": "github_repo_api",
+     "url": "https://api.github.com/repos/ozguryrr-design/map-shorts",
+     "checked_at": "2026-12-25T23:00:00Z",
+     "note": "Repository metadata checked: existence, archived, default branch, last push, stars, licence detection."
+    },
+    {
+     "type": "readme",
+     "url": "https://github.com/ozguryrr-design/map-shorts#readme",
+     "checked_at": "2026-12-25T23:00:00Z",
+     "note": "README excerpt reviewed to confirm project identity and documented functionality."
+    }
+   ]
+  },
+  "capabilities": [
+   "3d_environment_generation",
+   "encoding",
+   "kinetic_typography",
+   "map_animation",
+   "mp4_output",
+   "rendering",
+   "scene_composition",
+   "script_input"
+  ],
+  "inputs": [
+   "script",
+   "text"
+  ],
+  "outputs": [
+   "mp4"
+  ],
+  "dependencies": [
+   "python",
+   "cairo",
+   "ffmpeg"
+  ],
+  "hardware": {
+   "cpu": "unknown",
+   "ram_gb_min": null,
+   "gpu_required": null,
+   "gpu_vram_gb_min": null,
+   "storage_gb_estimate": null,
+   "notes": [
+    "README: satellite map animation, cinematic camera flights, 3D world."
+   ]
+  },
+  "audio": {
+   "native_tts": false,
+   "tts_bypassable": true,
+   "external_audio_supported": null,
+   "audio_export": [],
+   "notes": [
+    "README (Turkish): produces map-animation Shorts without narration; narration is not generated."
+   ]
+  },
+  "licensing": {
+   "repository_license": "MIT",
+   "commercial_use": "allowed",
+   "licence_source": "https://api.github.com/repos/ozguryrr-design/map-shorts",
+   "licence_verified_at": "2026-12-25T23:00:00Z",
+   "asset_licences_reviewed": false,
+   "notes": [
+    "Licence status reflects repository-level licence detection/inspection only; third-party assets, downloaded models and external API terms were not reviewed."
+   ]
+  },
+  "integration": {
+   "adapter_status": "not_started",
+   "adapter_id": null,
+   "limitations": [
+    "README is in Turkish.",
+    "Production flow is centred on vertical Shorts."
+   ],
+   "notes": [
+    "No adapter implemented; repository not cloned. Compatibility results are based on declared I/O only."
+   ]
+  },
+  "benchmarks": [],
+  "notes": [
+   "Metadata verified via GitHub API and README excerpt review on 2026-12-25. Full documentation, source code and third-party assets were not audited. Repository was not cloned, installed or executed.",
+   "Capabilities, inputs and outputs were inferred conservatively from the repository description and README excerpt. Confirm against the source before marking this engine integration-tested.",
+   "Located by GitHub search for the missing 'Map Shorts' project; exact name match."
+  ],
+  "installed": false,
+  "available_for_selection": false,
+  "production_approved": false,
+  "aliases": [],
+  "tags": [
+   "maps",
+   "shorts",
+   "cairo"
+  ],
+  "aspect_ratios": [
+   "9:16"
+  ],
+  "frame_rates": [],
+  "alpha_support": null,
+  "editable_output": false,
+  "visual_family": null,
+  "supported_styles": [],
+  "estimated_cost_usd_per_minute": null,
+  "estimated_runtime_minutes": null,
+  "explicit_compatibility": {},
+  "incompatible_with": [],
+  "adapter": null,
+  "spec_path": null,
+  "resources_path": null
+ }
+]

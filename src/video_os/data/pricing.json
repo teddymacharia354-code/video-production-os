@@ -1,0 +1,38 @@
+{
+  "currency": "USD",
+  "note": "Configuration values for cost ESTIMATES. Verify against live provider price lists before production use. Never treat estimates as billed charges.",
+  "llm": {
+    "mock": {"default": {"input_per_million": 0.0, "output_per_million": 0.0}},
+    "anthropic": {"default": {"input_per_million": 3.0, "output_per_million": 15.0}},
+    "openai": {"default": {"input_per_million": 0.15, "output_per_million": 0.60}}
+  },
+  "tts": {
+    "per_1k_chars": {
+      "mock_local": 0.0,
+      "external_file": 0.0,
+      "kokoro_local": 0.0,
+      "piper_local": 0.0,
+      "openai_tts": 0.015,
+      "elevenlabs": 0.18
+    }
+  },
+  "image_generation": {"per_image": {"mock": 0.0, "default": 0.04}},
+  "video_generation": {"per_second": {"mock": 0.0, "default": 0.12}},
+  "workers": {
+    "ec2": {
+      "t3.micro": {"hourly_usd": 0.0104, "cpu": 2, "ram_gb": 1, "gpu": false, "vram_gb": 0},
+      "t3.medium": {"hourly_usd": 0.0416, "cpu": 2, "ram_gb": 4, "gpu": false, "vram_gb": 0},
+      "t3.large": {"hourly_usd": 0.0832, "cpu": 2, "ram_gb": 8, "gpu": false, "vram_gb": 0},
+      "c6i.2xlarge": {"hourly_usd": 0.34, "cpu": 8, "ram_gb": 16, "gpu": false, "vram_gb": 0},
+      "c6i.4xlarge": {"hourly_usd": 0.68, "cpu": 16, "ram_gb": 32, "gpu": false, "vram_gb": 0},
+      "g5.xlarge": {"hourly_usd": 1.006, "cpu": 4, "ram_gb": 16, "gpu": true, "gpu_type": "NVIDIA A10G", "vram_gb": 24},
+      "g5.2xlarge": {"hourly_usd": 1.212, "cpu": 8, "ram_gb": 32, "gpu": true, "gpu_type": "NVIDIA A10G", "vram_gb": 24}
+    },
+    "storage_per_gb_month": 0.023,
+    "egress_per_gb": 0.09
+  },
+  "kaggle": {
+    "gpu_hour_usd": 0.0,
+    "note": "Kaggle GPU sessions are free-tier quota, not a billed service. Cost is tracked as 0 USD with basis 'reported' and quota notes."
+  }
+}

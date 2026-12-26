@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Video OS — Engine Catalogue &amp; Compatibility</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Video OS</h1>
+      <p class="sub">Engine catalogue, capabilities, compatibility, scene IR and hybrid recipes &middot; local mock mode &middot; no AWS / Neo4j / paid APIs</p>
+    </div>
+    <div class="admin-box">
+      <label for="adminToken">Admin token (optional, local)</label>
+      <input id="adminToken" type="password" placeholder="VIDEO_OS_ADMIN_TOKEN" autocomplete="off" />
+      <span id="health" class="muted">loading…</span>
+    </div>
+  </header>
+
+  <nav id="tabs">
+    <button data-tab="catalogue" class="active">Engine catalogue</button>
+    <button data-tab="capabilities">Capability explorer</button>
+    <button data-tab="compatibility">Compatibility matrix</button>
+    <button data-tab="recipes">Hybrid recipes</button>
+    <button data-tab="verification">Verification &amp; licences</button>
+    <button data-tab="benchmarks">Benchmarks</button>
+  </nav>
+
+  <div id="statusKey" class="status-key">
+    <strong>State meanings:</strong>
+    <span class="badge b-documented">documented</span> README/docs reviewed, not executed
+    <span class="badge b-verified">repo verified</span> repository identity checked
+    <span class="badge b-licence">licence verified</span> licence source confirmed
+    <span class="badge b-installed">installed</span> installed locally
+    <span class="badge b-tested">tested</span> implementation/adapter test evidence
+    <span class="badge b-integrated">integrated</span> integration test passed
+    <span class="badge b-none">not tested</span> no test evidence
+  </div>
+
+  <main>
+    <section id="tab-catalogue" class="tab active">
+      <div class="toolbar">
+        <input id="engineSearch" placeholder="Search engines, capabilities, aliases…" />
+        <select id="filterLifecycle"><option value="">All lifecycle states</option></select>
+        <select id="filterType"><option value="">All primary types</option></select>
+        <select id="filterLicence"><option value="">All licences</option></select>
+        <label><input type="checkbox" id="filterDocumented" /> documented</label>
+        <label><input type="checkbox" id="filterVerified" /> repo verified</label>
+        <label><input type="checkbox" id="filterInstalled" /> installed</label>
+        <label><input type="checkbox" id="filterTested" /> tested</label>
+        <label><input type="checkbox" id="filterIntegrated" /> integrated</label>
+        <label><input type="checkbox" id="filterNoMock" /> hide mock engines</label>
+        <button id="applyEngineFilters">Apply</button>
+      </div>
+      <div id="catalogueSummary" class="muted"></div>
+      <div class="table-wrap"><table id="engineTable"></table></div>
+      <div id="engineDetail" class="detail" hidden></div>
+    </section>
+
+    <section id="tab-capabilities" class="tab">
+      <div class="toolbar">
+        <input id="capSearch" placeholder="Search capabilities…" />
+        <select id="capCategory"><option value="">All categories</option></select>
+        <button id="applyCapFilters">Filter</button>
+      </div>
+      <div class="table-wrap"><table id="capTable"></table></div>
+    </section>
+
+    <section id="tab-compatibility" class="tab">
+      <div class="toolbar">
+        <label>Scope
+          <select id="matrixScope">
+            <option value="catalogue">catalogue engines (no mocks)</option>
+            <option value="mock">mock engines only</option>
+            <option value="all">all engines</option>
+          </select>
+        </label>
+        <label><input type="checkbox" id="matrixCommercial" checked /> commercial use context</label>
+        <label><input type="checkbox" id="matrixAlpha" /> require alpha output</label>
+        <button id="loadMatrix">Load matrix</button>
+        <span id="matrixLegend" class="legend"></span>
+      </div>
+      <div id="compatDetail" class="detail" hidden></div>
+      <div class="table-wrap matrix-wrap"><table id="matrixTable" class="matrix"></table></div>
+    </section>
+
+    <section id="tab-recipes" class="tab">
+      <div class="split">
+        <div>
+          <h2>Recipes</h2>
+          <ul id="recipeList" class="list"></ul>
+          <h2>Validate recipe JSON</h2>
+          <textarea id="recipeJson" rows="10" placeholder="Paste a recipe JSON object"></textarea>
+          <button id="validateRecipeBtn">Validate</button>
+          <pre id="recipeValidateOut" class="code"></pre>
+        </div>
+        <div id="recipeDetail"></div>
+      </div>
+    </section>
+
+    <section id="tab-verification" class="tab">
+      <div class="toolbar">
+        <label><input type="checkbox" id="verifyNoMock" checked /> hide mock engines</label>
+        <button id="loadVerification">Refresh</button>
+      </div>
+      <div id="unresolvedBox" class="callout"></div>
+      <div class="table-wrap"><table id="verifyTable"></table></div>
+    </section>
+
+    <section id="tab-benchmarks" class="tab">
+      <div id="benchmarkSummary" class="callout"></div>
+      <div class="table-wrap"><table id="benchmarkTable"></table></div>
+      <div class="callout muted">No benchmark rows for an engine means nothing has been measured yet. Values stay null until measured. Different hardware environments are not directly comparable.</div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast" hidden></div>
+  <script src="/static/app.js"></script>
+</body>
+</html>

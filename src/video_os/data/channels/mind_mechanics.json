@@ -1,0 +1,35 @@
+{
+  "channel_id": "mind_mechanics",
+  "name": "Mind Mechanics",
+  "niche": "Psychology and human behaviour explained with simple characters and clear models",
+  "target_audience": "Adults 20-40 interested in self-understanding and behavioural science",
+  "language": "en",
+  "tone": "calm, insightful, concrete, never patronising",
+  "visual_identity": "Minimal stick-figure interactions, clean diagrams, mathematical boards and quiet watercolor beats for emotional moments",
+  "preferred_styles": ["minimalist", "clean_infographic", "mathematical", "watercolor"],
+  "disallowed_styles": ["glossy_3d"],
+  "style_mix_policy": {
+    "allowed_family_pairs": [
+      ["flat_2d", "diagram"],
+      ["diagram", "painterly"],
+      ["flat_2d", "painterly"]
+    ],
+    "allow_unlisted_mixes": false
+  },
+  "character_references": [],
+  "environment_references": [],
+  "narration_voice_profile": {"provider": "mock_local", "voice_id": "mind_calm", "language": "en", "speed": 0.95, "pitch": -0.02, "style": "calm"},
+  "pronunciation_rules": {},
+  "content_restrictions": ["no diagnosis or treatment claims", "cite studies where claims are made"],
+  "preferred_engines": ["mock_stickman", "mock_html_explainer", "mock_manim", "mock_painterly"],
+  "disallowed_engines": ["mock_what_if_animation", "mock_blender_cinematic", "mock_wan_video"],
+  "approved_engines": ["mock_stickman", "mock_html_explainer", "mock_manim", "mock_painterly"],
+  "default_output": {"resolution": "1280x720", "aspect_ratio": "16:9", "fps": 24, "format": "mp4", "video_codec": "libx264", "audio_codec": "aac", "audio_bitrate": "128k"},
+  "video_duration_target": {"min_seconds": 20, "target_seconds": 40, "max_seconds": 80},
+  "budget_per_video_usd": 3.0,
+  "monthly_budget_usd": 60.0,
+  "auto_approve_within_budget": false,
+  "qa_requirements": {"min_duration_seconds": 5, "min_resolution": "1280x720", "aspect_ratio": "16:9", "expected_fps": 24, "require_audio": true, "audio_sync_tolerance_seconds": 0.6, "allow_black_frames": false, "black_frame_ratio_limit": 0.02, "require_project_files": true, "require_contact_sheet": true},
+  "publishing": {"captions_default": false, "title_template": "{title}", "description_template": "", "tags": ["psychology", "behaviour"], "visibility": "private", "auto_publish": false},
+  "is_template": true
+}

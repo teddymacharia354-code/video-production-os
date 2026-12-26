@@ -1,0 +1,444 @@
+[
+ {
+  "capability_id": "2d_character_animation",
+  "category": "visual_creation",
+  "description": "Animate 2D characters, including stick figures and cartoon rigs.",
+  "verification_requirements": [
+   "Review the repository documentation for an example of this capability before marking it verified for a new engine."
+  ]
+ },
+ {
+  "capability_id": "3d_character_animation",
+  "category": "visual_creation",
+  "description": "Animate rigged or procedural 3D characters.",
+  "verification_requirements": [
+   "Review the repository documentation for an example of this capability before marking it verified for a new engine."
+  ]
+ },
+ {
+  "capability_id": "character_rigging",
+  "category": "visual_creation",
+  "description": "Define skeletons, bones or rigs for reusable characters.",
+  "verification_requirements": [
+   "Review the repository documentation for an example of this capability before marking it verified for a new engine."
+  ]
+ },
+ {
+  "capability_id": "character_expression",
+  "category": "visual_creation",
+  "description": "Change facial expression or emotion on a character.",
+  "verification_requirements": [
+   "Review the repository documentation for an example of this capability before marking it verified for a new engine."
+  ]
+ },
+ {
+  "capability_id": "character_acting",
+  "category": "visual_creation",
+  "description": "Pose and act characters for performance, gesture and timing.",
+  "verification_requirements": [
+   "Review the repository documentation for an example of this capability before marking it verified for a new engine."
+  ]
+ },
+ {
+  "capability_id": "lip_sync",
+  "category": "visual_creation",
+  "description": "Match mouth shapes or facial movement to speech audio.",
+  "verification_requirements": [
+   "Review the repository documentation for an example of this capability before marking it verified for a new engine."
+  ]
+ },
+ {
+  "capability_id": "3d_environment_generation",
+  "category": "visual_creation",
+  "description": "Build or generate 3D sets, worlds or environments.",
+  "verification_requirements": [
+   "Review the repository documentation for an example of this capability before marking it verified for a new engine."
+  ]
+ },
+ {
+  "capability_id": "2d_environment_generation",
+  "category": "visual_creation",
+  "description": "Build or generate 2D backgrounds and layered environments.",
+  "verification_requirements": [
+   "Review the repository documentation for an example of this capability before marking it verified for a new engine."
+  ]
+ },
+ {
+  "capability_id": "painterly_visuals",
+  "category": "visual_creation",
+  "description": "Produce painterly, watercolour or brush-textured artwork.",
+  "verification_requirements": [
+   "Review the repository documentation for an example of this capability before marking it verified for a new engine."
+  ]
+ },
+ {
+  "capability_id": "hand_drawn_visuals",
+  "category": "visual_creation",
+  "description": "Produce hand-drawn, sketch or illustrated-comic visuals.",
+  "verification_requirements": [
+   "Review the repository documentation for an example of this capability before marking it verified for a new engine."
+  ]
+ },
+ {
+  "capability_id": "paper_cut_visuals",
+  "category": "visual_creation",
+  "description": "Produce paper-cut, collage or layered paper-craft visuals.",
+  "verification_requirements": [
+   "Review the repository documentation for an example of this capability before marking it verified for a new engine."
+  ]
+ },
+ {
+  "capability_id": "stickman_animation",
+  "category": "visual_creation",
+  "description": "Animate stick figures for explanation or storytelling.",
+  "verification_requirements": [
+   "Review the repository documentation for an example of this capability before marking it verified for a new engine."
+  ]
+ },
+ {
+  "capability_id": "infographic_generation",
+  "category": "visual_creation",
+  "description": "Create infographic layouts, diagrams or annotated graphics.",
+  "verification_requirements": [
+   "Review the repository documentation for an example of this capability before marking it verified for a new engine."
+  ]
+ },
+ {
+  "capability_id": "scientific_visualization",
+  "category": "visual_creation",
+  "description": "Create mathematical, scientific or technical visualisations (for example Manim).",
+  "verification_requirements": [
+   "Review the repository documentation for an example of this capability before marking it verified for a new engine."
+  ]
+ },
+ {
+  "capability_id": "map_animation",
+  "category": "visual_creation",
+  "description": "Animate maps, geography or globe views.",
+  "verification_requirements": [
+   "Review the repository documentation for an example of this capability before marking it verified for a new engine."
+  ]
+ },
+ {
+  "capability_id": "data_visualization",
+  "category": "visual_creation",
+  "description": "Render charts, plots or data-driven graphics.",
+  "verification_requirements": [
+   "Review the repository documentation for an example of this capability before marking it verified for a new engine."
+  ]
+ },
+ {
+  "capability_id": "kinetic_typography",
+  "category": "visual_creation",
+  "description": "Animate text, captions or typographic emphasis.",
+  "verification_requirements": [
+   "Review the repository documentation for an example of this capability before marking it verified for a new engine."
+  ]
+ },
+ {
+  "capability_id": "music_video_visuals",
+  "category": "visual_creation",
+  "description": "Create visuals synchronised to music or lyrics.",
+  "verification_requirements": [
+   "Review the repository documentation for an example of this capability before marking it verified for a new engine."
+  ]
+ },
+ {
+  "capability_id": "image_animation",
+  "category": "visual_creation",
+  "description": "Animate still images with camera moves, parallax or frame-based motion.",
+  "verification_requirements": [
+   "Review the repository documentation for an example of this capability before marking it verified for a new engine."
+  ]
+ },
+ {
+  "capability_id": "image_sequence_generation",
+  "category": "visual_creation",
+  "description": "Generate ordered frames or still sequences for a scene.",
+  "verification_requirements": [
+   "Review the repository documentation for an example of this capability before marking it verified for a new engine."
+  ]
+ },
+ {
+  "capability_id": "video_generation",
+  "category": "visual_creation",
+  "description": "Generate video clips with an AI video model.",
+  "verification_requirements": [
+   "Review the repository documentation for an example of this capability before marking it verified for a new engine."
+  ]
+ },
+ {
+  "capability_id": "scene_composition",
+  "category": "editing_composition",
+  "description": "Assemble multiple layers or elements into a scene.",
+  "verification_requirements": []
+ },
+ {
+  "capability_id": "multi_layer_compositing",
+  "category": "editing_composition",
+  "description": "Composite several video, image or alpha layers.",
+  "verification_requirements": []
+ },
+ {
+  "capability_id": "camera_zoom",
+  "category": "editing_composition",
+  "description": "Apply digital zoom or push-in/pull-out movement.",
+  "verification_requirements": []
+ },
+ {
+  "capability_id": "camera_pan",
+  "category": "editing_composition",
+  "description": "Apply horizontal or vertical panning movement.",
+  "verification_requirements": []
+ },
+ {
+  "capability_id": "camera_reframing",
+  "category": "editing_composition",
+  "description": "Reframe or crop existing footage or images for emphasis or aspect ratio.",
+  "verification_requirements": []
+ },
+ {
+  "capability_id": "keyframe_animation",
+  "category": "editing_composition",
+  "description": "Animate properties over time with keyframes and easing.",
+  "verification_requirements": []
+ },
+ {
+  "capability_id": "motion_tracking",
+  "category": "editing_composition",
+  "description": "Track motion and attach elements to moving objects.",
+  "verification_requirements": []
+ },
+ {
+  "capability_id": "scene_transitions",
+  "category": "editing_composition",
+  "description": "Join scenes with cuts, fades, wipes or other transitions.",
+  "verification_requirements": []
+ },
+ {
+  "capability_id": "timeline_editing",
+  "category": "editing_composition",
+  "description": "Edit clips on a multi-track timeline.",
+  "verification_requirements": []
+ },
+ {
+  "capability_id": "audio_mixing",
+  "category": "editing_composition",
+  "description": "Mix narration, music and sound effects with levels and ducking.",
+  "verification_requirements": []
+ },
+ {
+  "capability_id": "visual_effects",
+  "category": "editing_composition",
+  "description": "Apply visual effects, shaders or filters.",
+  "verification_requirements": []
+ },
+ {
+  "capability_id": "subtitles",
+  "category": "editing_composition",
+  "description": "Create or burn in captions and subtitles.",
+  "verification_requirements": []
+ },
+ {
+  "capability_id": "rendering",
+  "category": "editing_composition",
+  "description": "Render a composition to frames or video.",
+  "verification_requirements": []
+ },
+ {
+  "capability_id": "encoding",
+  "category": "editing_composition",
+  "description": "Encode a rendered stream into a delivery codec/container such as H.264 MP4.",
+  "verification_requirements": []
+ },
+ {
+  "capability_id": "quality_assurance",
+  "category": "editing_composition",
+  "description": "Run automated checks on the rendered output.",
+  "verification_requirements": []
+ },
+ {
+  "capability_id": "image_input",
+  "category": "input_output",
+  "description": "Accepts still images as input.",
+  "verification_requirements": [
+   "Confirm the format is actually exported or accepted by inspecting the code or running an adapter test."
+  ]
+ },
+ {
+  "capability_id": "video_input",
+  "category": "input_output",
+  "description": "Accepts video files or footage as input.",
+  "verification_requirements": [
+   "Confirm the format is actually exported or accepted by inspecting the code or running an adapter test."
+  ]
+ },
+ {
+  "capability_id": "audio_input",
+  "category": "input_output",
+  "description": "Accepts audio input such as narration, music or a song.",
+  "verification_requirements": [
+   "Confirm the format is actually exported or accepted by inspecting the code or running an adapter test."
+  ]
+ },
+ {
+  "capability_id": "script_input",
+  "category": "input_output",
+  "description": "Accepts a script, narration or topic text as input.",
+  "verification_requirements": [
+   "Confirm the format is actually exported or accepted by inspecting the code or running an adapter test."
+  ]
+ },
+ {
+  "capability_id": "storyboard_input",
+  "category": "input_output",
+  "description": "Accepts a structured storyboard as input.",
+  "verification_requirements": [
+   "Confirm the format is actually exported or accepted by inspecting the code or running an adapter test."
+  ]
+ },
+ {
+  "capability_id": "reference_image_input",
+  "category": "input_output",
+  "description": "Accepts character, environment or style reference images.",
+  "verification_requirements": [
+   "Confirm the format is actually exported or accepted by inspecting the code or running an adapter test."
+  ]
+ },
+ {
+  "capability_id": "html_output",
+  "category": "input_output",
+  "description": "Can emit HTML scenes or pages.",
+  "verification_requirements": [
+   "Confirm the format is actually exported or accepted by inspecting the code or running an adapter test."
+  ]
+ },
+ {
+  "capability_id": "svg_output",
+  "category": "input_output",
+  "description": "Can emit SVG assets or scenes.",
+  "verification_requirements": [
+   "Confirm the format is actually exported or accepted by inspecting the code or running an adapter test."
+  ]
+ },
+ {
+  "capability_id": "canvas_output",
+  "category": "input_output",
+  "description": "Can emit HTML Canvas 2D scenes or code.",
+  "verification_requirements": [
+   "Confirm the format is actually exported or accepted by inspecting the code or running an adapter test."
+  ]
+ },
+ {
+  "capability_id": "webgl_output",
+  "category": "input_output",
+  "description": "Can emit WebGL scenes.",
+  "verification_requirements": [
+   "Confirm the format is actually exported or accepted by inspecting the code or running an adapter test."
+  ]
+ },
+ {
+  "capability_id": "threejs_output",
+  "category": "input_output",
+  "description": "Can emit Three.js scene code.",
+  "verification_requirements": [
+   "Confirm the format is actually exported or accepted by inspecting the code or running an adapter test."
+  ]
+ },
+ {
+  "capability_id": "blender_project_output",
+  "category": "input_output",
+  "description": "Can emit a Blender project or Blender scene script.",
+  "verification_requirements": [
+   "Confirm the format is actually exported or accepted by inspecting the code or running an adapter test."
+  ]
+ },
+ {
+  "capability_id": "png_output",
+  "category": "input_output",
+  "description": "Can emit PNG images.",
+  "verification_requirements": [
+   "Confirm the format is actually exported or accepted by inspecting the code or running an adapter test."
+  ]
+ },
+ {
+  "capability_id": "jpeg_output",
+  "category": "input_output",
+  "description": "Can emit JPEG images.",
+  "verification_requirements": [
+   "Confirm the format is actually exported or accepted by inspecting the code or running an adapter test."
+  ]
+ },
+ {
+  "capability_id": "webp_output",
+  "category": "input_output",
+  "description": "Can emit WebP images.",
+  "verification_requirements": [
+   "Confirm the format is actually exported or accepted by inspecting the code or running an adapter test."
+  ]
+ },
+ {
+  "capability_id": "transparent_video_output",
+  "category": "input_output",
+  "description": "Can emit video with an alpha channel.",
+  "verification_requirements": [
+   "Confirm the format is actually exported or accepted by inspecting the code or running an adapter test."
+  ]
+ },
+ {
+  "capability_id": "image_sequence_output",
+  "category": "input_output",
+  "description": "Can emit an ordered image or frame sequence.",
+  "verification_requirements": [
+   "Confirm the format is actually exported or accepted by inspecting the code or running an adapter test."
+  ]
+ },
+ {
+  "capability_id": "mp4_output",
+  "category": "input_output",
+  "description": "Can emit MP4 video.",
+  "verification_requirements": [
+   "Confirm the format is actually exported or accepted by inspecting the code or running an adapter test."
+  ]
+ },
+ {
+  "capability_id": "webm_output",
+  "category": "input_output",
+  "description": "Can emit WebM video.",
+  "verification_requirements": [
+   "Confirm the format is actually exported or accepted by inspecting the code or running an adapter test."
+  ]
+ },
+ {
+  "capability_id": "wav_output",
+  "category": "input_output",
+  "description": "Can emit WAV audio.",
+  "verification_requirements": [
+   "Confirm the format is actually exported or accepted by inspecting the code or running an adapter test."
+  ]
+ },
+ {
+  "capability_id": "mp3_output",
+  "category": "input_output",
+  "description": "Can emit MP3 audio.",
+  "verification_requirements": [
+   "Confirm the format is actually exported or accepted by inspecting the code or running an adapter test."
+  ]
+ },
+ {
+  "capability_id": "project_file_output",
+  "category": "custom",
+  "description": "Can emit an editable project file (for example FCPXML, timeline JSON or editor project data).",
+  "verification_requirements": [
+   "Confirm the exported project file format and whether it opens in the target editor."
+  ]
+ },
+ {
+  "capability_id": "script_output",
+  "category": "custom",
+  "description": "Can generate or export a script or narration text as an output artefact.",
+  "verification_requirements": [
+   "Confirm the script output format and whether it is produced automatically."
+  ]
+ }
+]
