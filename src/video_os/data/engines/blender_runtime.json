@@ -1,0 +1,21 @@
+{
+  "engine_id": "blender-runtime",
+  "name": "Blender Cycles runtime",
+  "description": "Blender 4.5.3 headless Cycles stage for approved 3D scene data on the temporary CPU worker.",
+  "repository": {"url": "https://github.com/blender/blender", "exists": true,
+                 "commit": "67807e1800cc48cc7bff3c793525e1179a4d64ca"},
+  "classification": {"primary_type": "3d_scene_engine"},
+  "lifecycle_status": "evidence_verified",
+  "evidence": {"repository_verified": true, "documentation_reviewed": true, "licence_verified": true,
+                "evidence_level": "licence_confirmed",
+                "sources": [{"type": "documentation", "url": "https://www.blender.org/about/license/"}]},
+  "capabilities": ["3d_environment_generation", "keyframe_animation", "rendering", "mp4_output"],
+  "inputs": ["storyboard"], "outputs": ["mp4"],
+  "hardware": {"ram_gb_min": 1.2, "gpu_required": false},
+  "dependencies": ["Blender 4.5.3 CPython 3.11 wheel", "FFmpeg", "Internet access to the pinned PyPI wheel"],
+  "licensing": {"repository_license": "GPL-3.0", "commercial_use": "allowed",
+                 "licence_source": "https://www.blender.org/about/license/",
+                 "licence_verified_at": "2026-12-27T00:00:00Z"},
+  "integration": {"adapter_status": "ready", "adapter_id": "blender-cycles-orbit-v1",
+                 "limitations": ["Structured orbital scene only, verified separately from Blender Story Video skill."]}
+}

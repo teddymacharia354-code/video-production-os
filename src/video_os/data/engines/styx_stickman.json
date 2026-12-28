@@ -1,0 +1,62 @@
+{
+  "engine_id": "styx-3d-stickman",
+  "name": "3D Stickman Animation Engine",
+  "description": "Styx 3D native character subsystem with a bounded application-owned scene.",
+  "repository": {
+    "url": "https://github.com/12valor/3d-stickman-animation-engine",
+    "exists": true,
+    "commit": "24ada8f9cbd23d0c3882da3f1ccc1987e8cecfbc"
+  },
+  "classification": {
+    "primary_type": "character_animation"
+  },
+  "lifecycle_status": "evidence_verified",
+  "evidence": {
+    "repository_verified": true,
+    "documentation_reviewed": true,
+    "licence_verified": true,
+    "evidence_level": "licence_confirmed",
+    "sources": [
+      {
+        "type": "manual",
+        "note": "MIT notice in the upstream 3D engine and character skill. Demo footage and third-party scene props are excluded."
+      }
+    ]
+  },
+  "capabilities": [
+    "3d_character_animation",
+    "character_acting",
+    "keyframe_animation",
+    "rendering",
+    "mp4_output"
+  ],
+  "inputs": [
+    "storyboard"
+  ],
+  "outputs": [
+    "mp4"
+  ],
+  "dependencies": [
+    "Pinned Styx native runtime",
+    "Three.js",
+    "Chromium SwiftShader",
+    "FFmpeg"
+  ],
+  "hardware": {
+    "ram_gb_min": 1,
+    "gpu_required": false
+  },
+  "licensing": {
+    "repository_license": "MIT",
+    "commercial_use": "allowed",
+    "licence_source": "https://github.com/12valor/3d-stickman-animation-engine/blob/24ada8f9cbd23d0c3882da3f1ccc1987e8cecfbc/.claude/skills/claude-3d-animated-shorts/LICENSE",
+    "licence_verified_at": "2026-12-27T16:52:00Z"
+  },
+  "integration": {
+    "adapter_status": "ready",
+    "adapter_id": "styx-actor-stage-v1",
+    "limitations": [
+      "Bounded original scene and actor motion. Third-party models, example footage, full upstream workflow and lip synchronization are outside the binding."
+    ]
+  }
+}

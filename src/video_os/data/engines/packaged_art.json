@@ -1,0 +1,25 @@
+{
+  "engine_id": "packaged-pillow-art",
+  "name": "Pillow scene artwork renderer",
+  "description": "Renders original, structured scene cards, explanatory diagrams and geometric 3D wireframe plates for the Video OS timeline.",
+  "repository": {"url": "https://github.com/python-pillow/Pillow", "documentation_url": "https://pillow.readthedocs.io/", "exists": true},
+  "classification": {"primary_type": "composition_engine"},
+  "lifecycle_status": "integrated",
+  "evidence": {
+    "repository_verified": true,
+    "documentation_reviewed": true,
+    "licence_verified": true,
+    "implementation_tested": true,
+    "integration_tested": true,
+    "evidence_level": "integration_tested",
+    "sources": [{"type": "test_run", "note": "Video OS approval-bound PNG generation, artifact handoff to FFmpeg and export QA integration test."}]
+  },
+  "inputs": ["storyboard"], "outputs": ["png"],
+  "capabilities": ["infographic_generation", "scientific_visualization", "scene_composition", "png_output"],
+  "dependencies": ["Pillow"],
+  "hardware": {"ram_gb_min": 0.2, "gpu_required": false},
+  "licensing": {"repository_license": "Other", "commercial_use": "allowed", "licence_source": "Pillow HPND licence", "licence_verified_at": "2026-12-26T00:00:00Z"},
+  "integration": {"adapter_status": "installed", "adapter_id": "packaged-pillow-art-v1",
+                  "limitations": ["Static geometry plates and labels. Character motion is a separate capability."]},
+  "installed": true, "available_for_selection": true, "production_approved": true
+}

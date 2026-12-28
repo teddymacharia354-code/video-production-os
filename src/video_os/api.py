@@ -2,9 +2,12 @@
 
 from __future__ import annotations
 
-import secrets
 from pathlib import Path
 from typing import Any, Optional
+
+import asyncio
+from contextlib import asynccontextmanager
+import logging
 
 from fastapi import Depends, FastAPI, Header, HTTPException, Query, Request
 from fastapi.responses import FileResponse, JSONResponse
@@ -13,7 +16,9 @@ from pydantic import ValidationError
 
 from video_os.config import Settings
 from video_os.container import Container
+from video_os.workspace_api import authenticated, errors, protect, router
 from video_os.core.compatibility import CompatibilityContext
+from video_os.core.graph import GraphNotConfiguredError
 from video_os.core.manifest import (
     AdapterStatus,
     CommercialUse,
@@ -61,15 +66,49 @@ def _engine_summary(e: EngineManifest) -> dict[str, Any]:
 
 def create_app(settings: Optional[Settings] = None, container: Optional[Container] = None) -> FastAPI:
     c = container or Container(settings)
+
+    async def project_completed_work(stop):
+        last = None
+        while not stop.is_set():
+            try:
+                await asyncio.wait_for(stop.wait(), timeout=60)
+                return
+            except TimeoutError:
+                pass
+            try:
+                revision = await asyncio.to_thread(c.graph.projection_revision)
+                if revision != last:
+                    await asyncio.to_thread(c.graph.sync_live)
+                    last = revision
+            except GraphNotConfiguredError:
+                logging.getLogger(__name__).warning("The production projection will retry when Aura is reachable.")
+            except Exception as error:
+                logging.getLogger(__name__).warning("Production projection retry after %s", type(error).__name__)
+
+    @asynccontextmanager
+    async def lifespan(_app):
+        stop = asyncio.Event()
+        projection = asyncio.create_task(project_completed_work(stop)) if c.graph.aura else None
+        try:
+            yield
+        finally:
+            if projection:
+                stop.set()
+                await projection
+                c.graph.aura.close()
+
     app = FastAPI(
-        title="Video OS — Engine Catalogue & Compatibility",
+        lifespan=lifespan,
+        title="Video Production OS",
         version="0.2.0",
         description=(
-            "Local/mock engine catalogue, capability taxonomy, evidence tracking, directional "
-            "compatibility, scene IR and hybrid recipe validation. No AWS, Neo4j or paid API is used."
+            "Channel research, media archive, production planning, production queue and engine registry."
         ),
     )
     app.state.container = c
+    protect(app, c.settings)
+    errors(app)
+    app.include_router(router(c))
 
     dashboard_dir = Path(__file__).resolve().parent / "dashboard"
     if dashboard_dir.exists():
@@ -81,7 +120,7 @@ def create_app(settings: Optional[Settings] = None, container: Optional[Containe
     ) -> str:
         token = request.app.state.container.settings.admin_token
         if token:
-            if not x_admin_token or not secrets.compare_digest(x_admin_token, str(token)):
+            if not authenticated(request, str(token)):
                 raise HTTPException(status_code=401, detail="missing or invalid X-Admin-Token")
             return "admin"
         return "local"
@@ -101,17 +140,21 @@ def create_app(settings: Optional[Settings] = None, container: Optional[Containe
     # ------------------------------------------------------------------ meta
     @app.get("/", include_in_schema=False)
     def dashboard():
-        index = dashboard_dir / "index.html"
+        index = dashboard_dir / "workspace.html"
         if not index.exists():
             return JSONResponse({"message": "dashboard not built"}, status_code=404)
         return FileResponse(index)
+
+    @app.get("/catalogue", include_in_schema=False)
+    def catalogue_dashboard():
+        return FileResponse(dashboard_dir / "index.html")
 
     @app.get("/api/health")
     def health():
         cc: Container = app.state.container
         return {
             "status": "ok",
-            "mode": "local-mock",
+            "mode": "secure" if cc.settings.secure_deployment else "local-mock",
             "counts": {
                 "engines": len(cc.registry.list()),
                 "catalogue_engines": len([e for e in cc.registry.list() if not e.engine_id.startswith("mock_")]),
@@ -120,8 +163,8 @@ def create_app(settings: Optional[Settings] = None, container: Optional[Containe
                 "recipes": len(cc.recipes.all()),
             },
             "external_services": {
-                "aws": "not used",
-                "neo4j": "not connected (mock graph only)",
+                "archive": "s3" if cc.settings.s3_mode == "aws" else "local",
+                "neo4j": "connected" if cc.graph.status()["connected_to_neo4j"] else "not connected (local projection)",
                 "paid_apis": "not used",
             },
         }
@@ -465,6 +508,26 @@ def create_app(settings: Optional[Settings] = None, container: Optional[Containe
     @app.get("/api/graph/export")
     def graph_export():
         return app.state.container.graph.export()
+
+    @app.post("/api/graph/aura/sync")
+    def graph_aura_sync(actor: str = Depends(require_admin)):
+        return c.graph.sync_live()
+
+    @app.get("/api/graph/aura/engines/{engine_id}")
+    def graph_engine_context(engine_id: str):
+        _get(engine_id)
+        if not c.graph.aura:
+            raise HTTPException(503, "Aura is not configured.")
+        return c.graph.aura.engine_context(engine_id)
+
+    @app.get("/api/catalogue/inventory")
+    def catalogue_inventory():
+        from video_os.core.inventory import inventory_report
+
+        binding = {"packaged-ffmpeg"}
+        if getattr(c.production, "hybrid", None):
+            binding.update(c.production.hybrid.bindings)
+        return inventory_report(c.registry, c.settings, binding)
 
     @app.get("/api/catalogue/export")
     def catalogue_export():

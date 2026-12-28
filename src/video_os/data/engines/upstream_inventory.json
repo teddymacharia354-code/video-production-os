@@ -1,0 +1,951 @@
+{
+  "book-video-production-skill": {
+    "branch": "main",
+    "commit": "c36b50827676096021103d95c5323a91937b7620",
+    "dependencies": [
+      "codex skill",
+      "hyperframes/remotion",
+      "python",
+      "ffmpeg",
+      "TTS (Chinese voiceover)"
+    ],
+    "id": "book-video-production-skill",
+    "license_paths": [
+      "LICENSE"
+    ],
+    "name": "Book Video Production Skill",
+    "recorded_license": "MIT",
+    "skill_paths": [
+      "SKILL.md"
+    ],
+    "status": "cloned",
+    "url": "https://github.com/yuwenbin121/book-video-production-skill"
+  },
+  "cartoon-shorts-kit": {
+    "branch": "main",
+    "commit": "168c53569d7c27954de164ecb1cb3d7e1672560f",
+    "dependencies": [
+      "node>=18",
+      "remotion",
+      "three.js",
+      "ffmpeg",
+      "python>=3.10 (audio/checker)"
+    ],
+    "id": "cartoon-shorts-kit",
+    "license_paths": [
+      "LICENSE"
+    ],
+    "name": "Cartoon Shorts Kit",
+    "recorded_license": "MIT",
+    "skill_paths": [
+      "SKILL.md"
+    ],
+    "status": "cloned",
+    "url": "https://github.com/WinkLore/cartoon-shorts-kit"
+  },
+  "claude-3d-animated-shorts": {
+    "branch": "main",
+    "commit": "f5b4c4aebfc5eeb7acc51fac1f29bfef10389ff5",
+    "dependencies": [
+      "node",
+      "three.js",
+      "ffmpeg",
+      "ElevenLabs API (voice/timings)"
+    ],
+    "id": "claude-3d-animated-shorts",
+    "license_paths": [
+      "LICENSE"
+    ],
+    "name": "Claude 3D Animated Shorts",
+    "recorded_license": "MIT",
+    "skill_paths": [
+      "SKILL.md"
+    ],
+    "status": "cloned",
+    "url": "https://github.com/thuann-vn/claude-3d-animated-shorts"
+  },
+  "claude-animated-shorts-mromidev": {
+    "branch": "main",
+    "commit": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+    "id": "claude-animated-shorts-mromidev",
+    "license_paths": [
+      "LICENSE"
+    ],
+    "name": "Claude Animated Shorts (mromidev)",
+    "recorded_license": null,
+    "skill_paths": [
+      "SKILL.md"
+    ],
+    "status": "cloned",
+    "url": "https://github.com/mromidev/claude-animated-shorts"
+  },
+  "claude-animation-base": {
+    "branch": "main",
+    "commit": "0ac8bf2b31942376cb6b8c4074715595d512acd2",
+    "dependencies": [
+      "node",
+      "google-chrome",
+      "p5.js",
+      "p5.brush",
+      "ffmpeg"
+    ],
+    "id": "claude-animation-base",
+    "license_paths": [
+      "LICENSE"
+    ],
+    "name": "Claude Animation Base",
+    "recorded_license": "MIT",
+    "skill_paths": [],
+    "status": "cloned",
+    "url": "https://github.com/JohnHeibel/ClaudeAnimationBase"
+  },
+  "create-blender-story-video": {
+    "branch": "main",
+    "commit": "f0500e881671d8863f21c59568238f390b752f12",
+    "dependencies": [
+      "python",
+      "blender",
+      "davinci-resolve (editing)",
+      "ffmpeg"
+    ],
+    "id": "create-blender-story-video",
+    "license_paths": [
+      "LICENSE"
+    ],
+    "name": "Create Blender Story Video",
+    "recorded_license": "MIT",
+    "skill_paths": [
+      "skills/create-blender-story-video/SKILL.md"
+    ],
+    "status": "cloned",
+    "url": "https://github.com/yoruuuchan/create-blender-story-video"
+  },
+  "explainer-video": {
+    "branch": "main",
+    "commit": "59c67820c7d50dedc981f2fb9fe688d1c129d707",
+    "dependencies": [
+      "node",
+      "three.js",
+      "canvas",
+      "ffmpeg",
+      "optional TTS backends (edge-tts, ElevenLabs)"
+    ],
+    "id": "explainer-video",
+    "license_paths": [
+      "LICENSE",
+      "docs/vendor/jsm/libs/draco/LICENSE"
+    ],
+    "name": "Explainer Video",
+    "recorded_license": "MIT",
+    "skill_paths": [
+      "skills/explainer-video/SKILL.md"
+    ],
+    "status": "cloned",
+    "url": "https://github.com/doorlessai/explainer-video"
+  },
+  "faceless-shorts-creator": {
+    "branch": "main",
+    "commit": "773054bebbe460de0f31dcfda5315970b1c8b4f2",
+    "dependencies": [
+      "node",
+      "remotion",
+      "ffmpeg",
+      "ElevenLabs API",
+      "optional AI video models (Seedance/Kling/Veo bake-off records)"
+    ],
+    "id": "faceless-shorts-creator",
+    "license_paths": [
+      "LICENSE"
+    ],
+    "name": "Faceless Shorts Creator",
+    "recorded_license": "MIT",
+    "skill_paths": [
+      ".claude/skills/make-ai-short/SKILL.md",
+      ".claude/skills/make-short/SKILL.md",
+      ".claude/skills/make-vox/SKILL.md",
+      ".claude/skills/suggest-sfx/SKILL.md",
+      ".claude/skills/vidtsx-2d-generator/SKILL.md"
+    ],
+    "status": "cloned",
+    "url": "https://github.com/hassancs91/claude-faceless-shorts-creator"
+  },
+  "firered-openstoryline": {
+    "branch": "main",
+    "commit": "c9e945215586f45c12a61c1951ee9a8e9c43a027",
+    "dependencies": [
+      "python>=3.11",
+      "node (web UI)",
+      "ffmpeg",
+      "LLM API keys (for script/media planning)"
+    ],
+    "id": "firered-openstoryline",
+    "license_paths": [
+      "LICENSE"
+    ],
+    "name": "FireRed OpenStoryline",
+    "recorded_license": "Apache-2.0",
+    "skill_paths": [
+      ".claude/skills/openstoryline-install/SKILL.md",
+      ".claude/skills/openstoryline-use/SKILL.md",
+      ".storyline/skills/ai_transition_editing_skill/SKILL.md",
+      ".storyline/skills/create_profile_style_skill/SKILL.md",
+      ".storyline/skills/default_editing_workflow_skill/SKILL.md",
+      ".storyline/skills/speech_rough_cut_skill/SKILL.md",
+      ".storyline/skills/subtitle_imitation_skill/SKILL.md"
+    ],
+    "status": "cloned",
+    "url": "https://github.com/FireRedTeam/FireRed-OpenStoryline"
+  },
+  "huashu-art-motion": {
+    "branch": "main",
+    "commit": "c781d1ab5357ff3e9031151f000c1cf9099262e1",
+    "dependencies": [
+      "node",
+      "browser (headless)",
+      "ffmpeg"
+    ],
+    "id": "huashu-art-motion",
+    "license_paths": [
+      "LICENSE"
+    ],
+    "name": "Huashu Art Motion",
+    "recorded_license": "MIT",
+    "skill_paths": [
+      "SKILL.md"
+    ],
+    "status": "cloned",
+    "url": "https://github.com/alchaincyf/huashu-art-motion"
+  },
+  "hyperframes": {
+    "branch": "main",
+    "commit": "1dc1ea76bfaaf42eb53c05edb107c184f44615e9",
+    "dependencies": [
+      "node>=22.19",
+      "npm package hyperframes"
+    ],
+    "id": "hyperframes",
+    "license_paths": [
+      "LICENSE"
+    ],
+    "name": "HyperFrames",
+    "recorded_license": "Apache-2.0",
+    "skill_paths": [
+      ".agents/skills/captions-overlay/SKILL.md",
+      ".agents/skills/changelog-video/SKILL.md",
+      ".agents/skills/cut-the-curve/SKILL.md",
+      ".agents/skills/motion-doctrine/SKILL.md",
+      ".agents/skills/oversized-cursor/SKILL.md",
+      ".agents/skills/seam-craft/SKILL.md",
+      ".claude/skills/captions-overlay/SKILL.md",
+      ".claude/skills/changelog-video/SKILL.md",
+      ".claude/skills/cut-the-curve/SKILL.md",
+      ".claude/skills/motion-doctrine/SKILL.md",
+      ".claude/skills/oversized-cursor/SKILL.md",
+      ".claude/skills/seam-craft/SKILL.md",
+      "registry/blocks/canopy-part-title/SKILL.md",
+      "registry/blocks/code-slice-hero/SKILL.md",
+      "registry/blocks/cuboid-carousel/SKILL.md",
+      "registry/blocks/frost-sequence-camera-orbit/SKILL.md",
+      "registry/blocks/glass-shard-title/SKILL.md",
+      "registry/blocks/orbit-card/SKILL.md",
+      "registry/blocks/wireframe-portal-title/SKILL.md",
+      "scripts/fixtures/registry-pinned-command/SKILL.md",
+      "skills/community/agent-wrapped/SKILL.md",
+      "skills/figma/SKILL.md",
+      "skills/hyperframes-cli/SKILL.md",
+      "skills/hyperframes-registry/SKILL.md",
+      "skills/hyperframes/SKILL.md",
+      "skills/media-use/SKILL.md",
+      "skills/remotion-to-hyperframes/SKILL.md",
+      "skills/reverse-any-video/SKILL.md",
+      "skills/slideshow/SKILL.md",
+      "skills/style-sampling/SKILL.md"
+    ],
+    "status": "cloned",
+    "url": "https://github.com/heygen-com/hyperframes"
+  },
+  "jeffs-math-explainer-videos": {
+    "branch": "main",
+    "commit": "c77c0870b2c2186e3086fe755e17f06b8a938043",
+    "id": "jeffs-math-explainer-videos",
+    "license_paths": [
+      "LICENSE",
+      "docs/video-program/third-wave-20261024/opus-replacements-20261104/fmd-render-readiness01/raster-quality03/production-repair17/mini-max-source506/engine/LICENSE",
+      "docs/video-program/third-wave-20261024/opus-replacements-20261104/fmd-render-readiness01/raster-quality03/production-repair17/mini-max-source506/engine/dist/licenses/LICENSE",
+      "docs/video-program/third-wave-20261024/opus-replacements-20261104/fmd-render-readiness01/raster-quality03/production-repair17/mini-source492/engine/LICENSE",
+      "docs/video-program/third-wave-20261024/opus-replacements-20261104/fmd-render-readiness01/raster-quality03/production-repair17/mini-source492/engine/dist/licenses/LICENSE",
+      "docs/video-program/third-wave-20261024/opus-replacements-20261104/fmd-render-readiness01/raster-quality03/production-repair17/root-boundary552-source/engine/LICENSE",
+      "docs/video-program/third-wave-20261024/opus-replacements-20261104/fmd-render-readiness01/raster-quality03/production-repair17/root-boundary552-source/engine/dist/licenses/LICENSE",
+      "docs/video-program/third-wave-20261024/opus-replacements-20261104/fmd-render-readiness01/raster-quality03/production-repair17/root-boundary760-source/engine/LICENSE",
+      "docs/video-program/third-wave-20261024/opus-replacements-20261104/fmd-render-readiness01/raster-quality03/production-repair17/root-boundary760-source/engine/dist/licenses/LICENSE"
+    ],
+    "name": "Jeff’s Math Explainer Videos",
+    "recorded_license": null,
+    "skill_paths": [],
+    "status": "cloned",
+    "url": "https://github.com/Dicklesworthstone/jeffs_math_explainer_videos"
+  },
+  "lumreels": {
+    "branch": "main",
+    "commit": "49ac3bd2c727b4bb687155f7fb7aa62d2a8656a3",
+    "dependencies": [
+      "node>=22",
+      "ffmpeg",
+      "kokoro (local TTS)",
+      "vieneu (local TTS)",
+      "edge-tts (optional)"
+    ],
+    "id": "lumreels",
+    "license_paths": [
+      "LICENSE",
+      "edit/askeditor/LICENSE",
+      "packages/lumreels-mcp/LICENSE"
+    ],
+    "name": "LumReels",
+    "recorded_license": "MIT",
+    "skill_paths": [
+      "skills/make-video/SKILL.md"
+    ],
+    "status": "cloned",
+    "url": "https://github.com/lumtekvn/lumreels"
+  },
+  "manim-runtime": {
+    "branch": "main",
+    "commit": "7c11535be64c452971bb05706e64eaa3f23dde8f",
+    "dependencies": [
+      "Cairo",
+      "Pango",
+      "FFmpeg",
+      "Python"
+    ],
+    "id": "manim-runtime",
+    "name": "Manim Community Edition",
+    "recorded_license": "MIT",
+    "skill_paths": [],
+    "status": "cloned",
+    "url": "https://github.com/ManimCommunity/manim"
+  },
+  "manim-skill": {
+    "branch": "main",
+    "commit": "f8479fa475aace157f12a161519e4bb497a35fbf",
+    "dependencies": [
+      "python",
+      "manim (Manim Community Edition 0.22)",
+      "ffmpeg",
+      "latex (for MathTex)"
+    ],
+    "id": "manim-skill",
+    "license_paths": [
+      "LICENSE"
+    ],
+    "name": "Manim Skill",
+    "recorded_license": "MIT",
+    "skill_paths": [
+      "SKILL.md"
+    ],
+    "status": "cloned",
+    "url": "https://github.com/awesome-skills/manim-skill"
+  },
+  "manim-skill-yusuke": {
+    "branch": "main",
+    "commit": "a0048d9e265499038f34a9aa58ff16d306b5034c",
+    "id": "manim-skill-yusuke",
+    "license_paths": [
+      "LICENSE"
+    ],
+    "name": "Yusuke710 Manim Skill",
+    "recorded_license": null,
+    "skill_paths": [
+      "skills/manim-skill/SKILL.md"
+    ],
+    "status": "cloned",
+    "url": "https://github.com/Yusuke710/manim-skill"
+  },
+  "map-shorts": {
+    "branch": "main",
+    "commit": "c5dcc905debbd7722a77a8212357aedde920fe6f",
+    "dependencies": [
+      "python",
+      "cairo",
+      "ffmpeg"
+    ],
+    "id": "map-shorts",
+    "license_paths": [
+      "LICENSE"
+    ],
+    "name": "Map Shorts",
+    "recorded_license": "MIT",
+    "skill_paths": [
+      "SKILL.md"
+    ],
+    "status": "cloned",
+    "url": "https://github.com/ozguryrr-design/map-shorts"
+  },
+  "matplotlib-animation": {
+    "branch": "v3.10.8",
+    "commit": "1392cbe3c79cdb93f9282747841d648770f60249",
+    "dependencies": [
+      "matplotlib 3.10.8",
+      "NumPy",
+      "FFmpeg"
+    ],
+    "id": "matplotlib-animation",
+    "name": "Matplotlib animation",
+    "recorded_license": "PSF-based Matplotlib License",
+    "skill_paths": [],
+    "status": "cloned",
+    "url": "https://github.com/matplotlib/matplotlib"
+  },
+  "openchatcut": {
+    "branch": "main",
+    "commit": "f6d9c37ca38fa67deba78238c4cf7533a8e7e902",
+    "dependencies": [
+      "node",
+      "remotion",
+      "ffmpeg",
+      "browser"
+    ],
+    "id": "openchatcut",
+    "license_paths": [
+      "LICENSE"
+    ],
+    "name": "OpenChatCut",
+    "recorded_license": "AGPL-3.0",
+    "skill_paths": [
+      "src/agent/skills/asset-import/SKILL.md",
+      "src/agent/skills/create-motion-graphics/SKILL.md",
+      "src/agent/skills/export/SKILL.md",
+      "src/agent/skills/image-gen/SKILL.md",
+      "src/agent/skills/known-errors/SKILL.md",
+      "src/agent/skills/music/SKILL.md",
+      "src/agent/skills/openchatcut-plugin-basics/SKILL.md",
+      "src/agent/skills/product-help/SKILL.md",
+      "src/agent/skills/shader-gen/SKILL.md",
+      "src/agent/skills/talking-head-guide/SKILL.md",
+      "src/agent/skills/transcription/SKILL.md",
+      "src/agent/skills/verification/SKILL.md",
+      "src/agent/skills/video-gen/SKILL.md",
+      "src/agent/skills/voice/SKILL.md",
+      "src/agent/skills/widget-forms/SKILL.md"
+    ],
+    "status": "cloned",
+    "url": "https://github.com/Kimsoo0119/openchatcut"
+  },
+  "openmontage": {
+    "branch": "main",
+    "commit": "cdf36a075870201b164c1d865c00dbf7243c9ac0",
+    "dependencies": [
+      "python",
+      "node",
+      "remotion",
+      "manim",
+      "ffmpeg",
+      "LLM API keys",
+      "TTS providers (ElevenLabs)"
+    ],
+    "id": "openmontage",
+    "license_paths": [
+      ".agents/skills/manimce-best-practices/LICENSE.txt",
+      ".agents/skills/manimgl-best-practices/LICENSE.txt",
+      ".claude/skills/manimce-best-practices/LICENSE.txt",
+      ".claude/skills/manimgl-best-practices/LICENSE.txt",
+      "LICENSE"
+    ],
+    "name": "OpenMontage",
+    "recorded_license": "AGPL-3.0",
+    "skill_paths": [
+      ".agents/skills/3d-asset-generation/SKILL.md",
+      ".agents/skills/acestep/SKILL.md",
+      ".agents/skills/agents/SKILL.md",
+      ".agents/skills/ai-video-gen/SKILL.md",
+      ".agents/skills/atlas-cloud/SKILL.md",
+      ".agents/skills/avatar-video/SKILL.md",
+      ".agents/skills/azure-speech-to-text/SKILL.md",
+      ".agents/skills/azure-text-to-speech/SKILL.md",
+      ".agents/skills/beautiful-mermaid/SKILL.md",
+      ".agents/skills/bfl-api/SKILL.md",
+      ".agents/skills/canvas-procedural-animation/SKILL.md",
+      ".agents/skills/character-animation-qa/SKILL.md",
+      ".agents/skills/character-rigging/SKILL.md",
+      ".agents/skills/comfyui/SKILL.md",
+      ".agents/skills/create-video/SKILL.md",
+      ".agents/skills/d3-viz/SKILL.md",
+      ".agents/skills/dashscope/SKILL.md",
+      ".agents/skills/doubao-tts/SKILL.md",
+      ".agents/skills/elevenlabs/SKILL.md",
+      ".agents/skills/faceswap/SKILL.md",
+      ".agents/skills/ffmpeg/SKILL.md",
+      ".agents/skills/fish-audio-tts/SKILL.md",
+      ".agents/skills/flux-best-practices/SKILL.md",
+      ".agents/skills/framer-motion/SKILL.md",
+      ".agents/skills/gemini-omni/SKILL.md",
+      ".agents/skills/grok-media/SKILL.md",
+      ".agents/skills/gsap-core/SKILL.md",
+      ".agents/skills/gsap-frameworks/SKILL.md",
+      ".agents/skills/gsap-performance/SKILL.md",
+      ".agents/skills/gsap-plugins/SKILL.md",
+      ".agents/skills/gsap-react/SKILL.md",
+      ".agents/skills/gsap-scrolltrigger/SKILL.md",
+      ".agents/skills/gsap-timeline/SKILL.md",
+      ".agents/skills/gsap-utils/SKILL.md",
+      ".agents/skills/heygen/SKILL.md",
+      ".agents/skills/hyperframes-animation/SKILL.md",
+      ".agents/skills/hyperframes-cli/SKILL.md",
+      ".agents/skills/hyperframes-core/SKILL.md",
+      ".agents/skills/hyperframes-creative/SKILL.md",
+      ".agents/skills/hyperframes-media/SKILL.md",
+      ".agents/skills/hyperframes-registry/SKILL.md",
+      ".agents/skills/hyperframes/SKILL.md",
+      ".agents/skills/kling-official/SKILL.md",
+      ".agents/skills/lottie-bodymovin/SKILL.md",
+      ".agents/skills/ltx2/SKILL.md",
+      ".agents/skills/lyria/SKILL.md",
+      ".agents/skills/manim-composer/SKILL.md",
+      ".agents/skills/manimce-best-practices/SKILL.md",
+      ".agents/skills/manimgl-best-practices/SKILL.md",
+      ".agents/skills/media-use/SKILL.md",
+      ".agents/skills/minimax-h3/SKILL.md",
+      ".agents/skills/motion-graphics/SKILL.md",
+      ".agents/skills/music-to-video/SKILL.md",
+      ".agents/skills/music/SKILL.md",
+      ".agents/skills/pika-h3-flex/SKILL.md",
+      ".agents/skills/playwright-recording/SKILL.md",
+      ".agents/skills/pose-library-design/SKILL.md",
+      ".agents/skills/provider-model-refresh/SKILL.md",
+      ".agents/skills/provider-refresh-oct23/SKILL.md",
+      ".agents/skills/remotion-best-practices/SKILL.md",
+      ".agents/skills/remotion-to-hyperframes/SKILL.md",
+      ".agents/skills/remotion/SKILL.md",
+      ".agents/skills/seedance-2-0/SKILL.md",
+      ".agents/skills/seedance-2-5/SKILL.md",
+      ".agents/skills/setup-api-key/SKILL.md",
+      ".agents/skills/sound-effects/SKILL.md",
+      ".agents/skills/speech-to-text/SKILL.md",
+      ".agents/skills/svg-character-animation/SKILL.md",
+      ".agents/skills/synthetic-screen-recording/SKILL.md",
+      ".agents/skills/tailwind-design-system/SKILL.md",
+      ".agents/skills/text-to-speech/SKILL.md",
+      ".agents/skills/threejs-animation/SKILL.md",
+      ".agents/skills/threejs-fundamentals/SKILL.md",
+      ".agents/skills/threejs-geometry/SKILL.md",
+      ".agents/skills/threejs-interaction/SKILL.md"
+    ],
+    "status": "cloned",
+    "url": "https://github.com/OpenMontageInc/OpenMontage"
+  },
+  "paint-mv-skills": {
+    "branch": "main",
+    "commit": "ca8f5f75f186d590e687542b106aa73ceff9133c",
+    "dependencies": [
+      "node",
+      "p5.brush",
+      "headless chrome",
+      "ffmpeg",
+      "faster-whisper (optional lyric alignment)"
+    ],
+    "id": "paint-mv-skills",
+    "license_paths": [
+      "LICENSE"
+    ],
+    "name": "Paint MV Skills",
+    "recorded_license": "MIT",
+    "skill_paths": [
+      "skills/paint-mv-animate/SKILL.md",
+      "skills/paint-mv-render/SKILL.md",
+      "skills/paint-mv-storyboard/SKILL.md",
+      "skills/paint-mv/SKILL.md"
+    ],
+    "status": "cloned",
+    "url": "https://github.com/lintsinghua/paint-mv-skills"
+  },
+  "paper-vinyl": {
+    "branch": "main",
+    "commit": "dde15fae2e0020906c1ea0ae70e1de31609d87df",
+    "dependencies": [
+      "Python",
+      "Playwright Chromium",
+      "FFmpeg",
+      "Blender for Blender mode"
+    ],
+    "id": "paper-vinyl",
+    "name": "Paper Vinyl",
+    "recorded_license": "MIT",
+    "skill_paths": [
+      "skills/paper-vinyl/SKILL.md"
+    ],
+    "status": "cloned",
+    "url": "https://github.com/Rain-dust/paper-vinyl"
+  },
+  "pireel": {
+    "branch": "main",
+    "commit": "f5a06e00da77573c52b324864a3742f5ca706aa5",
+    "dependencies": [
+      "node",
+      "pnpm",
+      "ffmpeg (export)",
+      "browser"
+    ],
+    "id": "pireel",
+    "license_paths": [
+      "LICENSE",
+      "packages/studio-engine/LICENSE",
+      "packages/studio-ui/LICENSE",
+      "packages/studio-ui/src/sfx-library-assets/LICENSE.txt",
+      "packages/ui/LICENSE"
+    ],
+    "name": "Pireel",
+    "recorded_license": "AGPL-3.0",
+    "skill_paths": [],
+    "status": "cloned",
+    "url": "https://github.com/pireel/pireel"
+  },
+  "remotion-runtime": {
+    "branch": "v4.0.551",
+    "commit": "987c54d6fab4b8e3c35d1b6702a53fe99297d175",
+    "id": "remotion-runtime",
+    "license_paths": [
+      "LICENSE.md",
+      "packages/agent-plugin/LICENSE",
+      "packages/animation-utils/LICENSE.md",
+      "packages/antigravity-plugin/LICENSE",
+      "packages/cli/vendor/minimist/LICENSE",
+      "packages/compositor-darwin-arm64/LICENSE.md",
+      "packages/compositor-darwin-x64/LICENSE.md",
+      "packages/compositor-linux-arm64-gnu/LICENSE.md",
+      "packages/compositor-linux-arm64-musl/LICENSE.md",
+      "packages/compositor-linux-x64-gnu/LICENSE.md",
+      "packages/compositor-linux-x64-musl/LICENSE.md",
+      "packages/compositor-win32-x64-msvc/LICENSE.md",
+      "packages/compositor/ffmpeg/build/LICENSE",
+      "packages/compositor/ffmpeg/wrapper/LICENSE",
+      "packages/core/LICENSE.md",
+      "packages/google-fonts/LICENSE.md",
+      "packages/lambda-python/LICENSE",
+      "packages/media-utils/LICENSE.md",
+      "packages/media/LICENSE.md",
+      "packages/paths/LICENSE.md",
+      "packages/preload/LICENSE.md",
+      "packages/renderer/vendor/yauzl-patched/LICENSE",
+      "packages/sdk/LICENSE.md",
+      "packages/shapes/LICENSE.md",
+      "packages/studio-protocol/LICENSE.md"
+    ],
+    "name": "Remotion runtime and first-party skills",
+    "recorded_license": null,
+    "skill_paths": [
+      "packages/skills/skills/remotion-best-practices/SKILL.md",
+      "packages/skills/skills/remotion-captions/SKILL.md",
+      "packages/skills/skills/remotion-create/SKILL.md",
+      "packages/skills/skills/remotion-docs/SKILL.md",
+      "packages/skills/skills/remotion-elements/SKILL.md",
+      "packages/skills/skills/remotion-interactivity/SKILL.md",
+      "packages/skills/skills/remotion-license/SKILL.md",
+      "packages/skills/skills/remotion-maps/SKILL.md",
+      "packages/skills/skills/remotion-markup/SKILL.md",
+      "packages/skills/skills/remotion-multimedia/SKILL.md",
+      "packages/skills/skills/remotion-render/SKILL.md",
+      "packages/skills/skills/remotion-saas/SKILL.md",
+      "packages/skills/skills/remotion-studio/SKILL.md",
+      "packages/skills/skills/remotion-upgrade/SKILL.md"
+    ],
+    "status": "cloned",
+    "url": "https://github.com/remotion-dev/remotion"
+  },
+  "remotion-skills": {
+    "branch": "main",
+    "commit": "2d814248b8204fd4ee081ec67a8d334f020a3b88",
+    "dependencies": [
+      "remotion"
+    ],
+    "id": "remotion-skills",
+    "license_paths": [],
+    "name": "Remotion Skills",
+    "recorded_license": "unknown",
+    "skill_paths": [
+      "skills/remotion-best-practices/SKILL.md",
+      "skills/remotion-captions/SKILL.md",
+      "skills/remotion-create/SKILL.md",
+      "skills/remotion-docs/SKILL.md",
+      "skills/remotion-elements/SKILL.md",
+      "skills/remotion-interactivity/SKILL.md",
+      "skills/remotion-license/SKILL.md",
+      "skills/remotion-maps/SKILL.md",
+      "skills/remotion-markup/SKILL.md",
+      "skills/remotion-multimedia/SKILL.md",
+      "skills/remotion-render/SKILL.md",
+      "skills/remotion-saas/SKILL.md",
+      "skills/remotion-studio/SKILL.md",
+      "skills/remotion-upgrade/SKILL.md"
+    ],
+    "status": "cloned",
+    "url": "https://github.com/remotion-dev/skills"
+  },
+  "stickman-skill": {
+    "branch": "main",
+    "commit": "d3f9321971f81c36de1834503eb1e3c1747a61d8",
+    "dependencies": [
+      "python",
+      "node",
+      "ffmpeg",
+      "kokoro (local TTS)"
+    ],
+    "id": "stickman-skill",
+    "license_paths": [
+      "LICENSE",
+      "skills/stickman/LICENSE"
+    ],
+    "name": "Stickman Skill",
+    "recorded_license": "MIT",
+    "skill_paths": [
+      "skills/stickman/SKILL.md"
+    ],
+    "status": "cloned",
+    "url": "https://github.com/krishnagoswami52/stickman-skill"
+  },
+  "stickman-video-director": {
+    "branch": "main",
+    "commit": "38a870f9e5b47f910f53dd003bc267ed19f7fa90",
+    "dependencies": [
+      "python",
+      "node",
+      "remotion",
+      "ffmpeg",
+      "TTS provider (voiceover)",
+      "manim (optional, per README)"
+    ],
+    "id": "stickman-video-director",
+    "license_paths": [
+      "LICENSE"
+    ],
+    "name": "Stickman Video Director",
+    "recorded_license": "MIT",
+    "skill_paths": [
+      "skills/directing-stickman-videos/SKILL.md"
+    ],
+    "status": "cloned",
+    "url": "https://github.com/doorlessai/stickman-video-director"
+  },
+  "story-film-skills": {
+    "branch": "main",
+    "commit": "5ec9daf3950a987424a879ab5fef583b013afa8a",
+    "id": "story-film-skills",
+    "license_paths": [
+      "LICENSE",
+      "skills/story-film-suite/bundle/LICENSE"
+    ],
+    "name": "Story Film Skills",
+    "recorded_license": null,
+    "skill_paths": [
+      "skills/3d-animation-short-generator/SKILL.md",
+      "skills/ace-step-xl/SKILL.md",
+      "skills/adapt-screenplay/SKILL.md",
+      "skills/asset-approval/SKILL.md",
+      "skills/audience-sim/SKILL.md",
+      "skills/audio-master/SKILL.md",
+      "skills/batch-recovery/SKILL.md",
+      "skills/beat-sheet/SKILL.md",
+      "skills/book-plan/SKILL.md",
+      "skills/brand-promo-video-generator/SKILL.md",
+      "skills/campaign-brand/SKILL.md",
+      "skills/campaign-delivery/SKILL.md",
+      "skills/character-bible/SKILL.md",
+      "skills/character-sim/SKILL.md",
+      "skills/co-op-game-intro-generator/SKILL.md",
+      "skills/comfyui-api-v2/SKILL.md",
+      "skills/comfyui-assets/SKILL.md",
+      "skills/comfyui-binding-audit/SKILL.md",
+      "skills/comfyui-cli/SKILL.md",
+      "skills/comfyui-discover/SKILL.md",
+      "skills/comfyui-handoff/SKILL.md",
+      "skills/comfyui-mcp/SKILL.md",
+      "skills/comfyui-offline-batch/SKILL.md",
+      "skills/comfyui-run/SKILL.md",
+      "skills/comfyui-troubleshoot/SKILL.md",
+      "skills/comfyui-workflow/SKILL.md",
+      "skills/comfyui/SKILL.md",
+      "skills/content-repurpose/SKILL.md",
+      "skills/context-shards/SKILL.md",
+      "skills/continuity-check/SKILL.md"
+    ],
+    "status": "cloned",
+    "url": "https://github.com/badgids/Story-Film-Skills"
+  },
+  "story-to-handdrawn-video": {
+    "branch": "main",
+    "commit": "198aefa9b298af3a20d3bd757c93433623d38ccd",
+    "dependencies": [
+      "node>=20",
+      "python>=3.10",
+      "ffmpeg",
+      "remotion",
+      "headless browser"
+    ],
+    "id": "story-to-handdrawn-video",
+    "license_paths": [
+      "LICENSE",
+      "references/vendor/yang0-handraw-style/LICENSE"
+    ],
+    "name": "Story to Handdrawn Video",
+    "recorded_license": "MIT",
+    "skill_paths": [
+      "skill-package/story-to-handdrawn-video/SKILL.md"
+    ],
+    "status": "cloned",
+    "url": "https://github.com/gnipbao/story-to-handdrawn-video"
+  },
+  "story-video-skill": {
+    "branch": "main",
+    "commit": "e2949423338663af8edefce1c4e535d83dc37c64",
+    "dependencies": [
+      "python>=3.10",
+      "node>=18",
+      "ffmpeg",
+      "numpy",
+      "pillow",
+      "Vbee or ElevenLabs TTS API"
+    ],
+    "id": "story-video-skill",
+    "license_paths": [
+      "LICENSE"
+    ],
+    "name": "Story Video Skill",
+    "recorded_license": "MIT",
+    "skill_paths": [
+      "SKILL.md"
+    ],
+    "status": "cloned",
+    "url": "https://github.com/huynhcongdac/story-video-skill"
+  },
+  "style-short": {
+    "branch": "main",
+    "commit": "7b091fbd96bcb42f25f0e196eccc8cb6f415882e",
+    "dependencies": [
+      "node",
+      "three.js",
+      "remotion",
+      "ffmpeg"
+    ],
+    "id": "style-short",
+    "license_paths": [
+      "LICENSE"
+    ],
+    "name": "Style Short",
+    "recorded_license": "MIT",
+    "skill_paths": [
+      "SKILL.md"
+    ],
+    "status": "cloned",
+    "url": "https://github.com/kelano86/style-short"
+  },
+  "styx-3d-stickman": {
+    "id": "styx-3d-stickman",
+    "name": "3D Stickman Animation Engine",
+    "type": "engine",
+    "url": "https://github.com/12valor/3d-stickman-animation-engine",
+    "clone_path": "upstreams/3d-stickman-animation-engine",
+    "commit": "24ada8f9cbd23d0c3882da3f1ccc1987e8cecfbc",
+    "status": "cloned",
+    "skill_paths": [
+      ".claude/skills/claude-3d-animated-shorts/SKILL.md"
+    ],
+    "license_paths": [
+      ".claude/skills/claude-3d-animated-shorts/LICENSE"
+    ],
+    "dependencies": [
+      "Three.js",
+      "Software GL Chromium",
+      "Pinned Styx kit"
+    ],
+    "recorded_license": "MIT",
+    "branch": "main"
+  },
+  "toon-pov": {
+    "branch": "main",
+    "commit": "e8d6d65791e3142cdbea33a037a835ef374f3e9a",
+    "dependencies": [
+      "node",
+      "canvas 2d",
+      "kokoro (local TTS)",
+      "whisper.cpp",
+      "ffmpeg"
+    ],
+    "id": "toon-pov",
+    "license_paths": [
+      "LICENSE"
+    ],
+    "name": "Toon POV",
+    "recorded_license": "MIT",
+    "skill_paths": [
+      "SKILL.md",
+      "skills/toon-pov/SKILL.md"
+    ],
+    "status": "cloned",
+    "url": "https://github.com/haiderfarooq3/toon-pov"
+  },
+  "vocaloid-style-mv-pipeline": {
+    "branch": "main",
+    "commit": "1b13be4d16691efec540ef6aee25ed8a0ca5c317",
+    "dependencies": [
+      "node",
+      "playwright/chromium",
+      "ffmpeg",
+      "blender (optional toon 3D shots)",
+      "AI illustration tooling"
+    ],
+    "id": "vocaloid-style-mv-pipeline",
+    "license_paths": [
+      "LICENSE"
+    ],
+    "name": "Vocaloid Style MV Pipeline",
+    "recorded_license": "MIT",
+    "skill_paths": [
+      "skills/vocaloid-style-mv/SKILL.md"
+    ],
+    "status": "cloned",
+    "url": "https://github.com/EGSECDA/vocaloid-style-mv-pipeline"
+  },
+  "vox-director": {
+    "branch": "main",
+    "commit": "6a85a7c341610442a6a5b1885e6e0217ab82a11f",
+    "dependencies": [
+      "python",
+      "ffmpeg",
+      "Atlas Cloud API (LLM, image, TTS, music)"
+    ],
+    "id": "vox-director",
+    "license_paths": [
+      "LICENSE"
+    ],
+    "name": "Vox Director",
+    "recorded_license": "MIT",
+    "skill_paths": [
+      "SKILL.md"
+    ],
+    "status": "cloned",
+    "url": "https://github.com/Alisa0808/vox-director"
+  },
+  "what-if-animation": {
+    "branch": "main",
+    "commit": "8092fb5e825e55456d1d47fec0ebf595cb93cc0d",
+    "dependencies": [
+      "node>=18",
+      "ffmpeg",
+      "python>=3.9",
+      "numpy",
+      "pillow",
+      "remotion",
+      "ElevenLabs API"
+    ],
+    "id": "what-if-animation",
+    "license_paths": [
+      "LICENSE"
+    ],
+    "name": "What If Animation",
+    "recorded_license": "MIT",
+    "skill_paths": [
+      "SKILL.md"
+    ],
+    "status": "cloned",
+    "url": "https://github.com/kelano86/what-if-animation"
+  }
+}

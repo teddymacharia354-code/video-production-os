@@ -1,0 +1,22 @@
+{
+  "engine_id": "remotion-runtime",
+  "name": "Remotion rendering runtime",
+  "description": "Pinned Remotion and Remotion Player runtime for offline, frame-to-frame structured motion graphics.",
+  "repository": {"url": "https://github.com/remotion-dev/remotion",
+                 "commit": "987c54d6fab4b8e3c35d1b6702a53fe99297d175", "exists": true},
+  "classification": {"primary_type": "rendering_framework"},
+  "lifecycle_status": "evidence_verified",
+  "evidence": {"repository_verified": true, "documentation_reviewed": true, "licence_verified": true,
+               "evidence_level": "licence_confirmed",
+               "sources": [{"type": "documentation", "url": "https://www.remotion.dev/docs/license",
+                            "note": "Remotion runtime is a separate dependency from the agent skills."}]},
+  "capabilities": ["kinetic_typography", "scene_composition", "rendering", "mp4_output"],
+  "inputs": ["storyboard"], "outputs": ["mp4"],
+  "dependencies": ["Remotion 4.0.551", "React", "Chromium", "FFmpeg"],
+  "hardware": {"ram_gb_min": 0.7, "gpu_required": false},
+  "licensing": {"repository_license": "Other", "commercial_use": "restricted",
+                "licence_source": "https://www.remotion.dev/docs/license",
+                "licence_verified_at": "2026-12-27T00:00:00Z"},
+  "integration": {"adapter_status": "ready", "adapter_id": "remotion-motion-title-v1",
+                  "limitations": ["Structured motion-graphics renderer. Production use requires appropriate Remotion licence eligibility."]}
+}

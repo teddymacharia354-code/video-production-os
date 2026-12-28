@@ -1,0 +1,29 @@
+{
+  "engine_id": "paper-vinyl",
+  "name": "Paper Vinyl",
+  "description": "Music-led paper diorama and vinyl-inspired scenes with Three.js rendering and a Blender workflow.",
+  "repository": {
+    "url": "https://github.com/Rain-dust/paper-vinyl",
+    "commit": "dde15fae2e0020906c1ea0ae70e1de31609d87df",
+    "default_branch": "main",
+    "exists": true
+  },
+  "classification": {"primary_type": "production_skill"},
+  "lifecycle_status": "evidence_verified",
+  "evidence": {
+    "repository_verified": true,
+    "documentation_reviewed": true,
+    "licence_verified": true,
+    "evidence_level": "licence_confirmed",
+    "sources": [{"type": "readme", "url": "https://github.com/Rain-dust/paper-vinyl", "note": "Pinned clone and source tree inspected."}]
+  },
+  "capabilities": ["paper_cut_visuals", "music_video_visuals", "3d_environment_generation", "rendering", "mp4_output"],
+  "inputs": ["audio", "script"],
+  "outputs": ["mp4"],
+  "dependencies": ["Python", "Playwright Chromium", "FFmpeg", "Blender for Blender workflow"],
+  "licensing": {
+    "repository_license": "MIT", "commercial_use": "allowed",
+    "licence_source": "https://github.com/Rain-dust/paper-vinyl/blob/dde15fae2e0020906c1ea0ae70e1de31609d87df/LICENSE",
+    "licence_verified_at": "2026-12-26T00:00:00Z"
+  }
+}

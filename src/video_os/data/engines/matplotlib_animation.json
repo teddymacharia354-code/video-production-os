@@ -1,0 +1,31 @@
+{
+  "engine_id": "matplotlib-animation",
+  "name": "Matplotlib animation",
+  "description": "Renders animated data charts from explicit labeled numerical inputs using the Matplotlib Agg renderer.",
+  "repository": {
+    "url": "https://github.com/matplotlib/matplotlib",
+    "commit": "1392cbe3c79cdb93f9282747841d648770f60249",
+    "exists": true
+  },
+  "classification": {"primary_type": "explainer_engine"},
+  "lifecycle_status": "evidence_verified",
+  "evidence": {
+    "repository_verified": true,
+    "documentation_reviewed": true,
+    "licence_verified": true,
+    "evidence_level": "licence_confirmed",
+    "sources": [{"type": "documentation", "url": "https://github.com/matplotlib/matplotlib/tree/v3.10.8", "note": "Tagged source for the pinned wheel."}]
+  },
+  "inputs": ["storyboard"],
+  "outputs": ["mp4"],
+  "capabilities": ["data_visualization", "scientific_visualization", "rendering", "mp4_output"],
+  "hardware": {"ram_gb_min": 0.5, "gpu_required": false},
+  "dependencies": ["Matplotlib 3.10.8", "FFmpeg", "NumPy"],
+  "licensing": {
+    "repository_license": "Other", "commercial_use": "allowed",
+    "licence_source": "https://github.com/matplotlib/matplotlib/blob/v3.10.8/LICENSE/LICENSE",
+    "licence_verified_at": "2026-12-26T00:00:00Z"
+  },
+  "integration": {"adapter_status": "ready", "adapter_id": "matplotlib-animation-v1",
+                  "limitations": ["Requires explicitly supplied data. Current adapter renders animated horizontal bar charts."]}
+}

@@ -1,19 +1,14 @@
-# Video OS — Engine Catalogue & Compatibility System
+# Video Production OS
 
-Local-first, modular multi-channel video-production control plane. This stage adds the
-authoritative engine registry, normalised capability catalogue, directional compatibility
-service, evidence/licence tracking, scene IR, hybrid recipes, benchmarks, mock knowledge graph,
-API, dashboard and automated tests.
+A channel workspace for research, production planning, editing, and delivery. The live workspace manages channel profiles, saves niche assessments, stages and verifies private assets, queues approved plans, exports MP4s, and records QA. The original engine catalogue and evidence records remain available at `/catalogue`.
 
-Everything works locally in mock mode: no AWS, no Neo4j Aura, no paid API and no external
-engine repository is cloned, installed or required.
+See [operations and setup](docs/OPERATIONS.md) for the running coordinator, login, research, production, temporary workers, and recovery. The [intelligence and hybrid production guide](docs/INTELLIGENCE.md) covers vidIQ, Aura, engine readiness, scene strategies, and timed speech.
 
 ## Quick start
 
 ```bash
-python -m venv .venv
-.venv/bin/pip install -e ".[dev]"          # or install fastapi sqlalchemy pydantic pillow pytest httpx
-export PYTHONPATH=src                       # package is not installed editable in this workspace
+python3.11 -m venv .venv
+.venv/bin/pip install -e ".[dev]"
 .venv/bin/python -m video_os.cli seed       # loads 27 catalogue + 9 mock engines, 7 adapters, 3 recipes, 3 channels
 .venv/bin/python -m video_os.cli serve      # http://127.0.0.1:8000/  (dashboard + API, /docs for OpenAPI)
 ```
@@ -73,7 +68,7 @@ Documentation index:
 - [Graph model](docs/GRAPH_MODEL.md)
 - [Test report](docs/TEST_REPORT.md) and [unresolved / unverified items](docs/UNRESOLVED.md)
 
-## Honest status
+## Catalogue seed status
 
 - The 27 catalogue engines were verified as repositories (existence, metadata, README excerpt,
   archived/fork status) and their licence files where available. None has been cloned, installed,
@@ -85,4 +80,4 @@ Documentation index:
   `integrated` only against this codebase. They are not external projects.
 - The sample MP4 is a **preview renderer** demonstration of Scene IR -> ffmpeg, using placeholder
   images and a tone. It is not an execution of any catalogue engine and no TTS was used.
-- No AWS resource, Neo4j instance or paid service was created or called.
+- This section describes the original catalogue seed and sample. See the operations guide for the coordinator deployment and current service requirements.

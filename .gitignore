@@ -5,3 +5,11 @@ __pycache__/
 .pytest_cache/
 examples/out/_segments/
 .env
+.venv*/
+*.egg-info/
+
+/build/
+/upstreams/
+
+/.video-work/
+/.claude/settings.local.json

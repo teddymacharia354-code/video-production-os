@@ -1,0 +1,11 @@
+# Creative planning and QA
+
+Build the scene sequence around what the audience should understand or feel. Decide the opening image, first visible change, consequence and payoff. Assign each shot a subject, framing, action, expected duration and reason to move or cut. Match a hook to the audience and format. Use viewpoint and shot duration to support the story. Compare credible alternatives on story fit, asset reuse, worker time and handoff cost.
+
+For a recurring character, pin the channel-owned identity and asset IDs. Reuse the same native rig or approved sheet across all shots. Change pose, focus, camera and expression at dramatic beats. Inspect representative full-body and close frames for actual proportions, palette and clothing. Track missing views, lip sync and unsupported actions as review items.
+
+For an uploaded music track, analyze its actual timebase before selecting cut and reveal cues. Use strong confirmed accents selectively, hold sustained sections, and distinguish rhythmic evidence from an emotional interpretation. Treat supplied lyrics as source material, with separate transcription provenance if a provider is available. Reuse the uploaded track as the final timeline source. No engine should replace it with an example or soundtrack.
+
+For narration, use an available channel voice profile. Give voice lines room before the next cut, preserve meaningful punctuation, and use pauses to separate changes in thought. Keep shared speech, user-provided dialogue and soundtracks in the final timeline. Captions are optional. Listen to the exported dialogue for pace, clipped syllables, awkward gaps and loudness. Give the user a playable sample for subjective voice approval.
+
+Inspect the actual final timeline or representative moments, including the hook, each important cut, the payoff and visual/audio issues raised by automated checks. Save concrete findings with timestamps. Separate measured technical observations from opinions about coherence, originality, engagement and acting. Compare reference style through general traits such as palette, linework, movement and pacing. Use only authorized assets. Record whether a creative area was observed or still needs direct human review.

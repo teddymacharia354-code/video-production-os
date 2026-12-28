@@ -9,13 +9,19 @@ AuraDB. No credentials are read or used here.
 from __future__ import annotations
 
 from typing import Any, Optional, Protocol
+from hashlib import sha256
+
+from sqlalchemy import func, select
 
 from video_os.core.adapters import AdapterRegistry
+from video_os.core.hybrid import METHOD_CAPABILITIES
 from video_os.core.manifest import EngineManifest
+from video_os.core.inventory import kind, upstream_inventory
 from video_os.core.recipes import Recipe
 from video_os.core.registry import EngineRegistry
 from video_os.core.taxonomy import CapabilityCatalogue
-from video_os.db import BenchmarkRow
+from video_os.db import (BenchmarkRow, ChannelRow, CompatibilityTestRow, JobRow, NicheRow, PlanRow,
+                         ProductionFeedbackRow, ResearchObservationRow, ResultRow)
 
 
 class GraphNotConfiguredError(Exception):
@@ -126,12 +132,20 @@ class Neo4jExportBuilder:
             node(f"format:{fmt_token}", "Format", {"format": fmt_token})
 
         # Engines.
+        sources = upstream_inventory(self.registry.settings)
+        secure = self.registry.settings.secure_deployment
         for engine in self.registry.list():
             eid = f"engine:{engine.engine_id}"
-            node(eid, "Engine", {
+            mock = engine.engine_id.startswith("mock_")
+            clone = sources.get(engine.engine_id, {})
+            node(eid, "Skill" if kind(engine) == "skill" else "Engine", {
                 "engine_id": engine.engine_id,
                 "name": engine.name,
                 "primary_type": engine.classification.primary_type.value,
+                "kind": kind(engine), "aliases": engine.aliases, "source": engine.repository.url,
+                "mock": mock,
+                "upstream_commit": engine.repository.commit or clone.get("commit"),
+                "cloned": clone.get("status") == "cloned",
                 "lifecycle_status": engine.lifecycle_status.value,
                 "evidence_level": engine.evidence.evidence_level.value,
                 "licence": engine.licensing.repository_license,
@@ -140,17 +154,29 @@ class Neo4jExportBuilder:
                 "integration_tested": engine.evidence.integration_tested,
                 "production_approved": engine.production_approved,
             })
+            for dependency in engine.dependencies:
+                dep_id = "dependency:" + sha256(dependency.encode()).hexdigest()[:24]
+                node(dep_id, "Dependency", {"name": dependency})
+                rel("REQUIRES", eid, dep_id)
+            for index, evidence in enumerate(engine.evidence.sources):
+                evidence_id = f"evidence:{engine.engine_id}:{index}"
+                node(evidence_id, "Evidence", evidence.model_dump(mode="json"))
+                rel("SUPPORTED_BY", eid, evidence_id)
             for cap in engine.capabilities:
-                rel("ENGINE_HAS_CAPABILITY", eid, f"capability:{cap}")
+                rel("ENGINE_HAS_CAPABILITY", eid, f"capability:{cap}",
+                    {"evidence": "fixture" if mock else "declared"})
             for inp in engine.inputs:
                 rel("ENGINE_ACCEPTS_FORMAT", eid, f"format:{inp}")
             for out in engine.outputs:
                 rel("ENGINE_EXPORTS_FORMAT", eid, f"format:{out}")
+                rel("PRODUCES", eid, f"format:{out}")
             if engine.integration.adapter_id:
                 aid = f"adapter:{engine.integration.adapter_id}"
                 node(aid, "Adapter", {"adapter_id": engine.integration.adapter_id,
                                       "status": engine.integration.adapter_status.value})
                 rel("ENGINE_REQUIRES_ADAPTER", eid, aid)
+                if engine.evidence.integration_tested and not engine.engine_id.startswith("mock_"):
+                    rel("EXECUTED_BY", eid, aid)
             # Render targets compatible with this engine's known hardware requirements.
             if engine.hardware.gpu_required is True:
                 targets = ["ec2_gpu", "kaggle_gpu"]
@@ -161,7 +187,8 @@ class Neo4jExportBuilder:
             for t in targets:
                 tid = f"render_target:{t}"
                 node(tid, "RenderTarget", {"target": t})
-                rel("ENGINE_RUNS_ON_TARGET", eid, tid)
+                rel("ENGINE_SUGGESTED_TARGET" if secure else "ENGINE_RUNS_ON_TARGET", eid, tid,
+                    {"evidence": "fixture" if mock else "hardware_inference"})
             # Resource requirement node when at least one hardware value is known.
             hw = engine.hardware
             if any(v is not None for v in (hw.ram_gb_min, hw.gpu_required, hw.gpu_vram_gb_min)):
@@ -200,12 +227,105 @@ class Neo4jExportBuilder:
             for stage in recipe.stages:
                 if stage.engine_id:
                     rel("RECIPE_USES_ENGINE", rid, f"engine:{stage.engine_id}", {"stage_id": stage.stage_id})
+                    rel("USES", rid, f"engine:{stage.engine_id}", {"stage_id": stage.stage_id})
                 elif stage.service_id:
                     sid = f"service:{stage.service_id}"
                     node(sid, "Service", {"service_id": stage.service_id})
                     rel("RECIPE_USES_SERVICE", rid, sid, {"stage_id": stage.stage_id})
 
-        # Current compatibility results are edge attributes between engines.
+        if self._sf is not None:
+            with self._sf() as session:
+                for row in session.query(ChannelRow).all():
+                    cid = f"channel:{row.channel_id}"
+                    fields = ("name", "language", "target_geography", "visual_identity", "niche")
+                    node(cid, "Channel", {key: row.payload.get(key) for key in fields})
+                for row in session.query(NicheRow).all():
+                    nid = f"niche:{row.niche_id}"
+                    target = row.payload.get("query", {})
+                    node(nid, "Niche", {key: target.get(key) for key in ("topic", "region", "language")})
+                    for observation_id in row.payload.get("observations", []):
+                        rel("SUPPORTED_BY", nid, f"research:{observation_id}")
+                    for index, idea in enumerate(row.payload.get("ideas", [])):
+                        oid = f"opportunity:{row.niche_id}:{index}"
+                        node(oid, "Opportunity", {key: idea.get(key) for key in ("title", "format", "timing")})
+                        rel("NICHE_HAS_OPPORTUNITY", nid, oid)
+                for observation in session.query(ResearchObservationRow).order_by(
+                    ResearchObservationRow.created_at.desc()
+                ).limit(250):
+                    projected = research_projection(observation.id, observation.topic, observation.payload)
+                    for item in projected["nodes"]:
+                        node(item["id"], item["label"], item["properties"])
+                    for edge in projected["relationships"]:
+                        rel(edge["type"], edge["start"], edge["end"], edge["properties"])
+                for feedback in session.query(ProductionFeedbackRow).order_by(ProductionFeedbackRow.id.desc()).limit(250):
+                    fid = f"feedback:{feedback.id}"
+                    node(fid, "Feedback", {"rating": feedback.payload.get("rating"), "job_id": feedback.job_id})
+                    rel("HAS_FEEDBACK", f"channel:{feedback.channel_id}", fid)
+                for result in session.query(ResultRow).order_by(ResultRow.id.desc()).limit(1000):
+                    rid = f"outcome:{result.id}"
+                    node(rid, "ProductionOutcome",
+                         {"success": result.success, "recipe": result.recipe, "job_id": result.job_id})
+                    rel("CHANNEL_HAS_OUTCOME", f"channel:{result.channel_id}", rid)
+                    for engine_id in result.engines:
+                        rel("EXECUTED_BY", rid, f"engine:{engine_id}")
+                    job = session.get(JobRow, result.job_id)
+                    niche_id = job.payload.get("request", {}).get("research_id") if job else None
+                    if niche_id:
+                        rel("OUTCOME_REFERENCES_NICHE", rid, f"niche:{niche_id}")
+                    plan = session.get(PlanRow, job.plan_id) if job else None
+                    qa = result.payload.get("qa") or {}
+                    if job and result.success:
+                        target = "local_cpu" if job.execution_target == "bounded_cpu" else job.execution_target
+                        scene_targets = {(stage["engine"], (stage.get("remote") or {}).get("target", target))
+                                         for stage in qa.get("stage_timings", [])}
+                        if not scene_targets:
+                            scene_targets = {(engine_id, target) for engine_id in qa.get("executed_engines", [])}
+                        for engine_id, actual_target in scene_targets:
+                            rel("ENGINE_VERIFIED_ON_TARGET", f"engine:{engine_id}", f"render_target:{actual_target}",
+                                {"evidence": "completed_run"})
+                    if not plan or not (hybrid := plan.payload.get("hybrid")):
+                        continue
+                    project_id = f"approved_plan:{plan.plan_id}"
+                    node(project_id, "ProductionPlan", {"job_id": job.id, "approved": plan.approved,
+                                                        "recipe": hybrid["recipe"]["recipe_id"]})
+                    rel("OUTCOME_OF_PLAN", rid, project_id)
+                    for scene in plan.payload["scene_ir"]:
+                        scene_id = f"{project_id}:{scene['scene_id']}"
+                        node(scene_id, "Scene", {"title": scene["title"], "duration": scene["duration_seconds"]})
+                        rel("PLAN_HAS_SCENE", project_id, scene_id)
+                    for stage_id, task in hybrid["tasks"].items():
+                        task_id = f"{project_id}:task:{stage_id}"
+                        engine_id = task.get("engine_id", "packaged-pillow-art")
+                        node(task_id, "SceneTask", {"method": task["method"], "commit": task.get("upstream_commit")})
+                        rel("SCENE_HAS_TASK", f"{project_id}:{task['scene_id']}", task_id)
+                        rel("TASK_PLANS_ENGINE", task_id, f"engine:{engine_id}")
+                    job_result = job.payload.get("result") or {}
+                    supporting = {asset["name"]: asset for asset in job_result.get("supporting", [])}
+                    for generated in qa.get("generated_assets", []) if result.success else []:
+                        stage_id = generated.get("stage") or generated["name"].rsplit(".", 1)[0]
+                        task_id = f"{project_id}:task:{stage_id}"
+                        task = hybrid["tasks"].get(stage_id, {})
+                        engine = generated.get("engine") or task.get("engine_id") or "packaged-pillow-art"
+                        rel("TASK_EXECUTED_BY", task_id, f"engine:{engine}", {"commit": generated.get("upstream_commit")})
+                        if capability := METHOD_CAPABILITIES.get(task.get("method")):
+                            rel("ENGINE_DEMONSTRATED_CAPABILITY", f"engine:{engine}", f"capability:{capability}",
+                                {"outcome": rid, "task": task_id, "commit": generated.get("upstream_commit")})
+                        asset = supporting.get(f"{job.id}-{generated['name']}")
+                        if asset:
+                            asset_id = f"asset:{asset['asset_id']}"
+                            node(asset_id, "Asset", {"sha256": asset["sha256"], "mime": asset["mime"]})
+                            rel("TASK_PRODUCED_ASSET", task_id, asset_id)
+                            rel("ASSET_PRODUCED_BY", asset_id, f"engine:{engine}")
+                for test in session.query(CompatibilityTestRow).order_by(CompatibilityTestRow.id):
+                    source, target = f"engine:{test.source_engine_id}", f"engine:{test.target_engine_id}"
+                    rel("ENGINE_COMPATIBILITY_TEST", source, target,
+                        {"passed": test.passed, "environment": test.environment})
+                    if test.passed and not any(value.startswith("engine:mock_") for value in (source, target)):
+                        rel("COMPATIBLE_WITH", source, target, {"basis": "directional integration test"})
+                    else:
+                        rels.pop(("COMPATIBLE_WITH", source, target), None)
+
+        rels = {key: edge for key, edge in rels.items() if edge["start"] in nodes and edge["end"] in nodes}
         return {
             "format": "video-os-graph-export/1.0",
             "nodes": list(nodes.values()),
@@ -253,12 +373,59 @@ class Neo4jGraphRepository:
         self._not_connected("stats")
 
 
+def research_projection(observation_id, topic, payload):
+    oid = f"research:{observation_id}"
+    topic_id = "topic:" + sha256(topic.casefold().encode()).hexdigest()[:24]
+    nodes = [
+        {"id": oid, "label": "ResearchObservation", "properties": {
+            "provider": payload["provider"], "operation": payload["operation"], "observed_at": payload["observed_at"],
+        }},
+        {"id": topic_id, "label": "Topic", "properties": {"label": topic}},
+    ]
+    links = [{"type": "RESEARCHES", "start": oid, "end": topic_id, "properties": {}}]
+    channel_id = payload.get("parameters", {}).get("channelId")
+    if channel_id:
+        cid = f"public-channel:{channel_id}"
+        nodes.append({"id": cid, "label": "PublicChannel", "properties": {
+            "external_id": channel_id, "source": payload["provider"],
+        }})
+        links.append({"type": "RESEARCHES", "start": oid, "end": cid, "properties": {}})
+    return {"nodes": nodes, "relationships": links}
+
+
 class GraphService:
     """Syncs the catalogue projection into the mock graph repository and exposes queries."""
 
-    def __init__(self, builder: Neo4jExportBuilder, repository: Optional[GraphRepository] = None):
+    def __init__(self, builder: Neo4jExportBuilder, repository: Optional[GraphRepository] = None, aura=None):
         self.builder = builder
         self.repo: GraphRepository = repository or MockGraphRepository()
+        self.aura = aura
+
+    def sync_live(self):
+        if self.aura is None:
+            raise GraphNotConfiguredError("Aura is not configured.")
+        with self.aura.write_lock:
+            return self.aura.sync(self.export())
+
+    def projection_revision(self):
+        with self.builder._sf() as session:
+            return tuple(session.scalar(select(func.max(model.id)))
+                         for model in (ResultRow, ProductionFeedbackRow, CompatibilityTestRow))
+
+    def project_research(self, observation, topic):
+        if self.aura and self.aura.configured:
+            try:
+                self.aura.sync(research_projection(observation["id"], topic, observation), full=False)
+            except GraphNotConfiguredError:
+                # PostgreSQL retains the observation for the next full projection.
+                pass
+
+    def capability_engines(self, capabilities):
+        if self.aura:
+            engines = self.aura.capability_engines(capabilities)
+            if engines:
+                return engines, "Aura"
+        return [name.removeprefix("engine:") for name in self.repo.query_engines_by_capability(capabilities)], "local projection"
 
     def sync(self) -> dict[str, Any]:
         export = self.builder.build()
@@ -270,11 +437,13 @@ class GraphService:
         return {"synced": True, "repository": type(self.repo).__name__, "stats": self.repo.stats()}
 
     def status(self) -> dict[str, Any]:
+        live = self.aura.status() if self.aura else {"configured": False, "connected": False}
         return {
             "repository": type(self.repo).__name__,
-            "connected_to_neo4j": False,
-            "note": "Neo4j AuraDB is not connected. This is the local mock graph projection only.",
-            "stats": self.repo.stats(),
+            "connected_to_neo4j": live["connected"],
+            "note": ("Aura is reachable." if live["connected"]
+                     else "Aura is unavailable. The local mock graph projection remains available."),
+            "aura": live, "stats": self.repo.stats(),
         }
 
     def export(self) -> dict[str, Any]:

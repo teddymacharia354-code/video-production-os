@@ -69,6 +69,16 @@ class StyleMixPolicy(BaseModel):
     allow_unlisted_mixes: bool = False
 
 
+class CharacterIdentity(BaseModel):
+    name: str = Field(min_length=1, max_length=64)
+    seed: int = Field(default=1, ge=0, le=2**31 - 1)
+    coat: str = Field(default="#327270", pattern=r"^#[a-fA-F0-9]{6}$")
+    trim: str = Field(default="#F5E1B1", pattern=r"^#[a-fA-F0-9]{6}$")
+    headwear: str = Field(default="#B84C34", pattern=r"^#[a-fA-F0-9]{6}$")
+    proportions: float = Field(default=1, ge=.8, le=1.2)
+    reference_assets: list[str] = Field(default_factory=list, max_length=8)
+
+
 class QARequirements(BaseModel):
     min_duration_seconds: float = 1.0
     max_duration_seconds: Optional[float] = None
@@ -99,12 +109,18 @@ class ChannelProfile(BaseModel):
     niche: str = ""
     target_audience: str = ""
     language: str = "en"
+    target_geography: str = ""
+    branding: str = ""
+    content_strategy: str = ""
+    monetization_goals: str = ""
+    script_style: str = ""
     tone: str = ""
     visual_identity: str = ""
     preferred_styles: list[str] = Field(default_factory=list)
     disallowed_styles: list[str] = Field(default_factory=list)
     style_mix_policy: StyleMixPolicy = Field(default_factory=StyleMixPolicy)
     character_references: list[str] = Field(default_factory=list)
+    character_profiles: dict[str, CharacterIdentity] = Field(default_factory=dict, max_length=32)
     environment_references: list[str] = Field(default_factory=list)
     narration_voice_profile: VoiceProfile = Field(default_factory=VoiceProfile)
     pronunciation_rules: dict[str, str] = Field(default_factory=dict)

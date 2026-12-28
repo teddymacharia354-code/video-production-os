@@ -1,0 +1,17 @@
+---
+name: production-director
+description: Plan, render, inspect, and deliver videos using the deployed Video Production OS. Use for a video brief, a specific hybrid recipe, uploaded media, or an existing production job.
+---
+
+# Video Production OS
+
+Start in the repository root. Run `python3 .claude/skills/production-director/scripts/video-os.py discover`. Run it by itself. Piping it to `head` or chaining it with `cd` requires separate permissions. In print mode load `local` when using project-local approvals. Use the returned channel ID. On a workstation open the private SSM tunnel in [Operations](../../../docs/OPERATIONS.md) first. The coordinator owns plans, approvals, dispatch, archive and delivery. Use the worker-backed methods or existing channel assets. State material media constraints before proposing a plan.
+
+1. Identify the channel, audience, purpose, runtime, aspect ratio, visual tone, assets and restrictions. Ask only for material ambiguities. Use saved research or targeted vidIQ when an unfamiliar fact, niche or competitive claim changes the concept. Stay within supplied facts for fictional, mathematical or already researched briefs.
+2. Load `production-options` for the selected channel. Use its verified scope and creative guidance in ordinary work. For an unfamiliar requested engine, load its pinned creative reference and registry entry. Use the client’s `contract` command for specific request schemas. Explicitly requested engines must appear in the approved recipe and verification. Report incompatible or unavailable requests before approval.
+3. Write an original script and editable shots with beats, durations, purpose, camera, and optional audio. Choose a single visual binding when it fits or assemble different visual handoffs when they improve the story. Preserve character identity by reusing the same profile, rig, wardrobe and reference assets. Read [creative planning and QA](references/creative.md) for story, music, voices and review.
+4. Write the request JSON with the Write tool inside `.video-work/` and submit with the client. Review the exact recipe, timings, alternatives, resource estimate and creative references. Each visual stage produces its approved silent artifact. Shared audio owns narration and dialogue, the timeline owns soundtracks and captions, and one compositor owns delivery. Read [API and execution](references/execution.md) for the commands. Work through these APIs without exploring repository internals.
+5. Obtain approval for the exact plan before calling approve unless the user already authorized that specific render. Use the idempotency key for submission and keep the plan ID. For an explicitly requested render require the named engines; ask before a material substitution. Use automatic CPU routing for normal work and choose GPU only for a qualified compute stage with a meaningful benefit. Leave service configuration and instance cleanup to the platform.
+6. Wait for a terminal job status. Recover using bounded retries or a revised approval when the failure changes the plan. Download the final MP4, project data and contact sheet. Check actual stage receipts against the requested combination and verify the archive digest. Inspect the artifact separately for creative quality, report limitations, and record review evidence. Deliver a project link and the verified MP4.
+
+Load [engine contracts](references/engines.md) only for a selected engine or missing capability.

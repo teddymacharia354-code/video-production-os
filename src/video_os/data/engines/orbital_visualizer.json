@@ -1,0 +1,19 @@
+{
+  "engine_id": "orbital-visualizer",
+  "name": "Orbital surface visualizer",
+  "description": "Video Production OS renderer for original procedural orbital scenes, with a NumPy CPU path and a private Kaggle PyTorch CUDA path.",
+  "classification": {"primary_type": "3d_scene_engine"},
+  "lifecycle_status": "evidence_verified",
+  "evidence": {"repository_verified": true, "documentation_reviewed": true, "licence_verified": true,
+               "evidence_level": "licence_confirmed",
+               "sources": [{"type": "manual", "note": "First-party scene program in video_os/core/cuda_scene.py."}]},
+  "capabilities": ["3d_environment_generation", "scientific_visualization", "rendering", "mp4_output"],
+  "inputs": ["storyboard"], "outputs": ["mp4"],
+  "dependencies": ["FFmpeg", "NumPy (CPU)", "PyTorch with CUDA (Kaggle)"],
+  "hardware": {"ram_gb_min": 0.5, "gpu_required": false},
+  "licensing": {"repository_license": "Other", "commercial_use": "allowed",
+                "licence_source": "Application-owned program created for the Video Production OS",
+                "licence_verified_at": "2026-12-27T00:00:00Z"},
+  "integration": {"adapter_status": "ready", "adapter_id": "orbital-visualizer-v1",
+                  "limitations": ["Original orbital geometry only. Kaggle runtime and CPU fallback are separately gated."]}
+}

@@ -1,0 +1,84 @@
+name: video-production-os
+services:
+  api:
+    image: video-production-os:local
+    build:
+      context: ..
+    user: "${VIDEO_OS_UID:-1000}:${VIDEO_OS_GID:-1000}"
+    restart: unless-stopped
+    network_mode: host
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 192m
+    cpus: 0.50
+    pids_limit: 80
+    tmpfs: [/tmp:size=64m]
+    environment:
+      VIDEO_OS_SECURE_DEPLOYMENT: "true"
+    env_file:
+      - ../var/deploy/app.env
+      - path: ../var/deploy/integrations.env
+        required: false
+    volumes:
+      - ../var/service:/state
+    command: ["serve", "--host", "127.0.0.1", "--port", "8765"]
+    logging:
+      options: {max-size: "5m", max-file: "3"}
+  worker:
+    image: video-production-os:local
+    depends_on: [api]
+    user: "${VIDEO_OS_UID:-1000}:${VIDEO_OS_GID:-1000}"
+    restart: unless-stopped
+    network_mode: host
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 256m
+    cpus: 0.75
+    pids_limit: 80
+    tmpfs: [/tmp:size=64m]
+    environment:
+      VIDEO_OS_SECURE_DEPLOYMENT: "true"
+    env_file: ../var/deploy/app.env
+    volumes:
+      - ../var/service:/state
+    command: ["worker"]
+    logging:
+      options: {max-size: "5m", max-file: "3"}
+  backup:
+    image: postgres:16-alpine
+    user: "${VIDEO_OS_UID:-1000}:${VIDEO_OS_GID:-1000}"
+    restart: unless-stopped
+    network_mode: host
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 64m
+    cpus: 0.20
+    pids_limit: 24
+    env_file: ../var/deploy/postgres.env
+    volumes:
+      - ../var/service/backups:/backups
+      - ./backup.sh:/backup.sh:ro
+    entrypoint: ["/bin/sh", "/backup.sh"]
+    logging:
+      options: {max-size: "5m", max-file: "3"}
+  maintenance:
+    image: video-production-os:local
+    user: "${VIDEO_OS_UID:-1000}:${VIDEO_OS_GID:-1000}"
+    restart: unless-stopped
+    network_mode: host
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 100m
+    cpus: 0.25
+    pids_limit: 32
+    env_file: ../var/deploy/maintenance.env
+    volumes:
+      - ../var/service/backups:/state/backups
+    entrypoint: ["python", "-m", "video_os.maintenance"]
+    command: []
+    logging:
+      options: {max-size: "5m", max-file: "3"}

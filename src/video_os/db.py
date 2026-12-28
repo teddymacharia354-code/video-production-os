@@ -16,6 +16,7 @@ from sqlalchemy import (
     Text,
     create_engine,
     event,
+    text,
 )
 from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column, sessionmaker
 
@@ -26,6 +27,12 @@ def _utcnow() -> datetime:
 
 class Base(DeclarativeBase):
     pass
+
+
+class SchemaRevision(Base):
+    __tablename__ = "schema_revisions"
+    version: Mapped[str] = mapped_column(String(60), primary_key=True)
+    applied_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=_utcnow)
 
 
 class ChannelRow(Base):
@@ -127,6 +134,14 @@ class QARow(Base):
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=_utcnow)
 
 
+class CreativeReviewRow(Base):
+    __tablename__ = "creative_reviews"
+    id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
+    job_id: Mapped[str] = mapped_column(String(80), ForeignKey("jobs.id"), index=True)
+    payload: Mapped[dict[str, Any]] = mapped_column(JSON, nullable=False)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=_utcnow)
+
+
 class ResultRow(Base):
     __tablename__ = "production_results"
     id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
@@ -142,6 +157,26 @@ class ResultRow(Base):
 class NicheRow(Base):
     __tablename__ = "niche_proposals"
     niche_id: Mapped[str] = mapped_column(String(80), primary_key=True)
+    payload: Mapped[dict[str, Any]] = mapped_column(JSON, nullable=False)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=_utcnow)
+
+
+class ResearchObservationRow(Base):
+    __tablename__ = "research_observations"
+    id: Mapped[str] = mapped_column(String(32), primary_key=True)
+    provider: Mapped[str] = mapped_column(String(40), index=True)
+    operation: Mapped[str] = mapped_column(String(40), index=True)
+    topic: Mapped[str] = mapped_column(String(160), default="")
+    payload: Mapped[dict[str, Any]] = mapped_column(JSON, nullable=False)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=_utcnow)
+
+
+class ProductionFeedbackRow(Base):
+    __tablename__ = "production_feedback"
+    id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
+    job_id: Mapped[str] = mapped_column(ForeignKey("jobs.id"), index=True)
+    channel_id: Mapped[str] = mapped_column(String(80), index=True)
+    plan_id: Mapped[str] = mapped_column(ForeignKey("plans.plan_id"))
     payload: Mapped[dict[str, Any]] = mapped_column(JSON, nullable=False)
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=_utcnow)
 
@@ -215,7 +250,7 @@ class CompatibilityTestRow(Base):
 
 def create_session_factory(db_url: str):
     connect_args = {"check_same_thread": False, "timeout": 30} if db_url.startswith("sqlite") else {}
-    engine = create_engine(db_url, future=True, connect_args=connect_args)
+    engine = create_engine(db_url, future=True, connect_args=connect_args, pool_pre_ping=True)
 
     if db_url.startswith("sqlite"):
 
@@ -227,5 +262,24 @@ def create_session_factory(db_url: str):
             cur.execute("PRAGMA busy_timeout=30000")
             cur.close()
 
-    Base.metadata.create_all(engine)
-    return sessionmaker(bind=engine, expire_on_commit=False, future=True)
+    sessions = sessionmaker(bind=engine, expire_on_commit=False, future=True)
+    with engine.begin() as connection:
+        if connection.dialect.name == "postgresql":
+            connection.execute(text("select pg_advisory_xact_lock(157397921)"))
+        SchemaRevision.__table__.create(connection, checkfirst=True)
+        with sessions(bind=connection) as session:
+            if session.get(SchemaRevision, "0001-operational-tables") is None:
+                # The initial upgrade is additive for existing catalogue databases.
+                Base.metadata.create_all(connection)
+                session.add(SchemaRevision(version="0001-operational-tables"))
+                session.commit()
+            if session.get(SchemaRevision, "0002-intelligence-observations") is None:
+                ResearchObservationRow.__table__.create(connection, checkfirst=True)
+                ProductionFeedbackRow.__table__.create(connection, checkfirst=True)
+                session.add(SchemaRevision(version="0002-intelligence-observations"))
+                session.commit()
+            if session.get(SchemaRevision, "0003-creative-reviews") is None:
+                CreativeReviewRow.__table__.create(connection, checkfirst=True)
+                session.add(SchemaRevision(version="0003-creative-reviews"))
+                session.commit()
+    return sessions

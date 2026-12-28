@@ -1,0 +1,21 @@
+{
+  "engine_id": "manim-runtime",
+  "name": "Manim Community Edition",
+  "description": "Manim CE 0.22.1 Cairo renderer for structured mathematical animation on temporary CPU workers.",
+  "repository": {"url": "https://github.com/ManimCommunity/manim", "exists": true,
+                 "commit": "7c11535be64c452971bb05706e64eaa3f23dde8f"},
+  "classification": {"primary_type": "animation_engine"},
+  "lifecycle_status": "evidence_verified",
+  "evidence": {"repository_verified": true, "documentation_reviewed": true, "licence_verified": true,
+                "evidence_level": "licence_confirmed",
+                "sources": [{"type": "documentation", "url": "https://docs.manim.community/en/stable/installation/linux.html"}]},
+  "capabilities": ["scientific_visualization", "keyframe_animation", "rendering", "mp4_output"],
+  "inputs": ["storyboard"], "outputs": ["mp4"],
+  "dependencies": ["CPython 3.11", "ManimPango", "Cairo", "Pango", "PyAV"],
+  "hardware": {"gpu_required": false, "ram_gb_min": 0.8},
+  "licensing": {"repository_license": "MIT", "commercial_use": "allowed",
+                 "licence_source": "https://github.com/ManimCommunity/manim/blob/7c11535be64c452971bb05706e64eaa3f23dde8f/LICENSE",
+                 "licence_verified_at": "2026-12-27T00:00:00Z"},
+  "integration": {"adapter_status": "ready", "adapter_id": "manim-cairo-geometry-v1",
+                 "limitations": ["App-owned structured right-triangle scene with Cairo, without TeX or arbitrary user scripts."]}
+}

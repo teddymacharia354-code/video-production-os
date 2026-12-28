@@ -1,0 +1,6 @@
+ARG BASE_IMAGE=video-production-os:pre-upstream-hybrid
+FROM ${BASE_IMAGE}
+ARG ENABLE_KAGGLE=false
+RUN if [ "$ENABLE_KAGGLE" = "true" ]; then pip install --no-cache-dir kaggle==2.2.6; fi
+ENV PYTHONPATH=/app/src
+COPY src/video_os /app/src/video_os

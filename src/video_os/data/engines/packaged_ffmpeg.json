@@ -1,0 +1,45 @@
+{
+  "engine_id": "packaged-ffmpeg",
+  "name": "Packaged FFmpeg compositor",
+  "description": "Video OS Scene IR renderer and encoder, using FFmpeg 7.0.2 as bundled in imageio-ffmpeg 0.6.",
+  "repository": {
+    "url": "https://github.com/FFmpeg/FFmpeg",
+    "documentation_url": "https://ffmpeg.org/documentation.html",
+    "exists": true
+  },
+  "classification": {"primary_type": "composition_engine", "secondary_types": ["media_infrastructure"]},
+  "lifecycle_status": "integrated",
+  "evidence": {
+    "repository_verified": true,
+    "documentation_reviewed": true,
+    "licence_verified": true,
+    "implementation_tested": true,
+    "integration_tested": true,
+    "evidence_level": "integration_tested",
+    "sources": [
+      {"type": "test_run", "note": "Verified Scene IR input, H.264 export, technical QA, and checksum-verified S3 delivery through an isolated EC2 CPU worker."},
+      {"type": "license_file", "url": "https://ffmpeg.org/legal.html", "note": "The bundled executable reports GPL version 3 or later through its licence command."}
+    ]
+  },
+  "capabilities": ["rendering", "image_input", "video_input", "audio_mixing", "mp4_output"],
+  "inputs": ["image", "video", "audio", "project_file"],
+  "outputs": ["mp4", "project_file", "png"],
+  "dependencies": ["imageio-ffmpeg 0.6.0", "PyAV", "Pillow"],
+  "hardware": {"ram_gb_min": 2, "gpu_required": false, "notes": ["Two GiB for short HD rendering on a temporary CPU worker."]},
+  "licensing": {
+    "repository_license": "GPL-3.0",
+    "commercial_use": "restricted",
+    "licence_source": "Bundled FFmpeg executable -L output",
+    "licence_verified_at": "2026-12-26T00:00:00Z"
+  },
+  "integration": {
+    "adapter_status": "installed",
+    "limitations": ["The packaged production recipe limits combined source scene lengths to 60 seconds.", "Direct video inputs are MP4 in this recipe."],
+    "notes": ["The platform installs the binary through its Python dependency. The built-in adapter is video_os.core.preview_render."]
+  },
+  "installed": true,
+  "available_for_selection": true,
+  "production_approved": true,
+  "aspect_ratios": ["16:9", "9:16"],
+  "tags": ["built-in", "ffmpeg", "composition"]
+}

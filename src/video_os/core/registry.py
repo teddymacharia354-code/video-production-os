@@ -131,9 +131,15 @@ class EngineRegistry:
             return True
 
     # ------------------------------------------------------------------ CRUD
-    @staticmethod
-    def _to_model(row: EngineRow) -> EngineManifest:
-        return EngineManifest(**row.payload)
+    def _to_model(self, row: EngineRow) -> EngineManifest:
+        if not self.settings.secure_deployment or not row.engine_id.startswith("mock_"):
+            return EngineManifest(**row.payload)
+        payload = {**row.payload, "lifecycle_status": "discovered", "installed": False,
+                   "available_for_selection": False, "production_approved": False}
+        payload["evidence"] = {}
+        payload["integration"] = {"limitations": ["Development fixture with no production adapter."]}
+        payload["licensing"] = {}
+        return EngineManifest(**payload)
 
     def register(self, manifest: EngineManifest | dict, source: str = "manual",
                  allow_approved: bool = False, replace: bool = False) -> EngineManifest:
@@ -338,6 +344,8 @@ class EngineRegistry:
         return updated
 
     def approve_production(self, engine_id: str, actor: str = "user") -> EngineManifest:
+        if self.settings.secure_deployment and engine_id.startswith("mock_"):
+            raise RegistryError("Mock fixtures cannot be promoted in a secure deployment.")
         m = self.get(engine_id)
         if not m.installed:
             raise RegistryError(f"engine '{engine_id}' is not installed")

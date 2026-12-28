@@ -163,11 +163,14 @@ class CompatibilityService:
         required_adapter = transfer.required_adapter
         limitations.extend(transfer.limitations)
 
-        # Explicit declarations override the computed format path (but not licence rules).
+        # A declaration may describe a restriction, but cannot establish direct format acceptance.
         declared = source.explicit_compatibility.get(target.engine_id) or target.explicit_compatibility.get(source.engine_id)
         if declared is not None:
-            level = declared
-            reasons.append(f"explicit compatibility declared: {declared.value}")
+            if declared == CompatibilityLevel.DIRECT and raw_level != CompatibilityLevel.DIRECT:
+                limitations.append("A direct declaration conflicts with the computed format path")
+            else:
+                level = declared
+                reasons.append(f"explicit compatibility declared: {declared.value}")
 
         if target.engine_id in source.incompatible_with or source.engine_id in target.incompatible_with:
             level = CompatibilityLevel.INCOMPATIBLE

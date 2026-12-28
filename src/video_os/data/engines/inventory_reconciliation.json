@@ -1,0 +1,126 @@
+[
+  {
+    "agreed": "Remotion Skills",
+    "ids": [
+      "remotion-skills"
+    ]
+  },
+  {
+    "agreed": "HyperFrames",
+    "ids": [
+      "hyperframes"
+    ]
+  },
+  {
+    "agreed": "Explainer Video Vox Director",
+    "ids": [
+      "explainer-video",
+      "vox-director"
+    ],
+    "identity_note": "Two distinct repositories. The combined wording does not identify a third skill."
+  },
+  {
+    "agreed": "OpenMontage",
+    "ids": [
+      "openmontage"
+    ]
+  },
+  {
+    "agreed": "Stickman Video Director",
+    "ids": [
+      "stickman-video-director"
+    ]
+  },
+  {
+    "agreed": "Claude 3D Animated Shorts",
+    "ids": [
+      "claude-3d-animated-shorts"
+    ]
+  },
+  {
+    "agreed": "Cartoon Shorts Kit",
+    "ids": [
+      "cartoon-shorts-kit"
+    ]
+  },
+  {
+    "agreed": "Story to Handdrawn Video",
+    "ids": [
+      "story-to-handdrawn-video"
+    ]
+  },
+  {
+    "agreed": "Claude Animation Base",
+    "ids": [
+      "claude-animation-base"
+    ]
+  },
+  {
+    "agreed": "Toon POV",
+    "ids": [
+      "toon-pov"
+    ]
+  },
+  {
+    "agreed": "Explainer Video 10",
+    "ids": [],
+    "candidates": [
+      "explainer-video"
+    ],
+    "identity_note": "The evidence does not identify a version or project with the suffix 10."
+  },
+  {
+    "agreed": "What If Animation",
+    "ids": [
+      "what-if-animation"
+    ]
+  },
+  {
+    "agreed": "Create Blender Story Video",
+    "ids": [
+      "create-blender-story-video"
+    ]
+  },
+  {
+    "agreed": "Manim Skill Map Shorts",
+    "ids": [
+      "manim-skill",
+      "map-shorts"
+    ],
+    "identity_note": "Separate Manim guidance and map animation repositories."
+  },
+  {
+    "agreed": "Book Video Production",
+    "ids": [
+      "book-video-production-skill"
+    ]
+  },
+  {
+    "agreed": "Story Video Skill",
+    "ids": [
+      "story-video-skill"
+    ],
+    "identity_note": "The requested 3\u20135 minute character-focused workflow still needs execution evidence."
+  },
+  {
+    "agreed": "Stickman Skill",
+    "ids": [
+      "stickman-skill"
+    ],
+    "identity_note": "Distinct from Stickman Video Director."
+  },
+  {
+    "agreed": "Paper Vinyl Paint MV Skills",
+    "ids": [
+      "paper-vinyl",
+      "paint-mv-skills"
+    ],
+    "identity_note": "Two separate upstream repositories. Paper Vinyl is Rain-dust/paper-vinyl."
+  },
+  {
+    "agreed": "Vocaloid Style MV Pipeline",
+    "ids": [
+      "vocaloid-style-mv-pipeline"
+    ]
+  }
+]

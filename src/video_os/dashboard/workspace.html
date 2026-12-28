@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Video Production OS</title>
+  <link rel="stylesheet" href="/static/workspace.css">
+  <script src="/static/workspace.js" defer></script>
+</head>
+<body>
+  <aside>
+    <a class="brand" href="/">Video Production OS</a>
+    <nav aria-label="Workspace">
+      <button data-view="overview" aria-current="page">Overview</button>
+      <button data-view="research">Niche Finder</button>
+      <button data-view="competitors">Competitor Intelligence</button>
+      <button data-view="trends">Trend Radar</button>
+      <button data-view="ideas">Video Ideas</button>
+      <button data-view="channels">Channels</button>
+      <button data-view="projects">Production Director</button>
+      <button data-view="queue">Production Queue</button>
+      <button data-view="archive">Asset Archive</button>
+      <button data-view="inventory">Engine &amp; Skill Inventory</button>
+      <a href="/catalogue">Recipes &amp; Benchmarks</a>
+      <button data-view="usage">Workers &amp; Costs</button>
+      <button data-view="settings">Settings</button>
+    </nav>
+  </aside>
+  <main>
+    <header><div><p class="kicker">CHANNEL WORKSPACE</p><h1 id="heading">Overview</h1></div>
+      <label>Active channel<select id="channel"><option value="">Choose a channel</option></select></label>
+    </header>
+    <div id="notice" role="status" hidden></div>
+    <section id="view" aria-labelledby="heading"></section>
+  </main>
+</body>
+</html>

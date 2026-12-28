@@ -1,0 +1,26 @@
+{
+  "stickman-skill": {
+    "source": "https://github.com/krishnagoswami52/stickman-skill/blob/d3f9321971f81c36de1834503eb1e3c1747a61d8/skills/stickman/SKILL.md",
+    "guidance": "For a short story, use one visible change and a consistent character. Let the wide shot establish the space, then move closer when the character responds."
+  },
+  "vox-director": {
+    "source": "https://github.com/Alisa0808/vox-director/blob/6a85a7c341610442a6a5b1885e6e0217ab82a11f/SKILL.md",
+    "guidance": "Plan a coherent collage before animating it. Reveal each paper element when the explanation reaches it, with one short claim or step on each card."
+  },
+  "paper-vinyl": {
+    "source": "https://github.com/Rain-dust/paper-vinyl/blob/dde15fae2e0020906c1ea0ae70e1de31609d87df/skills/paper-vinyl/SKILL.md",
+    "guidance": "Begin with the mechanism legible in a wide view. Use approved beat cues to reveal successive parts of the miniature world and preserve continuous motion between cues."
+  },
+  "hyperframes": {
+    "source": "https://github.com/heygen-com/hyperframes/blob/1dc1ea76bfaaf42eb53c05edb107c184f44615e9/.agents/skills/motion-doctrine/SKILL.md",
+    "guidance": "Give motion a narrative cause. Use a small number of sequential reveals and hold the completed frame so the viewer can absorb it. Match the visual direction of adjacent shots where possible."
+  },
+  "remotion-runtime": {
+    "source": "https://github.com/remotion-dev/remotion/blob/b6891efa79254b1f1fda7a2a93f32dd6d00ded14/packages/skills/skills/remotion-markup/sequencing.md",
+    "guidance": "Treat an animated title as a timed editorial beat. Keep independent text reveals distinct and let text hold long enough to read."
+  },
+  "manim-runtime": {
+    "source": "https://github.com/Yusuke710/manim-skill/blob/a0048d9e265499038f34a9aa58ff16d306b5034c/skills/manim-skill/SKILL.md",
+    "guidance": "Sequence the geometric construction before presenting the equation. Keep the shapes and labels visible while the viewer connects their areas."
+  }
+}

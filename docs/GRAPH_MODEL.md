@@ -1,13 +1,8 @@
-# Graph Model (future Neo4j AuraDB; not connected)
+# Graph model and Aura projection
 
-Implemented in `src/video_os/core/graph.py`. Neo4j is optional (`neo4j` extra in `pyproject.toml`)
-and **no connection is ever opened** in this stage: `Neo4jGraphRepository` is a guard placeholder
-that raises `GraphNotConfiguredError` ("No connection was attempted and no credentials were
-used") on `upsert_node`, `upsert_relationship`, `export` and `stats`. `GraphService.status()` always
-reports `connected_to_neo4j: false`. No Aura instance was launched and no credits were consumed.
+The coordinator derives its graph from PostgreSQL registry, channel, niche, recipe and production records. Startup uses an in-memory projection for catalogue queries. The deployed coordinator also queries the existing Aura database through an authenticated pooled driver. The local projection remains available if Aura fails.
 
-The relational database stays authoritative for operational jobs, approvals, queues, lifecycle
-events, compatibility test records and benchmark rows. The graph is a rebuildable projection.
+Use **Settings → Sync graph to Aura** or run `video-os graph sync-aura` with the existing connection settings. The command merges namespaced projection nodes and edges into that database. It does not provision Aura or move job ownership out of PostgreSQL. See [the operations guide](OPERATIONS.md) for the secure settings.
 
 ## Nodes produced by `Neo4jExportBuilder.build()`
 
